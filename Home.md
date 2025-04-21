@@ -12,3 +12,5 @@ There are six primary sources of data:
 4. [OZCHEM](https://github.com/ufarrell/sgp_phase2/wiki/OZCHEM): a subset of data from the Geoscience Australia OZCHEM National Whole Rock Geochemistry Dataset.
 5. [AGS](https://github.com/ufarrell/sgp_phase2/wiki/AGS): six datasets from Alberta Geological Survey Digital Data.
 6. [DM-SED](https://github.com/ufarrell/sgp_phase2/wiki/DM-SED): a subset of data compiled for the Deep-Time Marine Sedimentary Element Database of Lai et al. 2025 https://doi.org/10.5194/essd-17-1613-2025.
+
+![](wiki_figs/map_all_sources.png)
