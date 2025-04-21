@@ -26,15 +26,15 @@ In Phase1 samples were matched, using a combination of stratigraphy and location
 
 In Phase2 interpreted ages were updated by Daven Quinn (Macrostrat), using a process similar to that of Jon Husson. Specifically:
 
-*Samples are linked to a Macrostrat stratigraphic column footprint that contains them
-*The search window is expanded to adjacent columns, recognizing that Macrostrat's notion of "column footprint" is fuzzy
-*Priority is given to units within the column directly underlying the sample
-*Adjacent column matching can be turned off with a flag
-*The units within the matched column(s) are used to establish a semantic window for linking
-*All stratigraphic names are extracted, and Macrostrat's lexicon is traversed to extract parent and child units (e.g., members and groups) established in Macrostrat's lexicon
-*Concepts and synonyms encompassing synonymous stratigraphic names are also linked
-*Strat_name_footprints, which are computed from map units as well as stratigraphic column units, are also used to match. These are taken as a fallback as ages are usually less well-established
-\*Matches are attempted first by exact matching and then by substring matching
+* Samples are linked to a Macrostrat stratigraphic column footprint that contains them
+* The search window is expanded to adjacent columns, recognizing that Macrostrat's notion of "column footprint" is fuzzy
+* Priority is given to units within the column directly underlying the sample
+* Adjacent column matching can be turned off with a flag
+* The units within the matched column(s) are used to establish a semantic window for linking
+* All stratigraphic names are extracted, and Macrostrat's lexicon is traversed to extract parent and child units (e.g., members and groups) established in Macrostrat's lexicon
+* Concepts and synonyms encompassing synonymous stratigraphic names are also linked
+* Strat_name_footprints, which are computed from map units as well as stratigraphic column units, are also used to match. These are taken as a fallback as ages are usually less well-established
+* Matches are attempted first by exact matching and then by substring matching
 
 In keeping with CARE (Collective benefit, Authority to control, Responsibility, and Ethics) principles we have removed 3438 USGS NGDB samples from 696 sites with 125201 results, where the decimal latitude and longitude interset with Native-held land (identified using public TIGER/Line shape files provided by the U.S. Census Bureau - accessed through QGIS via https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/AIANNHA/MapServer).
 
