@@ -34,18 +34,18 @@ DM-SED has general geographical information stored in the "Region" column, with 
 
 Site type was coded where possible based on the site names (e.g. assuming core if "core" was present in the site name), and by looking up the original publications. Some samples are compilation samples from both core and outcrop.
 
-Missing site names were also coded from original publications where possible. Where no obvious site name was available/accessible the DM-SED Region was used as site name. Original sample names were also added or revised where necessary, and in some cases the lithology types were also updated, where more detail was easily available. 
+Missing site names were also coded from original publications where possible. Where no obvious site name was available/accessible the DM-SED Region was used as site name. 1824 samples were given revised site names. In some cases original sample names were also added or revised, and lithology types were updated, where more detail was easily available.
 
-1824 samples were given revised site names. A summary of revisions here: LINK. 
+A summary of revisions here: LINK. 
 
 #### References
 
 DM-SED references were extracted, cleaned (some variations of the same reference removed, some DOIs updated where they didn't match the reference), and added to SGP. Samples are linked to original references and grouped into projects accordingly (e.g. Absar et al. 2009 (DM-SED)).
 
-In keeping with CARE (Collective benefit, Authority to control, Responsibility, and Ethics) principles 48 DM-SED samples from 4 sites with 2428 results are not publically avaialble. These are from sites where the decimal latitude and longitude interset with Native-held land (identified using public TIGER/Line shape files provided by the U.S. Census Bureau - accessed through QGIS via https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/AIANNHA/MapServer).
+In keeping with CARE (Collective benefit, Authority to control, Responsibility, and Ethics) principles 48 DM-SED samples from 4 sites with 2428 results are not publicly availble in Phase 2. These are from sites where the decimal latitude and longitude intersect with Native-held land (identified using public TIGER/Line shape files provided by the U.S. Census Bureau - accessed through QGIS via https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/AIANNHA/MapServer).
 
 ### Interpreted Age
 
 Interpreted ages are from DM-SED - see publication for details.
 
-### Data entry - AGS vs. SGP
+### Data entry - DM-SED vs. SGP
