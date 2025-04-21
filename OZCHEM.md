@@ -12,7 +12,7 @@ Inorganic Geochemistry data was downloaded from the portal in early 2021 (final 
 
 Geochemical data was entered in batches based on OZCHEM methods. Data include major, minor, trace and rare-earth elemental data, as well as some carbon isotopic data. Analytical methods (e.g. ICP:MS, XRF, AAS) are included for most data, but no experimental methods (e.g. details of acid digestion). Summary of batches here: LINK.
 
-### Data filtering and quality
+### Data processing
 
 Sedimentary samples were targeted. Samples were screened to remove igneous and metamorphic/altered samples based primarily on units, lithology, lithology description and qualifiers. For a full list of sample types deleted, see here: LINK.
 
