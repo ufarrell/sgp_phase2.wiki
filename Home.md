@@ -18,3 +18,5 @@ There are six primary sources of data:
 
 
 ![](https://github.com/ufarrell/sgp_phase2/blob/be9bc0a479b7e07237f445c14925e50e0bde21aa/wiki_figs/lithologies_phase2.png)
+
+![](https://github.com/ufarrell/sgp_phase2/blob/88a859ab546f64ab4657aaa24fc291848ba6dab6/wiki_figs/phase1_phase2.png)
