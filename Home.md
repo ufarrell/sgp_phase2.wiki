@@ -7,10 +7,10 @@ The [SGP database](https://github.com/ufarrell/sgp_phase2/wiki/Database-descript
 There are six primary sources of data:
 
 1. [SGP](https://github.com/ufarrell/sgp_phase2/wiki/SGP): curated published and unpublished data from [SGP Collaborative Team](https://github.com/ufarrell/sgp_phase2/wiki/SGP-Collaborators).
-2. [USGS-NGDB](https://github.com/ufarrell/sgp_phase2/wiki/USGS-NGDB): a subset of data from the [USGS National Geochemical Database: Rock].
+2. [USGS-NGDB](https://github.com/ufarrell/sgp_phase2/wiki/USGS-NGDB): a subset of data from the USGS National Geochemical Database: Rock.
 3. [USGS-CMIBS](https://github.com/ufarrell/sgp_phase2/wiki/USGS-CMIBS): a subset of data from the USGS Critical Metals in Black Shale project.
 4. [OZCHEM](https://github.com/ufarrell/sgp_phase2/wiki/OZCHEM): a subset of data from the Geoscience Australia OZCHEM National Whole Rock Geochemistry Dataset.
 5. [AGS](https://github.com/ufarrell/sgp_phase2/wiki/AGS): six datasets from Alberta Geological Survey Digital Data.
 6. [DM-SED](https://github.com/ufarrell/sgp_phase2/wiki/DM-SED): a subset of data compiled for the Deep-Time Marine Sedimentary Element Database of Lai et al. 2025 https://doi.org/10.5194/essd-17-1613-2025.
 
-![](https://github.com/ufarrell/sgp_phase2/wiki_figs/map_all_sources.png)
+[![](https://github.com/ufarrell/sgp_phase2/blob/dcc4ea2bef68a5b7765a0137021745ffeca970aa/wiki_figs/map_all_sources.png)]
