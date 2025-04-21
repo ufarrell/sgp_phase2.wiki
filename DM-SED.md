@@ -6,7 +6,7 @@ The Deep-Time Marine Sedimentary Element Database was published in Apr 2025. The
 
 **Dataset**: Lai, J., Song, H., Chu, D., Dal Corso, J., Sperling, E. A., Wu, Y., Liu, X., Wei, L., Li, M., Song, H., Du, Y., Jia, E., Feng, Y., Song, H., Yu, W., Liang, Q., Li, X., & Yao, H. (2025). Deep-Time Marine Sedimentary Element Database [Dataset]. Zenodo. https://doi.org/10.5281/ZENODO.13131676
 
-DM-SED has two project types: New Compilation and SGP. A decision was made to include New Compilation studies 2017 and older, and excluding ODP/DSDP data, into SGP.
+DM-SED grouped samples into two projects: New Compilation and SGP. A decision was made to include New Compilation studies 2017 and older, and excluding ODP/DSDP data, into SGP.
 
 ### Data summary
 
