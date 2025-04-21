@@ -6,12 +6,12 @@ The [SGP database](https://github.com/ufarrell/sgp_phase2/wiki/Database-descript
 
 There are six primary sources of data:
 
-- SGP: curated published and unpublished data from [SGP Collaborative Team](https://github.com/ufarrell/sgp_phase2/wiki/SGP-Collaborators).
-- USGS-NGDB: a subset of data from the [USGS National Geochemical Database: Rock](https://github.com/ufarrell/sgp_phase2/wiki/USGS-NGDB).
-- USGS-CMIBS: a subset of data from the [USGS Critical Metals in Black Shale project](https://github.com/ufarrell/sgp_phase2/wiki/USGS-CMIBS).
-- OZCHEM: a subset of data from the [Geoscience Australia OZCHEM National Whole Rock Geochemistry Dataset](https://github.com/ufarrell/sgp_phase2/wiki/OZCHEM).
-- AGS: six datasets from the [Alberta Geological Survey Digital Data](https://github.com/ufarrell/sgp_phase2/wiki/AGS).
-- DM-SED: a subset of data compiled for the [Deep-Time Marine Sedimentary Element Database (Lai et al. 2024)](https://github.com/ufarrell/sgp_phase2/wiki/DM-SED).
+- [SGP](https://github.com/ufarrell/sgp_phase2/wiki/SGP): curated published and unpublished data from [SGP Collaborative Team](https://github.com/ufarrell/sgp_phase2/wiki/SGP-Collaborators).
+- [USGS-NGDB](https://github.com/ufarrell/sgp_phase2/wiki/USGS-NGDB): a subset of data from the [USGS National Geochemical Database: Rock].
+- [USGS-CMIBS](https://github.com/ufarrell/sgp_phase2/wiki/USGS-CMIBS): a subset of data from the USGS Critical Metals in Black Shale project.
+- [OZCHEM](https://github.com/ufarrell/sgp_phase2/wiki/OZCHEM): a subset of data from the Geoscience Australia OZCHEM National Whole Rock Geochemistry Dataset.
+- [AGS](https://github.com/ufarrell/sgp_phase2/wiki/AGS): six datasets from Alberta Geological Survey Digital Data.
+- [DM-SED](https://github.com/ufarrell/sgp_phase2/wiki/DM-SED): a subset of data compiled for the Deep-Time Marine Sedimentary Element Database of Lai et al. 2025 https://doi.org/10.5194/essd-17-1613-2025.
 
 
 
