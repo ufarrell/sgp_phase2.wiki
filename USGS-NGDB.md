@@ -24,7 +24,7 @@ In Phase1 samples were matched, using a combination of stratigraphy and location
 
 ### Phase2 Updates
 
-In Phase2 interpreted ages were updated by Daven Quinn (Macrostrat), using a process similar to that of Jon Husson. Specifically:
+In Phase2 interpreted ages were updated by Daven Quinn (Macrostrat), using the following process:
 
 * Samples are linked to a Macrostrat stratigraphic column footprint that contains them
 * The search window is expanded to adjacent columns, recognizing that Macrostrat's notion of "column footprint" is fuzzy
