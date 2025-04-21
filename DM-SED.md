@@ -26,7 +26,7 @@ DM-SED version 3 data was imported into a local SQL database for processing.
 
 Some overlap was identified between DM-SED New Compiliation and SGP, based on sample names and publications (2662 samples, 39 references (LIST HERE))
 
-Sites and Samples
+#### Sites and Samples
 
 427 distinct combinations of sitename, region, elevation_m, modlat, modlon were identified. 161 samples had no sitename. DM-SED has general geographical location information stored in the "Region" column, with variable level of detail, often not including country. Latitude and longitude were reverse-geocoded (using OpenRefine/OpenStreetMap Nominatim API) to find country names.
 
@@ -34,7 +34,7 @@ Site type was coded where possible based on the site names (e.g. assuming core i
 
 Missing site names were also coded from original publications where possible. At the same time original sample names were also added or revised where necessary, and in some cases the lithology types were also updated, where more detail was easily available. 1824 samples were given revised site names. A summary of revisions here: LINK. Where no obvious site name was available/accessible the DM-SED Region was used as site name.
 
-References
+#### References
 
 DM-SED references were extracted, cleaned (some variations of the same reference removed, some DOIs updated where they didn't match the reference), and added to SGP. Samples are linked to original references and grouped into projects accordingly (e.g. Absar et al. 2009 (DM-SED)).
 
