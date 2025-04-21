@@ -26,14 +26,16 @@ DM-SED version 3 data was imported into a local SQL database for processing.
 
 Some overlap was identified between DM-SED New Compiliation and SGP, based on sample names and publications (2662 samples, 39 references (LIST HERE))
 
-Sites
+Sites and Samples
+
 427 distinct combinations of sitename, region, elevation_m, modlat, modlon were identified. 161 samples had no sitename. DM-SED has general geographical location information stored in the "Region" column, with variable level of detail, often not including country. Latitude and longitude were reverse-geocoded (using OpenRefine/OpenStreetMap Nominatim API) to find country names.
 
 Site type was coded where possible based on the site names (e.g. assuming core if "core" was present in the site name), and by looking up the original publications. Some samples are compilation samples from both core and outcrop.
 
-Missing site names were also coded from original publications where possible. At the same time original sample names were also added where missing or revised where necessary, and in some cases the lithology types were also updated (many samples simply coded as "siliciclastic" in DM-SED). 1824 samples were given revised site names. A summary of revisions here: LINK. Where no obvious site name was available/accessible the DM-SED Region was used as site name.
+Missing site names were also coded from original publications where possible. At the same time original sample names were also added or revised where necessary, and in some cases the lithology types were also updated, where more detail was easily available. 1824 samples were given revised site names. A summary of revisions here: LINK. Where no obvious site name was available/accessible the DM-SED Region was used as site name.
 
 References
+
 DM-SED references were extracted, cleaned (some variations of the same reference removed, some DOIs updated where they didn't match the reference), and added to SGP. Samples are linked to original references and grouped into projects accordingly (e.g. Absar et al. 2009 (DM-SED)).
 
 In keeping with CARE (Collective benefit, Authority to control, Responsibility, and Ethics) principles 48 DM-SED samples from 4 sites with 2428 results are not publically avaialble. These are from sites where the decimal latitude and longitude interset with Native-held land (identified using public TIGER/Line shape files provided by the U.S. Census Bureau - accessed through QGIS via https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/AIANNHA/MapServer).
