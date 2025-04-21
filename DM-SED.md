@@ -24,7 +24,7 @@ Data was entered in batches based on publications, no methodological information
 
 DM-SED version 3 data was imported into a local SQL database for processing.
 
-Some overlap was identified between DM-SED New Compiliation and SGP, based on sample names and publications (2662 samples, 39 references (LIST HERE))
+Some overlap was identified between DM-SED New Compilation and SGP, based on sample names and publications (2662 samples, 39 references (LIST HERE))
 
 #### Sites and Samples
 
