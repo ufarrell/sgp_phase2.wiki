@@ -1,5 +1,3 @@
-## USGS NGDB Rock
-
 Details of USGS National Geochemical Database: Rock available here: https://mrdata.usgs.gov/ngdb/rock/
 
 ### Data summary
