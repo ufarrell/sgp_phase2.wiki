@@ -30,7 +30,7 @@ Some overlap was identified between DM-SED New Compilation and SGP, based on sam
 
 427 distinct combinations of sitename, region, elevation_m, modlat, modlon were identified. 161 samples had no sitename. 
 
-DM-SED has general geographical location information stored in the "Region" column, with variable level of detail, often not including country. Latitude and longitude were reverse-geocoded (using OpenRefine/OpenStreetMap Nominatim API) to find country names. State/Province was also added where possible.
+DM-SED has general geographical information stored in the "Region" column, with variable level of detail, often not including country. Latitude and longitude were reverse-geocoded (using OpenRefine/OpenStreetMap Nominatim API) to find country names. State/Province was also added where possible.
 
 Site type was coded where possible based on the site names (e.g. assuming core if "core" was present in the site name), and by looking up the original publications. Some samples are compilation samples from both core and outcrop.
 
