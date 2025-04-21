@@ -2,9 +2,9 @@
 
 The Deep-Time Marine Sedimentary Element Database was published in Apr 2025. The project aim was to build on SGP Phase1, and the authors added studies from a broad range of ages (Phanerozoic and Proterozoic) and with global coverage.
 
-Publication: Lai, J., Song, H., Chu, D., Dal Corso, J., Sperling, E. A., Wu, Y., Liu, X., Wei, L., Li, M., Song, H., Du, Y., Jia, E., Feng, Y., Song, H., Yu, W., Liang, Q., Li, X., & Yao, H. (2025). Deep-Time Marine Sedimentary Element Database. Earth System Science Data, 17(4), 1613–1626. https://doi.org/10.5194/essd-17-1613-2025
+**Publication**: Lai, J., Song, H., Chu, D., Dal Corso, J., Sperling, E. A., Wu, Y., Liu, X., Wei, L., Li, M., Song, H., Du, Y., Jia, E., Feng, Y., Song, H., Yu, W., Liang, Q., Li, X., & Yao, H. (2025). Deep-Time Marine Sedimentary Element Database. Earth System Science Data, 17(4), 1613–1626. https://doi.org/10.5194/essd-17-1613-2025
 
-Dataset: Lai, J., Song, H., Chu, D., Dal Corso, J., Sperling, E. A., Wu, Y., Liu, X., Wei, L., Li, M., Song, H., Du, Y., Jia, E., Feng, Y., Song, H., Yu, W., Liang, Q., Li, X., & Yao, H. (2025). Deep-Time Marine Sedimentary Element Database [Dataset]. Zenodo. https://doi.org/10.5281/ZENODO.13131676
+**Dataset**: Lai, J., Song, H., Chu, D., Dal Corso, J., Sperling, E. A., Wu, Y., Liu, X., Wei, L., Li, M., Song, H., Du, Y., Jia, E., Feng, Y., Song, H., Yu, W., Liang, Q., Li, X., & Yao, H. (2025). Deep-Time Marine Sedimentary Element Database [Dataset]. Zenodo. https://doi.org/10.5281/ZENODO.13131676
 
 DM-SED has two project types: New Compilation and SGP. A decision was made to include New Compilation studies 2017 and older, and excluding ODP/DSDP data, into SGP.
 
