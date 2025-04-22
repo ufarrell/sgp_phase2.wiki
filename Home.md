@@ -21,7 +21,9 @@ There are six primary sources of data:
 
 ![](https://github.com/ufarrell/sgp_phase2/blob/be9bc0a479b7e07237f445c14925e50e0bde21aa/wiki_figs/lithologies_phase2.png)
 
-|era             |count_samples all_sources|sgp|ngdb|cmibs|ozchem|ags|dmsed|
+|Count samples by time bin |
+|----------------|-----------------|---------|----------|-----------|------------|---------|-----------|
+|era             |all_sources|sgp|ngdb|cmibs|ozchem|ags|dmsed|
 |----------------|-----------------|---------|----------|-----------|------------|---------|-----------|
 |Cenozoic        |14437            |667      |11840     |577        |4           |9        |1219       |
 |Mesozoic        |17850            |4156     |5154      |2484       |6           |2895     |2783       |
