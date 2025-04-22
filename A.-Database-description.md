@@ -2,9 +2,7 @@ Navigate through database in full here: (coming soon)
 
 ## Simplified diagram of the SGP database
 
-
-![simple diagram of sgp database](https://github.com/ufarrell/sgp_phase1/blob/master/images/DB_simple.png)
-
+![](https://github.com/ufarrell/sgp_phase2/blob/92c9467a571df75fce28108efb01277d6cd83b0d/wiki_figs/DB_simple_Apr2025.jpg)
 ## Sample
 
 The primary sample-level details in the database are 
