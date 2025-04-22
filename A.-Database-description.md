@@ -17,7 +17,7 @@ Original sample names/numbers are not necessarily unique but often carry some us
 
 In the geological community the importance of sample tracing and physical sample preservation is increasingly recognised, with the [System for Earth Sample Registration (SESAR)](https://www.geosamples.org/) leading the way. **IGSN**s (International Generic Sample Numbers) are also stored in SGP, in a column on the sample table, and linked to a table with all IGSN metadata - both added since Phase 1. However, it remains the case that for the majority of geochemical samples global identifiers are not yet available, especially in the case of unpublished or legacy data. Samples with IGSNs stored in SGP are primarily those from Australia Geoscience OZCHEM database. 
 
-###Sample attributes
+### Sample attributes
 
 The primary sample-level details in the database are 
 
@@ -27,7 +27,7 @@ The primary sample-level details in the database are
 
 Lithology is separated into basic rock type (e.g. shale, limestone) with the option of adding textural (e.g. silty, sandy) and compositional (e.g. calcareous, carbonaceous) descriptors. Samples can also be associated with fossils and sedimentary structures. 
 
-Fossils are stored verbatim at whatever level of detail the contributors provide (this could be anything from ‘shells’ to a full species level identification). Verbatim names are linked to a dictionary with a formal taxonomic name and Paleobiology Database (PBDB) identifiers where possible. 
+Fossils are stored verbatim at whatever level of detail the contributors provide (this could be anything from ‘shells’ to a full species level identification). Verbatim names can be linked to a dictionary with a formal taxonomic name and Paleobiology Database (PBDB) identifiers, although t
 
 ## Interpreted Age 
 
