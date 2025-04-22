@@ -21,7 +21,7 @@ There are six primary sources of data:
 
 ![](https://github.com/ufarrell/sgp_phase2/blob/be9bc0a479b7e07237f445c14925e50e0bde21aa/wiki_figs/lithologies_phase2.png)
 
-|era             |count_samples_all|count_sgp|count_ngdb|count_cmibs|count_ozchem|count_ags|count_dmsed|
+|era             |count_samples all_sources|sgp|ngdb|cmibs|ozchem|ags|dmsed|
 |----------------|-----------------|---------|----------|-----------|------------|---------|-----------|
 |Cenozoic        |14437            |667      |11840     |577        |4           |9        |1219       |
 |Mesozoic        |17850            |4156     |5154      |2484       |6           |2895     |2783       |
@@ -34,6 +34,8 @@ There are six primary sources of data:
 |Paleoarchean    |123              |29       |0         |52         |13          |0        |27         |
 |Eoarchean       |20               |0        |0         |20         |0           |0        |0          |
 |NULL            |23193            |3709     |13499     |1347       |2074        |273      |17         |
+
+
 
 
 ![](https://github.com/ufarrell/sgp_phase2/blob/88a859ab546f64ab4657aaa24fc291848ba6dab6/wiki_figs/phase1_phase2.png)
