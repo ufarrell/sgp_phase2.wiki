@@ -45,9 +45,3 @@ There are six primary sources of data:
 |Paleoarchean    |123              |29       |0         |52         |13          |0        |27         |
 |Eoarchean       |20               |0        |0         |20         |0           |0        |0          |
 |NULL            |23193            |3709     |13499     |1347       |2074        |273      |17         |
-
-
-
-## Samples by Phase through time (based on interpreted age)
-
-![](https://github.com/ufarrell/sgp_phase2/blob/88a859ab546f64ab4657aaa24fc291848ba6dab6/wiki_figs/phase1_phase2.png)
