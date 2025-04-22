@@ -1,3 +1,5 @@
+**This wiki is a work in progress, numbers and details will be changing frequently in the near term**
+
 Phase 2 of the Sedimentary Geochemistry and Paleoenvironments Project (SGP) data collection ended in February 2025. A static version of the database was archived, and made available to collaborators through the [website](http://sgp-search.io/). 
 
 The Phase 2 data freeze includes **125982** samples, with **4197575** analytical results.
