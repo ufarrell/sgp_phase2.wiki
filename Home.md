@@ -32,7 +32,7 @@ There are six primary sources of data:
 ![](https://github.com/ufarrell/sgp_phase2/blob/c8aea11e5075360f90d032b95a53b79c74561d00/wiki_figs/phase2_by_age.png)
 
 ## Count samples by time (based on age bins)
-|era             |all_sources|sgp|ngdb|cmibs|ozchem|ags|dmsed|
+|era             |all|sgp|ngdb|cmibs|ozchem|ags|dmsed|
 |----------------|-----------------|---------|----------|-----------|------------|---------|-----------|
 |Cenozoic        |14437            |667      |11840     |577        |4           |9        |1219       |
 |Mesozoic        |17850            |4156     |5154      |2484       |6           |2895     |2783       |
