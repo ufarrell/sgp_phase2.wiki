@@ -45,3 +45,16 @@ There are six primary sources of data:
 |Paleoarchean    |123              |29       |0         |52         |13          |0        |27         |
 |Eoarchean       |20               |0        |0         |20         |0           |0        |0          |
 |NULL            |23193            |3709     |13499     |1347       |2074        |273      |17         |
+
+## Count samples by site type
+|site_type        |all   |sgp  |ngdb  |cmibs|ozchem|ags |dmsed|
+|-----------------|------|-----|------|-----|------|----|-----|
+|core             |147179|57273|59351 |5763 |14221 |6314|4257 |
+|core and outcrop |57    |0    |0     |0    |0     |0   |57   |
+|cuttings         |1591  |1120 |0     |470  |0     |0   |1    |
+|modern           |489   |467  |0     |0    |0     |0   |22   |
+|modern_freshwater|1     |0    |0     |1    |0     |0   |0    |
+|modern_marine    |122   |0    |0     |122  |0     |0   |0    |
+|outcrop          |213736|51804|139053|3556 |14720 |957 |3646 |
+|NULL             |16138 |5061 |8383  |2364 |0     |284 |46   |
+
