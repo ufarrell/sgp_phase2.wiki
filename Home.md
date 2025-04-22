@@ -22,6 +22,15 @@ There are six primary sources of data:
 
 ![](https://github.com/ufarrell/sgp_phase2/blob/be9bc0a479b7e07237f445c14925e50e0bde21aa/wiki_figs/lithologies_phase2.png)
 
+## Samples by Phase through time (based on interpreted age)
+
+![](https://github.com/ufarrell/sgp_phase2/blob/c8aea11e5075360f90d032b95a53b79c74561d00/wiki_figs/phase1_phase2.png)
+
+
+## Samples by Data Source through time (based on interpreted age)
+
+![](https://github.com/ufarrell/sgp_phase2/blob/c8aea11e5075360f90d032b95a53b79c74561d00/wiki_figs/phase1_phase2.png)
+
 ## Count samples by time bin
 |era             |all_sources|sgp|ngdb|cmibs|ozchem|ags|dmsed|
 |----------------|-----------------|---------|----------|-----------|------------|---------|-----------|
