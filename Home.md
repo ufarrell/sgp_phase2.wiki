@@ -18,6 +18,10 @@ There are six primary sources of data:
 ## Map all sites, markers sized by number of samples
 ![](https://github.com/ufarrell/sgp_phase2/blob/1ff63f925d4cb6ed04a65397cf95c26b51177e77/wiki_figs/map_all_sources2.png)
 
+## Lithology
+
+![](https://github.com/ufarrell/sgp_phase2/blob/3f8c43a4f9ca9e4d031ff9a86656526f76bfb77b/wiki_figs/Phase2_all_liths.png)
+
 ## Lithologies by Data Source
 
 ![](https://github.com/ufarrell/sgp_phase2/blob/be9bc0a479b7e07237f445c14925e50e0bde21aa/wiki_figs/lithologies_phase2.png)
