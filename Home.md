@@ -36,7 +36,7 @@ There are six primary sources of data:
 ![](https://github.com/ufarrell/sgp_phase2/blob/c8aea11e5075360f90d032b95a53b79c74561d00/wiki_figs/phase2_by_age.png)
 ## Count samples by age
 
-### Count samples by age (based on coded age bins only, and not interpreted age)
+### Count samples by age (based on coded ICS age bins only, and not interpreted age)
 |age                 |all   |sgp  |ngdb |cmibs|ozchem|ags |dmsed|
 |--------------------|------|-----|-----|-----|------|----|-----|
 |Cenozoic            |14437 |667  |11840|577  |4     |9   |1219 |
