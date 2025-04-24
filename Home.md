@@ -56,7 +56,7 @@ There are six primary sources of data:
 |Archean (indet)     |465   |0    |0    |461  |4     |0   |0    |
 |*Subtotal Archean*    |*2802*  |*1165* |*0*    |*1119* |*259*   |*0*   |*250*  |
 |NULL                |20270 |3707 |12145|584  |1753  |273 |17   |
-|*TOTAL*              |*231740*|*92617*|*73025*|*23968**|*9873*  |*8111*|*16041*|
+|TOTAL             |126005|48162|42585|12276|5813|4192|8029|
 
 ### Count samples by age (based first on ICS age bin, then on interpreted age where ICS age bin not available)
 |age                 |all   |sgp  |ngdb |cmibs|ozchem|ags |dmsed|
