@@ -57,6 +57,27 @@ There are six primary sources of data:
 |NULL                |20270 |3707 |12145|584  |1753  |273 |17   |
 |*TOTALs*              |*231740*|*92617*|*73025*|*23968*|*9873*  |*8111*|*16041*|
 
+## Count samples by age (based first on interpreted age, then ICS age bin where interpreted age not available)
+|age                 |all   |sgp  |ngdb |cmibs|ozchem|ags |dmsed|
+|--------------------|------|-----|-----|-----|------|----|-----|
+|Cenozoic            |17137 |667  |14420|591  |4     |9   |1219 |
+|Mesozoic            |23011 |4174 |9683 |2558 |6     |2895|2783 |
+|Paleozoic           |46488 |17257|17069|6299 |456   |1015|2679 |
+|Phanerozoic (indet) |2     |2    |0    |0    |0     |0   |0    |
+|Subtotal Phanerozoic|86638 |22100|41172|9448 |466   |3919|6681 |
+|Neoproterozoic      |14388 |12597|85   |349  |366   |0   |778  |
+|Mesoproterozoic     |7221  |4460 |1170 |482  |157   |0   |201  |
+|Paleoproterozoic    |8050  |4208 |149  |515  |2996  |0   |119  |
+|Proterozoic (indet) |233   |0    |0    |159  |74    |0   |0    |
+|Subtotal Proterozoic|29892 |21265|1404 |1505 |3593  |0   |1098 |
+|Neoarchean          |1818  |1040 |9    |432  |146   |0   |189  |
+|Mesoarchean         |389   |96   |0    |154  |100   |0   |34   |
+|Paleoarchean        |123   |29   |0    |52   |13    |0   |27   |
+|Eoarchean           |20    |0    |0    |20   |0     |0   |0    |
+|Archean (indet)     |461   |0    |0    |461  |0     |0   |0    |
+|Subtotal Archean    |2811  |1165 |9    |1119 |259   |0   |250  |
+|NULL                |6664  |3632 |0    |204  |1495  |273 |0    |
+|TOTAL               |126005|48162|42585|12276|5813  |4192|8029 |
 
 ## Count samples by site type
 |site_type        |all   |sgp  |ngdb  |cmibs|ozchem|ags |dmsed|
