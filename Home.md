@@ -57,7 +57,7 @@ There are six primary sources of data:
 |NULL                |20270 |3707 |12145|584  |1753  |273 |17   |
 |*TOTALs*              |*231740*|*92617*|*73025*|*23968*|*9873*  |*8111*|*16041*|
 
-## Count samples by age (based first on interpreted age, then ICS age bin where interpreted age not available)
+## Count samples by age (based first on ICS age bin, then on interpreted age where ICS age bin not avaialable)
 |age                 |all   |sgp  |ngdb |cmibs|ozchem|ags |dmsed|
 |--------------------|------|-----|-----|-----|------|----|-----|
 |Cenozoic            |17137 |667  |14420|591  |4     |9   |1219 |
