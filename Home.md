@@ -47,15 +47,15 @@ There are six primary sources of data:
 |Mesoproterozoic     |5543  |4460 |0    |464  |152   |0   |201  |
 |Paleoproterozoic    |7372  |4204 |0    |485  |2541  |0   |105  |
 |Proterozoic (indet) |2230  |0    |1225 |207  |317   |0   |0    |
-|Subtotal Proterozoic|29426 |21260|1225 |1505 |3355  |0   |1084 |
+|*Subtotal Proterozoic*|*29426* |*21260*|*1225* |*1505* |*3355*  |*0*   |*1084* |
 |Neoarchean          |1806  |1040 |0    |432  |143   |0   |189  |
 |Mesoarchean         |388   |96   |0    |154  |99    |0   |34   |
 |Paleoarchean        |123   |29   |0    |52   |13    |0   |27   |
 |Eoarchean           |20    |0    |0    |20   |0     |0   |0    |
 |Archean (indet)     |465   |0    |0    |461  |4     |0   |0    |
-|Subtotal Archean    |2802  |1165 |0    |1119 |259   |0   |250  |
+|*Subtotal Archean*    |*2802*  |*1165* |*0*    |*1119* |*259*   |*0*   |*250*  |
 |NULL                |20270 |3707 |12145|584  |1753  |273 |17   |
-|TOTALs              |231740|92617|73025|23968|9873  |8111|16041|
+|*TOTALs*              |*231740*|*92617*|*73025*|*23968*|*9873*  |*8111*|*16041*|
 
 
 ## Count samples by site type
