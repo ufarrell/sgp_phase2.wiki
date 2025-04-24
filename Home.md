@@ -34,8 +34,9 @@ There are six primary sources of data:
 ## Samples by Data Source through time (based on interpreted age)
 
 ![](https://github.com/ufarrell/sgp_phase2/blob/c8aea11e5075360f90d032b95a53b79c74561d00/wiki_figs/phase2_by_age.png)
+## Count samples by age
 
-## Count samples by age (based on coded age bins only, and not interpreted age)
+### Count samples by age (based on coded age bins only, and not interpreted age)
 |age                 |all   |sgp  |ngdb |cmibs|ozchem|ags |dmsed|
 |--------------------|------|-----|-----|-----|------|----|-----|
 |Cenozoic            |14437 |667  |11840|577  |4     |9   |1219 |
@@ -55,29 +56,52 @@ There are six primary sources of data:
 |Archean (indet)     |465   |0    |0    |461  |4     |0   |0    |
 |*Subtotal Archean*    |*2802*  |*1165* |*0*    |*1119* |*259*   |*0*   |*250*  |
 |NULL                |20270 |3707 |12145|584  |1753  |273 |17   |
-|*TOTALs*              |*231740*|*92617*|*73025*|*23968*|*9873*  |*8111*|*16041*|
+|*TOTAL*              |*231740*|*92617*|*73025*|*23968**|*9873*  |*8111*|*16041*|
 
-## Count samples by age (based first on ICS age bin, then on interpreted age where ICS age bin not avaialable)
+### Count samples by age (based first on ICS age bin, then on interpreted age where ICS age bin not available)
 |age                 |all   |sgp  |ngdb |cmibs|ozchem|ags |dmsed|
 |--------------------|------|-----|-----|-----|------|----|-----|
 |Cenozoic            |17137 |667  |14420|591  |4     |9   |1219 |
 |Mesozoic            |23011 |4174 |9683 |2558 |6     |2895|2783 |
 |Paleozoic           |46488 |17257|17069|6299 |456   |1015|2679 |
 |Phanerozoic (indet) |2     |2    |0    |0    |0     |0   |0    |
-|Subtotal Phanerozoic|86638 |22100|41172|9448 |466   |3919|6681 |
+|*Subtotal Phanerozoic*|*86638*|*22100*|*41172*|*9448* |*466*   |*3919*|*6681* |
 |Neoproterozoic      |14388 |12597|85   |349  |366   |0   |778  |
 |Mesoproterozoic     |7221  |4460 |1170 |482  |157   |0   |201  |
 |Paleoproterozoic    |8050  |4208 |149  |515  |2996  |0   |119  |
 |Proterozoic (indet) |233   |0    |0    |159  |74    |0   |0    |
-|Subtotal Proterozoic|29892 |21265|1404 |1505 |3593  |0   |1098 |
+|*Subtotal Proterozoic*|*29892* |*21265*|*1404* |*1505* |*3593*  |*0*   |*1098* |
 |Neoarchean          |1818  |1040 |9    |432  |146   |0   |189  |
 |Mesoarchean         |389   |96   |0    |154  |100   |0   |34   |
 |Paleoarchean        |123   |29   |0    |52   |13    |0   |27   |
 |Eoarchean           |20    |0    |0    |20   |0     |0   |0    |
 |Archean (indet)     |461   |0    |0    |461  |0     |0   |0    |
-|Subtotal Archean    |2811  |1165 |9    |1119 |259   |0   |250  |
+|Subtotal Archean    |*2811*  |*1165* |*9*   |*1119* |*259*   |*0*   |*250*  |
 |NULL                |6664  |3632 |0    |204  |1495  |273 |0    |
 |TOTAL               |126005|48162|42585|12276|5813  |4192|8029 |
+
+### Count samples by age (based first on interpreted age, then on ICS age bin where interpreted age not available)
+|age            |all|sgp|ngdb|cmibs|ozchem|ags|dmsed|
+|--------------------|-----------------|---------|----------|-----------|------------|---------|-----------|
+|Cenozoic            |17024            |698      |14279     |591        |4           |9        |1219       |
+|Mesozoic            |23072            |4144     |9754      |2551       |24          |2895     |2793       |
+|Paleozoic           |47080            |17780    |17123     |6306       |438         |1015     |2691       |
+|Phanerozoic (indet) |2                |2        |0         |0          |0           |0        |0          |
+|*Subtotal Phanerozoic*|*87178*            |*22624*    |*41156*     |*9448*       |*466*         |*3919*     |*6703*       |
+|Neoproterozoic      |13853            |12078    |87        |359        |366         |0        |760        |
+|Mesoproterozoic     |7218             |4455     |1184      |466        |157         |0        |205        |
+|Paleoproterozoic    |8390             |4526     |149       |540        |2996        |0        |114        |
+|Proterozoic (indet) |233              |0        |0         |159        |74          |0        |0          |
+|*Subtotal Proterozoic*|*29694*            |*21059*   |*1420*      |*1524*       |*3593*        |*0*        |*1079*       |
+|Neoarchean          |1477             |723      |9         |413        |146         |0        |186        |
+|Mesoarchean         |388              |95       |0         |154        |100         |0        |34         |
+|Paleoarchean        |112              |29       |0         |41         |13          |0        |27         |
+|Eoarchaen           |31               |0        |0         |31         |0           |0        |0          |
+|Archean (indet)     |461              |0        |0         |461        |0           |0        |0          |
+|*Subtotal Archean*    |*2469*             |*847*      |*9*         |*1100*       |*259*         |*0*        |*247*        |
+|NULL                |6664             |3632     |0         |204        |1495        |273      |0          |
+|TOTAL               |126005           |48162    |42585     |12276      |5813        |4192     |8029       |
+
 
 ## Count samples by site type
 |site_type        |all   |sgp  |ngdb  |cmibs|ozchem|ags |dmsed|
