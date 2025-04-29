@@ -4,7 +4,7 @@ The diagram below summarizes the count of individual results for each category o
 
 A full table of analytes and the number of results is presented below. Note that we store data as reported in the original publications. Thus we have, for example, values for both Al and Al2O3. On the SGP search website the original data can be found within the "Analyses" search. In Simple and Detailed searches the oxides are converted, units standardized and replicates are averaged.
 
-![](https://github.com/ufarrell/sgp_phase2/blob/6fea56761be2754678e5ce7c513ae9d80196aab9/wiki_figs/phase2_anacat_bydatasource.png)
+![](https://github.com/ufarrell/sgp_phase2/blob/051737d444cc419108592b4af11729dbef9f189c/wiki_figs/phase2_anacat_bydatasource.png)
 
 ### Table 1: Analytes
 
