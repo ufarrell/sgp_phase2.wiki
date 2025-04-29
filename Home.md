@@ -31,14 +31,14 @@ There are six primary sources of data:
 
 ![](https://github.com/ufarrell/sgp_phase2/blob/be9bc0a479b7e07237f445c14925e50e0bde21aa/wiki_figs/lithologies_phase2.png)
 
-## Samples by Phase through time (based on interpreted age)
-
+## Samples by Phase through time
 ![](https://github.com/ufarrell/sgp_phase2/blob/c8aea11e5075360f90d032b95a53b79c74561d00/wiki_figs/phase1_phase2.png)
+(age based on interpreted age in Ma)
 
-## Samples by Data Source through time (based on interpreted age)
+## Samples by Data Source through time
 
 ![](https://github.com/ufarrell/sgp_phase2/blob/c8aea11e5075360f90d032b95a53b79c74561d00/wiki_figs/phase2_by_age.png)
-
+(age based on interpreted age in Ma)
 ## Count samples by age
 
 Counts are based first on interpreted age, then on ICS age bin where interpreted age not available.
