@@ -64,3 +64,22 @@ Counts are based first on interpreted age, then on ICS age bin where interpreted
 |TOTAL |126005 |48162 |42585 |12276 |5813 |4192 |8029 |
 
 (note that the total samples includes some that have no data yet associated)
+
+Samples by age (samples with data and analytes that appear on the website)
+|age           |all   |sgp  |ngdb |cmibs|ozchem|ags |dmsed|
+|-------------------|------|-----|-----|-----|------|----|-----|
+|Cenozoic           |16514 |697  |14015|591  |4     |9   |1198 |
+|Mesozoic           |21890 |4144 |9742 |2551 |24    |2895|2534 |
+|Paleozoic          |44653 |17277|16884|6306 |438   |1015|2733 |
+|Phanerozoic (indet)|2     |2    |0    |0    |0     |0   |0    |
+|Neoproterozoic     |13295 |11723|87   |359  |366   |0   |760  |
+|Mesoproterozoic    |6467  |4455 |1184 |466  |157   |0   |205  |
+|Paleoproterozoic   |8323  |4524 |149  |540  |2996  |0   |114  |
+|Proterozoic (indet)|233   |0    |0    |159  |74    |0   |0    |
+|Neoarchean         |1477  |723  |9    |413  |146   |0   |186  |
+|Mesoarchean        |383   |95   |0    |154  |100   |0   |34   |
+|Paleoarchean       |110   |29   |0    |41   |13    |0   |27   |
+|Eoarchaen          |31    |0    |0    |31   |0     |0   |0    |
+|Archean (indet)    |461   |0    |0    |461  |0     |0   |0    |
+|NULL               |5586  |3616 |0    |204  |1495  |273 |0    |
+|TOTAL              |119425|47285|42070|12276|5813  |4192|7791 |
