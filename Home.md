@@ -25,7 +25,7 @@ Markers are sized based on the number of samples
 
 ![](https://github.com/ufarrell/sgp_phase2/blob/1ff63f925d4cb6ed04a65397cf95c26b51177e77/wiki_figs/map_all_sources2.png)
 
-## Lithology
+## Lithology (all)
 
 ![](https://github.com/ufarrell/sgp_phase2/blob/6fea56761be2754678e5ce7c513ae9d80196aab9/wiki_figs/phase2_liths_all.png)
 
