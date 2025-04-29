@@ -62,3 +62,5 @@ Counts are based first on interpreted age, then on ICS age bin where interpreted
 |_Subtotal Archean_ |_2469_ |_847_ |_9_ |_1100_ |_259_ |_0_ |_247_ |
 |NULL |6664 |3632 |0 |204 |1495 |273 |0 |
 |TOTAL |126005 |48162 |42585 |12276 |5813 |4192 |8029 |
+
+(note that the total samples includes some that have no data yet associated)
