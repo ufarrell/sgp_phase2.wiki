@@ -33,7 +33,7 @@ There are six primary sources of data:
 ![](https://github.com/ufarrell/sgp_phase2/blob/c8aea11e5075360f90d032b95a53b79c74561d00/wiki_figs/phase2_by_age.png)
 
 
-**Count samples by age** (based on interpreted age in Ma, geological age bin where interpreted age is not avaialble)
+**Count samples** (based on interpreted age in Ma, geological age bin where interpreted age is not avaialble)
 |age           |all   |sgp  |ngdb |cmibs|ozchem|ags |dmsed|
 |-------------------|------|-----|-----|-----|------|----|-----|
 |Cenozoic           |16514 |697  |14015|591  |4     |9   |1198 |
@@ -58,7 +58,7 @@ There are six primary sources of data:
 **Lithology for all data**
 ![](https://github.com/ufarrell/sgp_phase2/blob/6fea56761be2754678e5ce7c513ae9d80196aab9/wiki_figs/phase2_liths_all.png)
 
-**Lithology by Data Source**
+**Lithology by data source**
 ![](https://github.com/ufarrell/sgp_phase2/blob/be9bc0a479b7e07237f445c14925e50e0bde21aa/wiki_figs/lithologies_phase2.png)
 
 
