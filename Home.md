@@ -20,16 +20,18 @@ There are six primary sources of data:
 
 49% samples from outcrop, 43% are from core (7% unknown, 1% modern/other).
 
+**Map of all sites by data source**
 ![](https://github.com/ufarrell/sgp_phase2/blob/1ff63f925d4cb6ed04a65397cf95c26b51177e77/wiki_figs/map_all_sources2.png)
-Map of all sites by data source
 
 ## Age
 
+**Samples through time, by phase** (age based on interpreted age in Ma)
 ![](https://github.com/ufarrell/sgp_phase2/blob/c8aea11e5075360f90d032b95a53b79c74561d00/wiki_figs/phase1_phase2.png)
-Samples through time, by phase (age based on interpreted age in Ma)
 
+
+**Samples through time, by data source** (age based on interpreted age in Ma)
 ![](https://github.com/ufarrell/sgp_phase2/blob/c8aea11e5075360f90d032b95a53b79c74561d00/wiki_figs/phase2_by_age.png)
-Samples through time, by data source (age based on interpreted age in Ma)(age based on interpreted age in Ma)
+
 
 **Count samples by age** (based on interpreted age in Ma, geological age bin where interpreted age is not avaialble)
 |age           |all   |sgp  |ngdb |cmibs|ozchem|ags |dmsed|
@@ -53,10 +55,10 @@ Samples through time, by data source (age based on interpreted age in Ma)(age ba
 
 ## Lithology
 
+**Lithology for all data**
 ![](https://github.com/ufarrell/sgp_phase2/blob/6fea56761be2754678e5ce7c513ae9d80196aab9/wiki_figs/phase2_liths_all.png)
 
-### By Data Source
-
+**Lithology by Data Source**
 ![](https://github.com/ufarrell/sgp_phase2/blob/be9bc0a479b7e07237f445c14925e50e0bde21aa/wiki_figs/lithologies_phase2.png)
 
 
