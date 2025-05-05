@@ -25,17 +25,13 @@ Map of all sites by data source
 
 ## Age
 
-### By Phase
 ![](https://github.com/ufarrell/sgp_phase2/blob/c8aea11e5075360f90d032b95a53b79c74561d00/wiki_figs/phase1_phase2.png)
-(age based on interpreted age in Ma)
-
-### By Data Source
+Samples through time, by phase (age based on interpreted age in Ma)
 
 ![](https://github.com/ufarrell/sgp_phase2/blob/c8aea11e5075360f90d032b95a53b79c74561d00/wiki_figs/phase2_by_age.png)
-(age based on interpreted age in Ma)
+Samples through time, by data source (age based on interpreted age in Ma)(age based on interpreted age in Ma)
 
-### Count samples
-
+**Count samples by age** (based on interpreted age in Ma, geological age bin where interpreted age is not avaialble)
 |age           |all   |sgp  |ngdb |cmibs|ozchem|ags |dmsed|
 |-------------------|------|-----|-----|-----|------|----|-----|
 |Cenozoic           |16514 |697  |14015|591  |4     |9   |1198 |
