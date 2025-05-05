@@ -64,5 +64,13 @@ There are six primary sources of data:
 
 ![](https://github.com/ufarrell/sgp_phase2/blob/be9bc0a479b7e07237f445c14925e50e0bde21aa/wiki_figs/lithologies_phase2.png)
 
+## Data
+
+The diagram below summarizes the count of individual results for each category of analytes. Categories are based on those used on our search website (http://sgp-search.io/).
+
+![](https://github.com/ufarrell/sgp_phase2/blob/051737d444cc419108592b4af11729dbef9f189c/wiki_figs/phase2_anacat_bydatasource.png)
+
+A full table of analytes and the number of results is available here (LINK). Note that we store data as reported in the original publications. Thus we have, for example, values for both Al and Al2O3. On the SGP search website the original data can be found within the "Analyses" search. In "Simple" and "Detailed" searches the oxides are converted to elements, units are standardized and replicates are averaged.
+
 
 *Counts on this wiki are for samples which are a) publicly available and b) have associated data. The live database includes some samples which do not yet have associated data, and some samples/data which are not public - e.g. see discussion about CARE principles for indigenous data governance https://www.gida-global.org/care. Note that some samples (USGS standards) are associated with multiple data sources.
