@@ -55,7 +55,7 @@ There are six primary sources of data:
 
 ## Lithology
 
-**Lithology for all data**
+**Lithology for all samples**
 
 ![](https://github.com/ufarrell/sgp_phase2/blob/6fea56761be2754678e5ce7c513ae9d80196aab9/wiki_figs/phase2_liths_all.png)
 
