@@ -15,11 +15,12 @@ There are six primary sources of data:
 5. [AGS](https://github.com/ufarrell/sgp_phase2/wiki/5.-AGS): six datasets from Alberta Geological Survey Digital Data.
 6. [DM-SED](https://github.com/ufarrell/sgp_phase2/wiki/6.-DM-SED): a subset of data compiled for the Deep-Time Marine Sedimentary Element Database of Lai et al. 2025 https://doi.org/10.5194/essd-17-1613-2025.
 
-## Map all sites, by data source 
-
+## Geography
 **19734** sites from **84** countries/oceans.
 
 49% samples from outcrop, 43% are from core (7% unknown, 1% modern/other).
+
+### Map all sites by data source
 
 ![](https://github.com/ufarrell/sgp_phase2/blob/1ff63f925d4cb6ed04a65397cf95c26b51177e77/wiki_figs/map_all_sources2.png)
 
@@ -31,7 +32,7 @@ There are six primary sources of data:
 
 ![](https://github.com/ufarrell/sgp_phase2/blob/be9bc0a479b7e07237f445c14925e50e0bde21aa/wiki_figs/lithologies_phase2.png)
 
-## Samples Through Time
+## Time
 
 ### By Phase
 ![](https://github.com/ufarrell/sgp_phase2/blob/c8aea11e5075360f90d032b95a53b79c74561d00/wiki_figs/phase1_phase2.png)
