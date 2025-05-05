@@ -20,9 +20,8 @@ There are six primary sources of data:
 
 49% samples from outcrop, 43% are from core (7% unknown, 1% modern/other).
 
-### By data source
-
 ![](https://github.com/ufarrell/sgp_phase2/blob/1ff63f925d4cb6ed04a65397cf95c26b51177e77/wiki_figs/map_all_sources2.png)
+Map of all sites by data source
 
 ## Age
 
