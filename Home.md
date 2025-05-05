@@ -24,14 +24,6 @@ There are six primary sources of data:
 
 ![](https://github.com/ufarrell/sgp_phase2/blob/1ff63f925d4cb6ed04a65397cf95c26b51177e77/wiki_figs/map_all_sources2.png)
 
-## Lithology
-
-![](https://github.com/ufarrell/sgp_phase2/blob/6fea56761be2754678e5ce7c513ae9d80196aab9/wiki_figs/phase2_liths_all.png)
-
-### Lithology by Data Source
-
-![](https://github.com/ufarrell/sgp_phase2/blob/be9bc0a479b7e07237f445c14925e50e0bde21aa/wiki_figs/lithologies_phase2.png)
-
 ## Age
 
 ### By Phase
@@ -62,5 +54,15 @@ There are six primary sources of data:
 |Archean (indet)    |461   |0    |0    |461  |0     |0   |0    |
 |NULL               |5586  |3616 |0    |204  |1495  |273 |0    |
 |TOTAL              |119425|47285|42070|12276|5813  |4192|7791 |
+
+
+## Lithology
+
+![](https://github.com/ufarrell/sgp_phase2/blob/6fea56761be2754678e5ce7c513ae9d80196aab9/wiki_figs/phase2_liths_all.png)
+
+### Lithology by Data Source
+
+![](https://github.com/ufarrell/sgp_phase2/blob/be9bc0a479b7e07237f445c14925e50e0bde21aa/wiki_figs/lithologies_phase2.png)
+
 
 *Counts on this wiki are for samples which are a) publicly available and b) have associated data. The live database includes some samples which do not yet have associated data, and some samples/data which are not public - e.g. see discussion about CARE principles for indigenous data governance https://www.gida-global.org/care. Note that some samples (USGS standards) are associated with multiple data sources.
