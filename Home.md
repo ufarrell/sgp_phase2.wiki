@@ -33,7 +33,7 @@ There are six primary sources of data:
 ![](https://github.com/ufarrell/sgp_phase2/blob/c8aea11e5075360f90d032b95a53b79c74561d00/wiki_figs/phase2_by_age.png)
 
 
-**Count samples** (based on interpreted age in Ma, geological age bin where interpreted age is not avaialble)
+**Count samples** (based on interpreted age in Ma, geological age bin where interpreted age is not available)
 |age           |all   |sgp  |ngdb |cmibs|ozchem|ags |dmsed|
 |-------------------|------|-----|-----|-----|------|----|-----|
 |Cenozoic           |16514 |697  |14015|591  |4     |9   |1198 |
