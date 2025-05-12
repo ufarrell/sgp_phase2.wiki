@@ -86,6 +86,25 @@ For discussion of CAS (carbonate-associated sulfate) methods see papers by Gill 
 
 ### Carbon
 
-Total organic carbon (TOC) is most commonly determined by elemental analysis (EA) after removal of carbonate with an acid treatment (usually HCl). In some cases only EA is mentioned, but its possible/likely that the acid step occurred, nevertheless it is not included if not explicitly stated. CMIBS data comes with the method of combustion and infrared, which is almost certainly equivalent to SGP CS-EA or EA. In SGP the combustion is considered  If TOC is determined by difference i.e. total carbon - total inorganic carbon, no experimental step is included. 
+**Notes**
 
-CMIBS method: Total carbon, carbonate carbon and organic carbon by an unspecified detection method after combustion; acid digestion may precede combustion for all but total C and total S.
+Total organic carbon (**TOC**) is most commonly determined by elemental analysis (EA, CS-EA, or CHNS-EA - usually LECO) after removal of carbonate with an acid treatment (usually HCl). In some cases only EA is mentioned, but its possible/likely that the acid step occurred, nevertheless it is not included if not explicitly stated. In some cases the acid type is not specified, although it is likely HCl these are coded as "Decarb" only. If TOC is determined by difference i.e. total carbon - total inorganic carbon, no experimental step is included. 
+
+CMIBS data comes with a method "Total carbon, carbonate carbon and organic carbon by an unspecified detection method after combustion; acid digestion may precede combustion for all but total C and total S". These have the experimental method "CB" and no analytical method. 
+
+CMIBS data also comes with the method "Forms of carbon and forms of sulfur by infrared detection after combustion; acid digestion may precede combustion for all but total C and total S". This is almost certainly equivalent to the SGP method of CS-EA or EA, usually by LECO. In SGP the combustion is considered an integral part of the EA process, and not coded separately. For the moment, the CMIBS data has the experimental code "CB" and the analytical code "IR", but these may be merged in the future.
+
+Some data from SGS labs have the method "Leach / Furnace / IR"  - this is also most likely the equivalent of CS-EA or EA.
+
+Total Inorganic Carbon (TIC) is usually determined by difference (Total Carbon - Total Organic Carbon), by acid treatment and mass-loss/gravimetry and stoichiometry (see also "Carbonate" in the next section), or by coulometry. 
+
+
+
+
+
+
+
+
+
+
+
