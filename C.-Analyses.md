@@ -166,8 +166,12 @@ In these methods, the acid and strength are specified.
 |Fe-carb      |114      |HCl(24h/cold)   |Cold HCl (1M or 10%) for 24hr (Raiswell et al. 1994)|ICP:MS                        |
 |Ca-carb      |79       |NH4Ac(1M)       |1M ammonium acetate                |ICP:MS                        |
 |Pb-carb, Th-carb, U-carb|42       |HNO3(5%)_AE(HBr-HCl)|5% HNO3, converted with HBr, anion exchange chromatography|Q-ICP:MS                      |
-
-
-
-
+|I/Ca, I/[Ca+Mg]|910      |HNO3(3%)_TA     |HNO3, tertiary amine solution      |ICP:MS, Q-ICP:MS              |
+|I/[Ca+Mg]    |47       |HNO3(3%)        |3% nitric acid                     |ICP:MS                        |
+|**Carbonate**    |      |||                       |
+|CaCO3, Carbonate|5390     |HCl(decarb)     |Decarbonated with HCl              |ML, VOL                       |
+|CaCO3, Carbonate|1447     |NULL            |NULL                               |COUL, HAWK, N/A, STOICH       |
+|CaCO3        |1407     |MA4             |HNO3/HClO4/HF/HCl                  |ICP:ES                        |
+|Carbonate    |309      |Decarb          |Decarbonated (no details provided) |EA-CF-IRMS, ML                |
+|CaCO3        |59       |SeqA            |Sodium acetate extraction, 48hr, 50degC (Poulton and Canfield 2005)|ICP:MS                        |
 
