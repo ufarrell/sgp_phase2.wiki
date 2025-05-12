@@ -183,7 +183,8 @@ The overwhelming majority of carbonate-carbon isotopes are determined by IRMS wi
 |Carbonate    |309      |Decarb          |Decarbonated (no details provided) |EA-CF-IRMS, ML                |
 |CaCO3        |59       |SeqA            |Sodium acetate extraction, 48hr, 50degC (Poulton and Canfield 2005)|ICP:MS                        |
 |**Carbonate isotopes**   || |||
-|DELTA_C13_CARB|10968    |H3PO4           |Phosphoric acid                    |CF-IRMS, CRDS, EA-IRMS, GC-IRMS, IRMS|
-|DELTA_C13_CARB|768      |NULL            |NULL                               |EA-IRMS, IRMS, MassBal, N/A, SIMS|
-|DELTA_C13_CARB|84       |Roast_380deg    |Roasted at 380degC                 |IRMS                          |
+|DELTA_C13_CARB, DELTA_O18_CARB|21369    |H3PO4           |Phosphoric acid                    |CF-IRMS, CRDS, EA-IRMS, GC-IRMS, IRMS|
+|DELTA_C13_CARB, DELTA_O18_CARB|1401     |NULL            |NULL                               |EA-IRMS, IRMS, MassBal, N/A, SIMS|
+|DELTA_C13_CARB, DELTA_O18_CARB|164      |Roast_380deg    |Roasted at 380degC                 |IRMS                          |
+|DELTA_O18_CARB|115      |LaserFluor      |Laser fluorination                 |IRMS                          |
 
