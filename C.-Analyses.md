@@ -154,6 +154,7 @@ The overwhelming majority of carbonate-carbon isotopes are determined by IRMS wi
 
 |analyte(s)   |count_res|code            |translation                        |ana_method(s)                 |
 |-------------|---------|----------------|-----------------------------------|------------------------------|
+|**Carbonate-phase Elements** || ||              |
 |Al-carb, As-carb, Ba-carb, Ca-carb, Cd-carb, Ce-carb, Co-carb, Cr-carb, Cs-carb, Cu-carb, Dy-carb, Er-carb, Eu-carb, Fe-carb, Ga-carb, Gd-carb, Ge-carb, Hf-carb, Ho-carb, La-carb, Li-carb, Lu-carb, Mg-carb, Mn-carb, Mo-carb, Nb-carb, Nd-carb, Ni-carb, P-carb, Pb-carb, Pr-carb, Rb-carb, Re-carb, Sb-carb, Sc-carb, Se-carb, Sm-carb, Sn-carb, Sr-carb, Ta-carb, Tb-carb, Th-carb, Ti-carb, Tl-carb, Tm-carb, U-carb, V-carb, W-carb, Y-carb, Yb-carb, Zn-carb, Zr-carb|15538    |AcOH(0.85N)     |0.85N acetic acid                  |ICP:MS-HR                     |
 |Al-carb, Ca-carb, Ce-carb, Dy-carb, Er-carb, Eu-carb, Fe-carb, Gd-carb, Ho-carb, La-carb, Lu-carb, Mg-carb, Mn-carb, Nd-carb, Pr-carb, Sm-carb, Sr-carb, Tb-carb, Tm-carb, Y-carb, Yb-carb|9370     |HNO3(2%)        |2% nitric acid                     |ICP:ES, ICP:MS, Q-ICP:MS      |
 |Al-carb, Ba-carb, Ca-carb, Ce-carb, Co-carb, Dy-carb, Er-carb, Fe-carb, Gd-carb, K-carb, La-carb, Mg-carb, Mn-carb, Mo-carb, Na-carb, Nd-carb, P-carb, Pr-carb, Rb-carb, Sm-carb, Sr-carb, Th-carb, Ti-carb, Tl-carb, U-carb, V-carb, Zn-carb|4219     |HCl(1N)         |1N hydrochloric acid               |ICP:ES, ICP:ES/MS, ICP:MS, Q-ICP:MS, QQQ-ICP:MS|
@@ -172,6 +173,7 @@ The overwhelming majority of carbonate-carbon isotopes are determined by IRMS wi
 |Fe-carb      |114      |HCl(24h/cold)   |Cold HCl (1M or 10%) for 24hr (Raiswell et al. 1994)|ICP:MS                        |
 |Ca-carb      |79       |NH4Ac(1M)       |1M ammonium acetate                |ICP:MS                        |
 |Pb-carb, Th-carb, U-carb|42       |HNO3(5%)_AE(HBr-HCl)|5% HNO3, converted with HBr, anion exchange chromatography|Q-ICP:MS                      |
+|**I/Ca** |     | | |        |
 |I/Ca, I/[Ca+Mg]|910      |HNO3(3%)_TA     |HNO3, tertiary amine solution      |ICP:MS, Q-ICP:MS              |
 |I/[Ca+Mg]    |47       |HNO3(3%)        |3% nitric acid                     |ICP:MS                        |
 |**Carbonate**    |      |||                       |
