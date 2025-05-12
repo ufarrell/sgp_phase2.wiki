@@ -24,7 +24,7 @@ Creating unique, simple, yet informative codes, is a particular challenge in thi
 * Gill et al. 2008 https://doi.org/10.1016/j.gca.2008.07.001 (carbonate-associated sulfate)
 * Wotte et al. 2012 https://doi.org/10.1016/j.chemgeo.2012.07.020 (carbonate-associated sulfate)
 * Rice et al. 1993 https://doi.org/10.1016/0009-2541(93)90103-P (acid-volatile sulfur)
-* Others: Lord 1982, Raiswell (1994, 2011), Berner 1970
+* _Others_: Lord 1982, Raiswell (1994, 2011), Berner 1970
 
 **Notes**
 
