@@ -79,3 +79,7 @@ For discussion of CAS (carbonate-associated sulfate) methods see papers by Gill 
 |DELTA_S34_CAS                         |11  |NaOCl/HCl/BaCl2     |NaOCl(bleach), HCl, BaCl2 (summary in Gill et al. 2008)|IRMS                                   |
 |DELTA_S34_OBS                         |66  |SeqOBS              |Sequential sulfur extraction AVS/CRS/CB/BaCl2          |EA-IRMS                                |
 |DELTA_S34, DELTA_S34_CAS, DELTA_S34_PY|1188|NULL                |NULL                                                   |EA-CF-IRMS, EA-IRMS, IRMS, N/A         |
+
+###Carbon
+
+
