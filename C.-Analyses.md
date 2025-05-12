@@ -44,11 +44,9 @@ Creating unique, simple, yet informative codes, is a particular challenge in thi
 
 In SGP the overwhelming majority of sequential iron/targeted iron extractions are done using the method of Poulton and Canfield 2005, (SeqA, SeqB, SeqC), along with pyrite-iron measurements sensu Canfield et al. 1986 (CRS).
 
-For total iron, see elements below.
+For total iron and total sulfur, see Elements section below.
 
 Some studies have modified the SeqA method for Fe-carb extraction by time or temperature. In one case carbonate iron is defined based on the cold HCl method of Raiswell. Similarly, there is one modification of SeqB by time (6h instead of 2h).
-
-One other outlier is Calvert and Karlin 1991, where Fe-py was measured in the following way: “Soluble iron was measured by leaching samples with 12N HCl for 1 min (Raiswell et al. 1988), separating the aqueous phase by centrifugation and determining the dissolved iron concentration by flame atomic absorption spectrophotometry. The S in the acid-leached residues was then determined by combustion/amperometric titration. These S values were corrected for weight loss during acid treatment and for elemental S, the latter using the method of Bartlett and Skoog (1954), and were assumed to represent pyrite-S.” This was coded as HCl(12N/1min/boil) and “CAT”.
 
 Pyrite-iron, pyrite, sulfur and pyrite-sulfur are sometimes ambiguously named in tables and/or not mentioned in the methods e.g. tables with “pyrite” or “py” in a header instead of “Fe-py”, or a column for sulfur but no discussion of method, such that it could be S-py by CRS, or S measured along with carbon/other elements.
 
