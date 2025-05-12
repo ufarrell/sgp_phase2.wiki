@@ -21,6 +21,7 @@ Creating unique, simple, yet informative codes, is a particular challenge in thi
 **Commonly cited method papers**
 * Poulton and Canfield 2005 https://doi.org/10.1016/j.chemgeo.2004.09.003 (sequential iron)
 * Canfield et al. 1986 https://doi.org/10.1016/0009-2541(86)90078-1 (pyrite)
+* Wotte et al. 2012 https://doi.org/10.1016/j.chemgeo.2012.07.020 (carbonate-associated sulfur)
 * Rice et al. 1993 https://doi.org/10.1016/0009-2541(93)90103-P (acid-volatile sulfur)
 * Lord 1982 (pyrite), Raiswell (1994, 2011), Berner 1970 (Fe-HCl)
 
@@ -73,8 +74,8 @@ S-org and S-SO4 values are mostly sourced from the USGS-NGDB database, with no a
 |Fe-HCl, Fe-py        |698      |HCl(12N/1min/boil)   |Boiling 12N HCl for 1min (Berner 1970)                             |AAS, CAT, FSP, ICP:MS, N/A                         |
 |Fe-AVS, Fe-HCl, Fe-py|282      |NULL                 |NULL                                                               |CS-EA, N/A                                         |
 |**Sulfur**    |||||
-|CAS              |69       |NaCl/NaOCl/HCl/BaCl2|NaCl and NaOCl(bleach), HCl, BaCl2                     |STOICH                             |
-|CAS              |94       |NaCl/NaOCl/HCl      |NaCl and NaOCl(bleach), HCl                            |Q-ICP:MS                           |
 |CAS              |226      |NaCl(rep)/HCl/BaCl2 |NaCl (repeated leaches), HCl, BaCl2 (Wotte et al. 2012)|EA-CF-IRMS, EA-IRMS, ICP:MS, STOICH|
 |CAS              |101      |NaCl/HCl/BaCl2      |NaCl (single leach), HCl, BaCl2                        |STOICH                             |
+|CAS              |94       |NaCl/NaOCl/HCl      |NaCl and NaOCl(bleach), HCl                            |Q-ICP:MS                           |
+|CAS              |69       |NaCl/NaOCl/HCl/BaCl2|NaCl and NaOCl(bleach), HCl, BaCl2                     |STOICH                             |
 |AVS, S_ORG, S_SO4|1087     |NULL                |NULL                                                   |N/A, TS-NAVS                       |
