@@ -103,7 +103,7 @@ Total Inorganic Carbon (TIC) is usually determined by difference (Total Carbon -
 |------------|---------|----------------|-------------------------------------------|-----------------------------------------------------------------|
 |TOC         |26877    |NULL            |NULL                                       |COUL, CS-EA, EA, EA-CF-IRMS, EA-IRMS, HAWK, N/A, REP, SRA, TC-TIC|
 |TOC         |16271    |HCl(decarb)     |Decarbonated with HCl                      |CHNS-EA, CS-EA, EA, EA-CF-IRMS, EA-IRMS, IR, IRMS, N/A           |
-|TOC         |2994     |Decarb          |Decarbonation (no details provided)        |CS-EA, EA-CF-IRMS, EA-IRMS, REP                                  |
+|TOC         |2994     |Decarb          |Decarbonated (no details provided)        |CS-EA, EA-CF-IRMS, EA-IRMS, REP                                  |
 |TOC         |1894     |CB              |Combustion/ashing                          |CHNS-EA, COUL, IR, N/A, TC                                       |
 |TOC         |701      |WO_H2SO4        |Wet oxidation with H2SO4 (CMIBS method)    |GRAV                                                             |
 |TOC         |202      |HCl(decarb)_MA2b|Decarbonated with HCl, HCl/HF              |EA                                                               |
@@ -116,7 +116,7 @@ Total Inorganic Carbon (TIC) is usually determined by difference (Total Carbon -
 |TIC         |13208    |NULL            |NULL                                       |COUL, CS-EA, EA, EA-IRMS, HAWK, N/A, TC-TOC, TTR, VOL            |
 |TIC         |1521     |HCl(decarb)     |Decarbonated with HCl                      |CS-EA, IR, ML                                                    |
 |TIC         |726      |H3PO4           |Phosphoric acid                            |CS-EA, EA, IRMS                                                  |
-|TIC         |326      |Decarb          |Decarbonation (no details provided)        |COUL, EA, ML                                                     |
+|TIC         |326      |Decarb          |Decarbonated (no details provided)        |COUL, EA, ML                                                     |
 |TIC         |313      |HClO4           |Perchloric acid                            |COUL, COUL_TT                                                    |
 |TIC         |115      |CB              |Combustion/ashing                          |EA, IR, N/A                                                      |
 |TIC         |34       |LeachFurnace    |Leach and furnace (SGS method)             |IR                                                               |
