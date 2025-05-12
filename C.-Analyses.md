@@ -16,10 +16,6 @@ This category describes any experimental methods applied before a sample is anal
 
 Creating unique, simple, yet informative codes, is a particular challenge in this case. As a result this dictionary has been extensively revised since Phase 1, prompted in particular by the addition of new carbonate and metal isotope data, and based on discussions with collaborators most familiar with the data. Further revision is anticipated as we continue these discussions and add new kinds of data. While we aim to maintain stability in our dictionary terms, improving data quality is the first priority — so users should be aware that this dictionary in particular may not remain static.
 
-In the case of SGP data, information from the published methods section is cut-and-paste into the free text 'analysis_notes' column.
-
-Some analytical methods are not necessarily associated with an experimental method, which partly accounts for the relatively high proportion of empty (NULL) values.
-
 ### Iron and Sulfur
 
 **Commonly cited method papers**
