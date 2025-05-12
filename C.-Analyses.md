@@ -79,13 +79,12 @@ For discussion of CAS (carbonate-associated sulfate) methods see papers by Gill 
 |CAS              |69       |NaCl/NaOCl/HCl/BaCl2|NaCl and NaOCl(bleach), HCl, BaCl2                     |STOICH                             |
 |AVS, S_ORG, S_SO4|1087     |NULL                |NULL                                                   |N/A, TS-NAVS                       |
 |**Sulfur Isotopes**    ||     |                               |                  
-|DELTA_S34_PY     |6965     |CRS                 |Chromous chloride reduction (Canfield et al. 1986)     |Heated with 6M HCl and chromium chloride under anoxic conditions, sulfur trapped by silver nitrate, precipitated as silver sulfide.|CF-IRMS, EA-CF-IRMS, EA-IRMS, IRMS, N/A|
-|DELTA_S34        |420      |HCl(decarb)         |Decarbonization with HCl                               |Treated with HCl to remove carbonate. A variety of different concentrations, temperatures and times are used.|EA-IRMS                                |
-|DELTA_S34        |71       |CB                  |Combustion/ashing                                      |Combustion/ashing                  |EA-IRMS                                |
-|DELTA_S34_CAS    |245      |NaCl(rep)/HCl/BaCl2 |NaCl (repeated leaches), HCl, BaCl2 (Wotte et al. 2012)|Repeated NaCl leaching, HCl, precipitation of BaSO4 with BaCl2. Method of Wotte et al. 2012.|EA-CF-IRMS, EA-IRMS                    |
-|DELTA_S34_CAS    |194      |NaCl/NaOCl/HCl/BaCl2|NaCl and NaOCl(bleach), HCl, BaCl2                     |Treated with NaCl and NaOCl, HCl, BaCl2 to precipitate BaSO4.|EA-IRMS                                |
-|DELTA_S34_CAS, DELTA_S34_GYP|72       |NaCl/HCl/BaCl2      |NaCl (single leach), HCl, BaCl2                        |Single leach with NaCl, HCl, precipitation of BaSO4 with BaCl2. |EA-IRMS                                |
-|DELTA_S34_CAS    |11       |NaOCl/HCl/BaCl2     |NaOCl(bleach), HCl, BaCl2 (summary in Gill et al. 2008)|Treated with sodium hypochlorite (NaOCl), HCl, BaCl2 to precipitate BaSO4. Modified Burdett et al. (1987) method, as summarized in Gill et al. (2008).|IRMS                                   |
-|DELTA_S34_OBS    |66       |SeqOBS              |Sequential sulfur extraction AVS/CRS/CB/BaCl2          |Sequential wet chemical extraction for organically-bound sulfur - AVS with cold HCl, CRS, combustion, precipitation as BaSO4 using BaCl2 +/- treatment with NaCl|EA-IRMS                                |
-|DELTA_S34, DELTA_S34_CAS, DELTA_S34_PY|1188     |NULL                |NULL                                                   |NULL                               |EA-CF-IRMS, EA-IRMS, IRMS, N/A         |
-
+|DELTA_S34_PY                          |6965|CRS                 |Chromous chloride reduction (Canfield et al. 1986)     |CF-IRMS, EA-CF-IRMS, EA-IRMS, IRMS, N/A|
+|DELTA_S34                             |420 |HCl(decarb)         |Decarbonization with HCl                               |EA-IRMS                                |
+|DELTA_S34                             |71  |CB                  |Combustion/ashing                                      |EA-IRMS                                |
+|DELTA_S34_CAS                         |245 |NaCl(rep)/HCl/BaCl2 |NaCl (repeated leaches), HCl, BaCl2 (Wotte et al. 2012)|EA-CF-IRMS, EA-IRMS                    |
+|DELTA_S34_CAS                         |194 |NaCl/NaOCl/HCl/BaCl2|NaCl and NaOCl(bleach), HCl, BaCl2                     |EA-IRMS                                |
+|DELTA_S34_CAS, DELTA_S34_GYP          |72  |NaCl/HCl/BaCl2      |NaCl (single leach), HCl, BaCl2                        |EA-IRMS                                |
+|DELTA_S34_CAS                         |11  |NaOCl/HCl/BaCl2     |NaOCl(bleach), HCl, BaCl2 (summary in Gill et al. 2008)|IRMS                                   |
+|DELTA_S34_OBS                         |66  |SeqOBS              |Sequential sulfur extraction AVS/CRS/CB/BaCl2          |EA-IRMS                                |
+|DELTA_S34, DELTA_S34_CAS, DELTA_S34_PY|1188|NULL                |NULL                                                   |EA-CF-IRMS, EA-IRMS, IRMS, N/A         |
