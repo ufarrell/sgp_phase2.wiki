@@ -99,7 +99,30 @@ Some data from SGS labs have the method "Leach / Furnace / IR"  - this is also m
 Total Inorganic Carbon (TIC) is usually determined by difference (Total Carbon - Total Organic Carbon), by acid treatment and mass-loss/gravimetry and stoichiometry (see also "Carbonate" in the next section), or by coulometry. 
 
 
-
+|analyte_code|count_res|exp_method_code |exp_method_translation                     |ana_methods                                                      |
+|------------|---------|----------------|-------------------------------------------|-----------------------------------------------------------------|
+|TOC         |26877    |NULL            |NULL                                       |COUL, CS-EA, EA, EA-CF-IRMS, EA-IRMS, HAWK, N/A, REP, SRA, TC-TIC|
+|TOC         |16271    |HCl(decarb)     |Decarbonated with HCl                      |CHNS-EA, CS-EA, EA, EA-CF-IRMS, EA-IRMS, IR, IRMS, N/A           |
+|TOC         |2994     |Decarb          |Decarbonation (no details provided)        |CS-EA, EA-CF-IRMS, EA-IRMS, REP                                  |
+|TOC         |1894     |CB              |Combustion/ashing                          |CHNS-EA, COUL, IR, N/A, TC                                       |
+|TOC         |701      |WO_H2SO4        |Wet oxidation with H2SO4 (CMIBS method)    |GRAV                                                             |
+|TOC         |202      |HCl(decarb)_MA2b|Decarbonated with HCl, HCl/HF              |EA                                                               |
+|TOC         |130      |500deg          |Heated to 500degC                          |LOI                                                              |
+|TOC         |128      |Acid_CB         |Acidified before Dumas combustion technique|VD                                                               |
+|TOC         |70       |H2SO3           |Sulfurous acid                             |EA-CF-IRMS                                                       |
+|TOC         |45       |LeachFurnace    |Leach and furnace (SGS method)             |IR                                                               |
+|TOC         |26       |MA3             |HNO3/HCl/HF                                |CS-EA                                                            |
+|TOC         |12       |Digest          |Unspecified digestion (CMIBS method)       |ICP:MS                                                           |
+|TIC         |13208    |NULL            |NULL                                       |COUL, CS-EA, EA, EA-IRMS, HAWK, N/A, TC-TOC, TTR, VOL            |
+|TIC         |1521     |HCl(decarb)     |Decarbonated with HCl                      |CS-EA, IR, ML                                                    |
+|TIC         |726      |H3PO4           |Phosphoric acid                            |CS-EA, EA, IRMS                                                  |
+|TIC         |326      |Decarb          |Decarbonation (no details provided)        |COUL, EA, ML                                                     |
+|TIC         |313      |HClO4           |Perchloric acid                            |COUL, COUL_TT                                                    |
+|TIC         |115      |CB              |Combustion/ashing                          |EA, IR, N/A                                                      |
+|TIC         |34       |LeachFurnace    |Leach and furnace (SGS method)             |IR                                                               |
+|C           |13696    |CB              |Combustion/ashing                          |CHNS-EA, COUL, CS-EA, IR, N/A, TC                                |
+|C           |11001    |NULL            |NULL                                       |CS-EA, EA, EA-IRMS, GRAV, GRAV_FLUX, IR, N/A, REP                |
+|C           |6        |Digest          |Unspecified digestion (CMIBS method)       |WC                                                               |
 
 
 
