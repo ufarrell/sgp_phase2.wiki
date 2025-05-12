@@ -19,10 +19,10 @@ Creating unique, simple, yet informative codes, is a particular challenge in thi
 ### Iron and Sulfur
 
 **Commonly cited method papers**
-* Poulton and Canfield 2005 https://doi.org/10.1016/j.chemgeo.2004.09.003 
-* Canfield et al. 1986 https://doi.org/10.1016/0009-2541(86)90078-1 
-* Aller et al. 1986, Lord 1982, Raiswell (1994, 2011), Berner 1970
-* Rice et al. 1993 https://doi.org/10.1016/0009-2541(93)90103-P  
+* Poulton and Canfield 2005 https://doi.org/10.1016/j.chemgeo.2004.09.003 (sequential iron)
+* Canfield et al. 1986 https://doi.org/10.1016/0009-2541(86)90078-1 (pyrite)
+* Rice et al. 1993 https://doi.org/10.1016/0009-2541(93)90103-P (acid-volatile sulfur)
+* Lord 1982 (pyrite), Raiswell (1994, 2011), Berner 1970 (Fe-HCl)
 
 **Labs** 
 * Stanford University  
