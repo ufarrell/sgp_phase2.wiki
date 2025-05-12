@@ -178,4 +178,8 @@ In these methods, the acid and strength are specified.
 |CaCO3        |1407     |MA4             |HNO3/HClO4/HF/HCl                  |ICP:ES                        |
 |Carbonate    |309      |Decarb          |Decarbonated (no details provided) |EA-CF-IRMS, ML                |
 |CaCO3        |59       |SeqA            |Sodium acetate extraction, 48hr, 50degC (Poulton and Canfield 2005)|ICP:MS                        |
+|**Carbonate isotopes**   || |||
+|DELTA_C13_CARB|10968    |H3PO4           |Phosphoric acid                    |CF-IRMS, CRDS, EA-IRMS, GC-IRMS, IRMS|
+|DELTA_C13_CARB|768      |NULL            |NULL                               |EA-IRMS, IRMS, MassBal, N/A, SIMS|
+|DELTA_C13_CARB|84       |Roast_380deg    |Roasted at 380degC                 |IRMS                          |
 
