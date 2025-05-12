@@ -12,7 +12,7 @@ Some of the external data sources (USGS-NGDB, USGS-CMIBS, AGS, OZCHEM) had metho
 
 ## Analytical Methods
 
-The diagram below illustrates the proportion of individual results for each analytical method. Some methods have been simplified/concatenated for clarity (e.g. XRF includes ED-XRF WD-XRF and XRF). See here (LINK) for a full list of analytical methods.
+The diagram below illustrates the proportion of individual results for each analytical method. Some methods have been simplified/concatenated for clarity. See here (LINK) for a full list of analytical methods.
 
 ## Experimental Methods
 
