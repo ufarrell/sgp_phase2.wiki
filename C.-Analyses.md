@@ -23,10 +23,10 @@ Some analytical methods are not necessarily associated with an experimental meth
 ### Iron and Sulfur
 
 **Key Method Papers**
-Poulton and Canfield 2005 https://doi.org/10.1016/j.chemgeo.2004.09.003 
-Canfield et al. 1986 https://doi.org/10.1016/0009-2541(86)90078-1 
-Rice et al. 1993 https://doi.org/10.1016/0009-2541(93)90103-P 
-Aller et al. 1986, Lord 1982, Raiswell (1994, 2011), Berner 1970 
+* Poulton and Canfield 2005 https://doi.org/10.1016/j.chemgeo.2004.09.003 
+* Canfield et al. 1986 https://doi.org/10.1016/0009-2541(86)90078-1 
+* Aller et al. 1986, Lord 1982, Raiswell (1994, 2011), Berner 1970
+* Rice et al. 1993 https://doi.org/10.1016/0009-2541(93)90103-P  
 
 **Labs** 
 * Stanford University  
@@ -47,6 +47,8 @@ Aller et al. 1986, Lord 1982, Raiswell (1994, 2011), Berner 1970
 **Notes**
 
 In SGP the overwhelming majority of sequential iron/targeted iron extractions are done using the method of Poulton and Canfield 2005, (SeqA, SeqB, SeqC), along with pyrite-iron measurements sensu Canfield et al. 1986 (CRS).
+
+For total iron, see elements below.
 
 Some studies have modified the SeqA method for Fe-carb extraction by time or temperature. In one case carbonate iron is defined based on the cold HCl method of Raiswell. Similarly, there is one modification of SeqB by time (6h instead of 2h).
 
