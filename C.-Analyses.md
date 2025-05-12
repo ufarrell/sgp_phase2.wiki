@@ -123,6 +123,7 @@ Total Inorganic Carbon (TIC) is usually determined by difference (Total Carbon -
 |C           |13696    |CB              |Combustion/ashing                          |CHNS-EA, COUL, CS-EA, IR, N/A, TC                                |
 |C           |11001    |NULL            |NULL                                       |CS-EA, EA, EA-IRMS, GRAV, GRAV_FLUX, IR, N/A, REP                |
 |C           |6        |Digest          |Unspecified digestion (CMIBS method)       |WC                                                               |
+|**Organic carbon isotopes**|||||
 |DELTA_C13_ORG|10204|HCl(decarb)     |Decarbonated with HCl              |CF-IRMS, EA-CF-IRMS, EA-IRMS, IRMS|
 |DELTA_C13_ORG|1915|NULL            |NULL                               |EA-CF-IRMS, EA-IRMS, IRMS, N/A|
 |DELTA_C13_ORG|704 |Decarb          |Decarbonated (no details provided)|EA-CF-IRMS, EA-IRMS           |
