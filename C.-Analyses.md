@@ -26,22 +26,6 @@ Creating unique, simple, yet informative codes, is a particular challenge in thi
 * Rice et al. 1993 https://doi.org/10.1016/0009-2541(93)90103-P (acid-volatile sulfur)
 * Others: Lord 1982, Raiswell (1994, 2011), Berner 1970
 
-**Labs** 
-* Stanford University  
-* University of Southern Denmark  
-* University of California Riverside  
-* State China University of Geosciences Wuhan  
-* Harvard University 
-* Newcastle University
-* Virginia Tech
-* University of Leeds
-* McGill University
-* Chinese Academy of Sciences Beijing
-* China University of Geosciences Beijing
-* Chinese Academy of Sciences Nanjing
-* Central Michigan University
-* University of Waterloo
-
 **Notes**
 
 In SGP the overwhelming majority of sequential iron/targeted iron extractions are done using the method of Poulton and Canfield 2005, (SeqA, SeqB, SeqC), along with pyrite-iron measurements sensu Canfield et al. 1986 (CRS).
