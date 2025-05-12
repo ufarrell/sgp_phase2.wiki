@@ -88,7 +88,7 @@ For discussion of CAS (carbonate-associated sulfate) methods see papers by Gill 
 
 **Notes**
 
-Total organic carbon (**TOC**) is most commonly determined by elemental analysis (EA, CS-EA, or CHNS-EA - usually LECO) after removal of carbonate with an acid treatment (usually HCl). In some cases only EA is mentioned, but its possible/likely that the acid step occurred, nevertheless it is not included if not explicitly stated. In some cases the acid type is not specified, although it is likely HCl these are coded as "Decarb" only. If TOC is determined by difference i.e. total carbon - total inorganic carbon, no experimental step is included. 
+Total organic carbon (**TOC**) is most commonly determined by elemental analysis (EA, CS-EA, or CHNS-EA - usually LECO) after removal of carbonate with an acid treatment (usually HCl). In some cases only EA is mentioned - it is possible/likely that the acid step occurred, but it is only included if explicitly stated. In some cases the acid type is not specified, although HCl is most likely used - these cases are coded as "Decarb" only. If TOC is determined by difference (total carbon - total inorganic carbon) no experimental step is included. 
 
 CMIBS data comes with a method "Total carbon, carbonate carbon and organic carbon by an unspecified detection method after combustion; acid digestion may precede combustion for all but total C and total S". These have the experimental method "CB" and no analytical method. 
 
