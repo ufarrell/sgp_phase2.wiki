@@ -44,7 +44,7 @@ Creating unique, simple, yet informative codes, is a particular challenge in thi
 
 In SGP the overwhelming majority of sequential iron/targeted iron extractions are done using the method of Poulton and Canfield 2005, (SeqA, SeqB, SeqC), along with pyrite-iron measurements sensu Canfield et al. 1986 (CRS).
 
-For total iron and total sulfur, see Elements section below.
+For total iron see Elements section below.
 
 Some studies have modified the SeqA method for Fe-carb extraction by time or temperature. In one case carbonate iron is defined based on the cold HCl method of Raiswell. Similarly, there is one modification of SeqB by time (6h instead of 2h).
 
@@ -52,8 +52,13 @@ Pyrite-iron, pyrite, sulfur and pyrite-sulfur are sometimes ambiguously named in
 
 In 2025, after the addition of “-carb” analytes, which represent targeted carbonate phases, after a light acid digest, the analyte codes for sequentially extracted iron were changed to Fe-carb(seq), Fe-ox(seq), Fe-mag(seq), to avoid confusion between Fe-carb from SeqA method and Fe-carb from a light leach.
 
+CAS (carbonate-associated sulfur) is the most common sulfur phase, and methods are usually a variation of the 
+
+S-org and S-SO4 values are mostly sourced from the USGS-NGDB database, with no associated methods.
+
 |analyte(s)           |count_res|code      |translation                                             |ana_method(s)                                        |
 |---------------------|---------|---------------------|-------------------------------------------------------------------|---------------------------------------------------|
+|**iron **        | | |                                        |                                    |
 |Fe-carb(seq)         |15741    |SeqA                 |Sodium acetate extraction, 48hr, 50degC (Poulton and Canfield 2005)|AAS, FSP, ICP:ES, ICP:MS, N/A, Q-ICP:MS, QQQ-ICP:MS|
 |Fe-carb(seq)         |135      |SeqA(24h)            |Sodium acetate extraction, 24hr                                    |AAS, Q-ICP:MS                                      |
 |Fe-carb(seq)         |59       |SeqA(RoomTemp)       |Sodium acetate extraction, 48hr, room temperature                  |ICP:MS                                             |
