@@ -137,6 +137,15 @@ Total Inorganic Carbon (TIC) is usually determined by difference (Total Carbon -
 
 ### Carbonate proxies
 
+In Phase2 (cut-paste here)
+
+In these methods, the acid and strength are specified.
+
+* Rongemaille et al. 2011 https://doi.org/10.1016/j.chemgeo.2011.05.001
+* Kalderon-Asael et al. 2021
+* Zhang et al. (2018, 2019)
+* White et al. 2018
+
 |analyte(s)   |count_res|code            |translation                        |ana_method(s)                 |
 |-------------|---------|----------------|-----------------------------------|------------------------------|
 |Al-carb, As-carb, Ba-carb, Ca-carb, Cd-carb, Ce-carb, Co-carb, Cr-carb, Cs-carb, Cu-carb, Dy-carb, Er-carb, Eu-carb, Fe-carb, Ga-carb, Gd-carb, Ge-carb, Hf-carb, Ho-carb, La-carb, Li-carb, Lu-carb, Mg-carb, Mn-carb, Mo-carb, Nb-carb, Nd-carb, Ni-carb, P-carb, Pb-carb, Pr-carb, Rb-carb, Re-carb, Sb-carb, Sc-carb, Se-carb, Sm-carb, Sn-carb, Sr-carb, Ta-carb, Tb-carb, Th-carb, Ti-carb, Tl-carb, Tm-carb, U-carb, V-carb, W-carb, Y-carb, Yb-carb, Zn-carb, Zr-carb|15538    |AcOH(0.85N)     |0.85N acetic acid                  |ICP:MS-HR                     |
