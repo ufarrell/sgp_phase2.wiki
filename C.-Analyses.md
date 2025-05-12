@@ -201,34 +201,32 @@ See the papers above for detailed discussion and figures.
 In SGP we have no code for the first step, which is for modern sediments.
 
 SGP codes for the Ruttenberg method are 
-SeqAphos
-SeqBphos
-SeqCphos
-SeqDphos
+* SeqAphos
+* SeqBphos
+* SeqCphos
+* SeqDphos
 
 SGP codes for the Thompson method are
-SeqAphos
-SeqBphos
-SeqCphos
-SeqDphos(mod)
-SeqEphos(mod)
-SeqFphos(mod)
+* SeqAphos
+* SeqBphos
+* SeqCphos
+* SeqDphos(mod)
+* SeqEphos(mod)
+* SeqFphos(mod)
 
 The first three steps are shared. SeqFphos(mod) is the same procedure as SeqDphos of Ruttenberg, but in a different place sequentially. 
 
 Any sum of components is stored in the proxy table. These include: 
-345	"P-FeT"	"P-Fe1+P-mag+P-Fe2"
-344	"P-react"	"P-Fe+P-auth+P-org"
-42	"P-tot"		"P-Fe1+P-auth+P-mag+P-Fe2+P-det+P-org"
+
+* P-FeT = P-Fe1+P-mag+P-Fe2
+* P-react = P-Fe+P-auth+P-org
+* P-tot = P-Fe1+P-auth+P-mag+P-Fe2+P-det+P-org
 
 There is variability in how analytes are reported in papers, especially P-fe/Fe1 and P-det.
 
-SGP uses P-Fe1 for the analyte measured from the first step (SeqAPhos), whether or not the new or old sequential method is used (i.e. there can be studies where “P-Fe1” was measured but “P-Fe2” was not).
+SGP uses **P-Fe1** for the analyte measured from the first step (SeqAPhos), whether or not the new or old sequential method is used (i.e. there can be studies where “P-Fe1” was measured but “P-Fe2” was not).
 
-SGP uses P-det for the analyte measured from the third step (SeqCPhos), whether or not the new or old sequential method is used. P-cryst and Px1 are variations:
-Thompson et al. 2019 state that “The Pdet step of the original SEDEX procedure has been redefined as Pcryst, and represents crystalline apatite which may include recrystallized CFA as well as detrital apatite of igneous or metamorphic origin”. However, note that they use both Pdet and Pcryst in the paper (Pdet in table 3 and Pcryst in figures)
-Creveling et al. 2014 (pre-dating Thompson) use the variation Px1, and their method is described as a “modified version of Ruttenberg”. 
-Bowyer et al. 2020 and 2023 cite the Thompson method but use P-det in the data tables.
+SGP uses **P-det** for the analyte measured from the third step (SeqCPhos), whether or not the new or old sequential method is used. P-cryst and Px1 are variations: Thompson et al. 2019 state that “The Pdet step of the original SEDEX procedure has been redefined as Pcryst, and represents crystalline apatite which may include recrystallized CFA as well as detrital apatite of igneous or metamorphic origin”. However, note that they use both Pdet and Pcryst in the paper (Pdet in table 3 and Pcryst in figures). Creveling et al. 2014 (pre-dating Thompson) use the variation Px1, and their method is described as a “modified version of Ruttenberg”. Bowyer et al. 2020 and 2023 cite the Thompson method but use P-det in the data tables.
 
-One rogue method “SeqC+Ephos_Guilbaud” was added to account for a modification of Guilbaud et al. 2020. This method code might be changed if more like this appear -  for now this is the only example. In this case reported P-det is likely to be a s
+One outlier method “SeqC+Ephos_Guilbaud” was added to account for a modification of Guilbaud et al. 2020. This method code might be changed if more like this appear - for now this is the only example. (In this case reported P-det is likely to be a sum of measured components (not explicitly stated) and should technically be in the proxy table). 
 
