@@ -50,7 +50,7 @@ For total iron see Elements section below.
 
 Some studies have modified the SeqA method for Fe-carb extraction by time or temperature. In one case carbonate iron is defined based on the cold HCl method of Raiswell. Similarly, there is one modification of SeqB by time (6h instead of 2h).
 
-Pyrite-iron, pyrite, sulfur and pyrite-sulfur are sometimes ambiguously named in tables and/or not mentioned in the methods e.g. tables with “pyrite” or “py” in a header instead of “Fe-py”, or a column for sulfur but no discussion of method, such that it could be S-py by CRS, or S measured along with carbon/other elements. Similarly, the method used to determine total sulfur is often ambiguous or not discussed at all.
+Pyrite-iron, pyrite, sulfur and pyrite-sulfur are sometimes ambiguously named in tables and/or not mentioned in the methods e.g. tables with “pyrite” or “py” in a header instead of “Fe-py”, or a column for sulfur but no discussion of method, such that it could be S-py by CRS, or S measured along with carbon/other elements. Similarly, the method used to determine total sulfur is often ambiguous or not discussed at all, although an assumption can sometimes be confidently made based on associated data.
 
 In 2025, after the addition of “-carb” analytes, which represent targeted carbonate phases, after a light acid digest, the analyte codes for sequentially extracted iron were changed to Fe-carb(seq), Fe-ox(seq), Fe-mag(seq), to avoid confusion between Fe-carb from SeqA method and Fe-carb from a light leach.
 
