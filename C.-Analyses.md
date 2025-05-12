@@ -58,7 +58,7 @@ S-org and S-SO4 values are mostly sourced from the USGS-NGDB database, with no a
 
 |analyte(s)           |count_res|code      |translation                                             |ana_method(s)                                        |
 |---------------------|---------|---------------------|-------------------------------------------------------------------|---------------------------------------------------|
-|**iron **        | | |                                        |                                    |
+|**Iron**        | | |                                        |                                    |
 |Fe-carb(seq)         |15741    |SeqA                 |Sodium acetate extraction, 48hr, 50degC (Poulton and Canfield 2005)|AAS, FSP, ICP:ES, ICP:MS, N/A, Q-ICP:MS, QQQ-ICP:MS|
 |Fe-carb(seq)         |135      |SeqA(24h)            |Sodium acetate extraction, 24hr                                    |AAS, Q-ICP:MS                                      |
 |Fe-carb(seq)         |59       |SeqA(RoomTemp)       |Sodium acetate extraction, 48hr, room temperature                  |ICP:MS                                             |
@@ -72,9 +72,7 @@ S-org and S-SO4 values are mostly sourced from the USGS-NGDB database, with no a
 |Fe-AVS               |22       |AVS_HCl(6N)          |6N HCl distillation for acid volatile sulfur                       |STOICH                                             |
 |Fe-HCl, Fe-py        |698      |HCl(12N/1min/boil)   |Boiling 12N HCl for 1min (Berner 1970)                             |AAS, CAT, FSP, ICP:MS, N/A                         |
 |Fe-AVS, Fe-HCl, Fe-py|282      |NULL                 |NULL                                                               |CS-EA, N/A                                         |
-
-|analyte(s)    |count_res|code     |translation                                 |ana_method(s)                        |
-|-----------------|---------|--------------------|-------------------------------------------------------|-----------------------------------|
+|**Sulfur**    |||||
 |CAS              |69       |NaCl/NaOCl/HCl/BaCl2|NaCl and NaOCl(bleach), HCl, BaCl2                     |STOICH                             |
 |CAS              |94       |NaCl/NaOCl/HCl      |NaCl and NaOCl(bleach), HCl                            |Q-ICP:MS                           |
 |CAS              |226      |NaCl(rep)/HCl/BaCl2 |NaCl (repeated leaches), HCl, BaCl2 (Wotte et al. 2012)|EA-CF-IRMS, EA-IRMS, ICP:MS, STOICH|
