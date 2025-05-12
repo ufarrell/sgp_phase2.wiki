@@ -22,7 +22,7 @@ Some analytical methods are not necessarily associated with an experimental meth
 
 ### Iron and Sulfur
 
-**Key Method Papers**
+**Commonly cited method papers**
 * Poulton and Canfield 2005 https://doi.org/10.1016/j.chemgeo.2004.09.003 
 * Canfield et al. 1986 https://doi.org/10.1016/0009-2541(86)90078-1 
 * Aller et al. 1986, Lord 1982, Raiswell (1994, 2011), Berner 1970
