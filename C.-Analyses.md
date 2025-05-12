@@ -32,11 +32,11 @@ Creating unique, simple, yet informative codes, is a particular challenge in thi
 
 **Notes**
 
-In SGP the overwhelming majority of sequential iron/targeted iron extractions are done using the method of Poulton and Canfield 2005, (SeqA, SeqB, SeqC), along with pyrite-iron measurements sensu Canfield et al. 1986 (CRS).
+In SGP the overwhelming majority of **sequential iron**/targeted iron extractions are done using the method of Poulton and Canfield 2005, (SeqA, SeqB, SeqC), along with **pyrite-iron** measurements sensu Canfield et al. 1986 (CRS).
 
-Published FeHR, FeHR/FeT and Fe-py/FeHR are stored in the SGP database as well as the component parts. On the website, the presented values are calculated based on the provided component parts in the first instance. Published values are used if components are not available.
+Published **FeHR, FeHR/FeT and Fe-py/FeHR** are stored in the SGP database as well as the component parts. On the website, the presented values are calculated based on the provided component parts in the first instance. Published values are used if components are not available.
 
-For total iron see Elements section below.
+For **total iron** see Elements section below.
 
 Some studies have modified the SeqA method for Fe-carb extraction by time or temperature. In one case carbonate iron is defined based on the cold HCl method of Raiswell. Similarly, there is one modification of SeqB by time (6h instead of 2h).
 
@@ -44,7 +44,7 @@ Pyrite-iron, pyrite, total sulfur and pyrite-sulfur are sometimes ambiguously na
 
 In 2025, after the addition of “-carb” analytes, which represent targeted carbonate phases, after a light acid digest, the analyte codes for sequentially extracted iron were changed to Fe-carb(seq), Fe-ox(seq), Fe-mag(seq), to avoid confusion between Fe-carb from SeqA method and Fe-carb from a light leach.
 
-For discussion of CAS (carbonate-associated sulfate) methods see papers by Gill et al., and Wotte et al. 2012. Variations include repetition of the NaCl leach step, and the addition or not of bleach. In some cases CAS is determined stoichimetrically based on the mass of the BaSO4 precipitate. In other cases SO4 may be directly measured with ICP:MS or along with isotopes using EA-IRMS. Sometimes it is not directly specified in the methods, and an assumption has been made. S-org and S-SO4 values are mostly sourced from the USGS-NGDB database, with no associated methods.
+For discussion of **CAS** (carbonate-associated sulfate) methods see papers by Gill et al., and Wotte et al. 2012. Variations include repetition of the NaCl leach step, and the addition or not of bleach. In some cases CAS is determined stoichimetrically based on the mass of the BaSO4 precipitate. In other cases SO4 may be directly measured with ICP:MS or along with isotopes using EA-IRMS. Sometimes it is not directly specified in the methods, and an assumption has been made. S-org and S-SO4 values are mostly sourced from the USGS-NGDB database, with no associated methods.
 
 
 
