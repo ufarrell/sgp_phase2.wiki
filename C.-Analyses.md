@@ -58,14 +58,14 @@ S-org and S-SO4 values are mostly sourced from the USGS-NGDB database, with no a
 
 |analyte(s)           |count_res|code      |translation                                             |ana_method(s)                                        |
 |---------------------|---------|---------------------|-------------------------------------------------------------------|---------------------------------------------------|
-|_**Iron** _       | | |                                        |                                    |
-|**Fe-carb(seq)**         |**15741**    |SeqA                 |Sodium acetate extraction, 48hr, 50degC (Poulton and Canfield 2005)|AAS, FSP, ICP:ES, ICP:MS, N/A, Q-ICP:MS, QQQ-ICP:MS|
+|**Iron**      | | |                                        |                                    |
+|Fe-carb(seq)         |15741    |SeqA                 |Sodium acetate extraction, 48hr, 50degC (Poulton and Canfield 2005)|AAS, FSP, ICP:ES, ICP:MS, N/A, Q-ICP:MS, QQQ-ICP:MS|
 |Fe-carb(seq)         |135      |SeqA(24h)            |Sodium acetate extraction, 24hr                                    |AAS, Q-ICP:MS                                      |
 |Fe-carb(seq)         |59       |SeqA(RoomTemp)       |Sodium acetate extraction, 48hr, room temperature                  |ICP:MS                                             |
-|**Fe-ox(seq)**           |**15613**    |SeqB                 |Sodium dithionite extraction, 2hr (Poulton and Canfield 2005)      |AAS, FSP, ICP:ES, ICP:MS, N/A, Q-ICP:MS, QQQ-ICP:MS|
+|Fe-ox(seq)          |15613    |SeqB                 |Sodium dithionite extraction, 2hr (Poulton and Canfield 2005)      |AAS, FSP, ICP:ES, ICP:MS, N/A, Q-ICP:MS, QQQ-ICP:MS|
 |Fe-ox(seq)           |201      |SeqB(6h)             |Sodium dithionite extraction, 6hr                                  |AAS                                                |
-|**Fe-mag(seq)**          |**15719**    |SeqC                 |Ammonium oxalate extraction, 6hr (Poulton and Canfield 2005)       |AAS, FSP, ICP:ES, ICP:MS, N/A, Q-ICP:MS, QQQ-ICP:MS|
-|**Fe-py**                |**15273**    |CRS                  |Chromous chloride reduction (Canfield et al. 1986)                 |EA-CF-IRMS, STOICH                                 |
+|Fe-mag(seq)          |15719    |SeqC                 |Ammonium oxalate extraction, 6hr (Poulton and Canfield 2005)       |AAS, FSP, ICP:ES, ICP:MS, N/A, Q-ICP:MS, QQQ-ICP:MS|
+|Fe-py                |15273    |CRS                  |Chromous chloride reduction (Canfield et al. 1986)                 |EA-CF-IRMS, STOICH                                 |
 |Fe-py                |5        |Lord1982             |Pyrite sensu Lord 1982                                             |ICP:ES                                             |
 |Fe-py                |38       |CB                   |Combustion/ashing                                                  |STOICH                                             |
 |Fe-AVS               |10       |AVS_HCl(6N/hot)_SnCl2|Hot 6N HCl acid-volatile sulfur extraction (Rice et al. 1993)      |STOICH                                             |
