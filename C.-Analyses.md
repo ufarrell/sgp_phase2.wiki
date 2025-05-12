@@ -54,9 +54,7 @@ Pyrite-iron, pyrite, sulfur and pyrite-sulfur are sometimes ambiguously named in
 
 In 2025, after the addition of “-carb” analytes, which represent targeted carbonate phases, after a light acid digest, the analyte codes for sequentially extracted iron were changed to Fe-carb(seq), Fe-ox(seq), Fe-mag(seq), to avoid confusion between Fe-carb from SeqA method and Fe-carb from a light leach.
 
-CAS (carbonate-associated sulfate) 
-
-S-org and S-SO4 values are mostly sourced from the USGS-NGDB database, with no associated methods.
+For discussion of CAS (carbonate-associated sulfate) methods see papers by Gill et al., and Wotte 2012. S-org and S-SO4 values are mostly sourced from the USGS-NGDB database, with no associated methods.
 
 |analyte(s)           |count_res|code      |translation                                             |ana_method(s)                                        |
 |---------------------|---------|---------------------|-------------------------------------------------------------------|---------------------------------------------------|
