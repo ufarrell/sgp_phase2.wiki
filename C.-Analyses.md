@@ -21,9 +21,10 @@ Creating unique, simple, yet informative codes, is a particular challenge in thi
 **Commonly cited method papers**
 * Poulton and Canfield 2005 https://doi.org/10.1016/j.chemgeo.2004.09.003 (sequential iron)
 * Canfield et al. 1986 https://doi.org/10.1016/0009-2541(86)90078-1 (pyrite)
-* Wotte et al. 2012 https://doi.org/10.1016/j.chemgeo.2012.07.020 (carbonate-associated sulfur)
+* Gill et al. 2008 https://doi.org/10.1016/j.gca.2008.07.001 (carbonate-associated sulfate)
+* Wotte et al. 2012 https://doi.org/10.1016/j.chemgeo.2012.07.020 (carbonate-associated sulfate)
 * Rice et al. 1993 https://doi.org/10.1016/0009-2541(93)90103-P (acid-volatile sulfur)
-* Lord 1982 (pyrite), Raiswell (1994, 2011), Berner 1970 (Fe-HCl)
+* Others: Lord 1982, Raiswell (1994, 2011), Berner 1970
 
 **Labs** 
 * Stanford University  
@@ -53,7 +54,7 @@ Pyrite-iron, pyrite, sulfur and pyrite-sulfur are sometimes ambiguously named in
 
 In 2025, after the addition of “-carb” analytes, which represent targeted carbonate phases, after a light acid digest, the analyte codes for sequentially extracted iron were changed to Fe-carb(seq), Fe-ox(seq), Fe-mag(seq), to avoid confusion between Fe-carb from SeqA method and Fe-carb from a light leach.
 
-CAS (carbonate-associated sulfur) is the most common sulfur phase, and methods are usually a variation of the 
+CAS (carbonate-associated sulfate) 
 
 S-org and S-SO4 values are mostly sourced from the USGS-NGDB database, with no associated methods.
 
