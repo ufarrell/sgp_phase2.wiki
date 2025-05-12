@@ -67,3 +67,11 @@ In 2025, after the addition of “-carb” analytes, which represent targeted ca
 |Fe-AVS               |22       |AVS_HCl(6N)          |6N HCl distillation for acid volatile sulfur                       |STOICH                                             |
 |Fe-HCl, Fe-py        |698      |HCl(12N/1min/boil)   |Boiling 12N HCl for 1min (Berner 1970)                             |AAS, CAT, FSP, ICP:MS, N/A                         |
 |Fe-AVS, Fe-HCl, Fe-py|282      |NULL                 |NULL                                                               |CS-EA, N/A                                         |
+
+|analyte(s)    |count_res|code     |translation                                 |ana_method(s)                        |
+|-----------------|---------|--------------------|-------------------------------------------------------|-----------------------------------|
+|CAS              |69       |NaCl/NaOCl/HCl/BaCl2|NaCl and NaOCl(bleach), HCl, BaCl2                     |STOICH                             |
+|CAS              |94       |NaCl/NaOCl/HCl      |NaCl and NaOCl(bleach), HCl                            |Q-ICP:MS                           |
+|CAS              |226      |NaCl(rep)/HCl/BaCl2 |NaCl (repeated leaches), HCl, BaCl2 (Wotte et al. 2012)|EA-CF-IRMS, EA-IRMS, ICP:MS, STOICH|
+|CAS              |101      |NaCl/HCl/BaCl2      |NaCl (single leach), HCl, BaCl2                        |STOICH                             |
+|AVS, S_ORG, S_SO4|1087     |NULL                |NULL                                                   |N/A, TS-NAVS                       |
