@@ -96,7 +96,7 @@ CMIBS data also comes with the method "Forms of carbon and forms of sulfur by in
 
 Some data from SGS labs have the method "Leach / Furnace / IR"  - this is also most likely the equivalent of CS-EA or EA.
 
-Total Inorganic Carbon (TIC) is usually determined by difference (Total Carbon - Total Organic Carbon), by acid treatment and mass-loss/gravimetry and stoichiometry (see also "Carbonate" in the next section), or by coulometry. 
+Total Inorganic Carbon (TIC) is usually determined by difference (Total Carbon - Total Organic Carbon), by acid treatment and mass-loss/gravimetry (see also "Carbonate" in the next section), or by coulometry. Some TIC values have an acid experimental method and EA as the analytical method - this is for direct EA with an acidification module. (SHOULD I CHANGE THIS CODE? Ambiguous between the acid treatment to remove the carbonate and then mass-loss calculation?).
 
 
 |analyte_code|count_res|exp_method_code |exp_method_translation                     |ana_methods                                                      |
