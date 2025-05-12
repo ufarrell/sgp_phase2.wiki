@@ -56,6 +56,11 @@ In 2025, after the addition of “-carb” analytes, which represent targeted ca
 
 For discussion of CAS (carbonate-associated sulfate) methods see papers by Gill et al., and Wotte et al. 2012. Variations include repetition of the NaCl leach step, and the addition or not of bleach. In some cases CAS is determined stoichimetrically based on the mass of the BaSO4 precipitate. In other cases SO4 may be directly measured with ICP:MS or along with isotopes using EA-IRMS. Sometimes it is not directly specified in the methods, and an assumption has been made. S-org and S-SO4 values are mostly sourced from the USGS-NGDB database, with no associated methods.
 
+In SGP FeHR, FeHR/FeT and Fe-py/FeHR are calculated based on the provided component parts in the first instance. Published values are used if components are not available.
+
+
+
+
 |analyte(s)           |count_res|code      |translation                                             |ana_method(s)                                        |
 |---------------------|---------|---------------------|-------------------------------------------------------------------|---------------------------------------------------|
 |**Iron**      | | |                                        |                                    |
