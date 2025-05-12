@@ -6,6 +6,10 @@ The diagram below summarizes the count of individual results for each category o
 
 Note that we store data as reported in the original publications. Thus we have, for example, values for both Al and Al2O3. On the SGP search website the original data can be found within the "Analyses" search. In "Simple" and "Detailed" searches the oxides are converted to elements, units are standardized and replicates are averaged.
 
+Collaborators are asked to submit csv versions of their data when possible (especially welcome where the published version is PDF only). However they do not usually supply detailed methodological information - that information is coded by SGP from the published papers and data tables.
+
+Some of the external data sources (USGS-NGDB, USGS-CMIBS, AGS, OZCHEM) had methodological information. Where possible we matched to existing SGP method codes. The original codes (if any) are stored in the lab_method_code column (also used to store codes from commercial laboratories). In some cases, new method codes were created in the SGP dictionaries. These were made in instances where a new method was genuinely needed i.e. something not yet seen in SGP data. However, in some cases new codes were added for methods which are likely to be the same or similar to existing codes, but could not be confidently/definitively matched, or could be matched but only with some loss of information. Some codes, therefore, include the data source in brackets e.g. (CMIBS method), indicating that the method code likely only applies to data from that source. This latter category includes cases where the external data source was less detailed (e.g. USGS-NGDB 'total digest' and 'partial digest'), but also cases where SGP was less detailed (e.g. ED-XRF for CMIBS, XRF only for SGP). In some cases, the codes entered from an external data source were subsequently adopted for SGP data.
+
 ## Analytical Methods
 
 The diagram below illustrates the proportion of individual results for each analytical method. Some methods have been simplified/concatenated for clarity (e.g. XRF includes ED-XRF WD-XRF and XRF). See here (LINK) for a full list of analytical methods.
