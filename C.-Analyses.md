@@ -146,6 +146,10 @@ In these methods, the acid and strength are specified.
 * Zhang et al. (2018, 2019)
 * White et al. 2018
 
+**Carbonate** is sometimes short-handed as 'CaCO3' in data tables, even where methods used clearly could be extracting other carbonate types (iron carbonate, dolomite etc.). On the SGP website these are all presented as 'Carbonate'. In the database, some are still recorded as 'CaCO3' where that was the published column header in data tables.
+
+
+
 |analyte(s)   |count_res|code            |translation                        |ana_method(s)                 |
 |-------------|---------|----------------|-----------------------------------|------------------------------|
 |Al-carb, As-carb, Ba-carb, Ca-carb, Cd-carb, Ce-carb, Co-carb, Cr-carb, Cs-carb, Cu-carb, Dy-carb, Er-carb, Eu-carb, Fe-carb, Ga-carb, Gd-carb, Ge-carb, Hf-carb, Ho-carb, La-carb, Li-carb, Lu-carb, Mg-carb, Mn-carb, Mo-carb, Nb-carb, Nd-carb, Ni-carb, P-carb, Pb-carb, Pr-carb, Rb-carb, Re-carb, Sb-carb, Sc-carb, Se-carb, Sm-carb, Sn-carb, Sr-carb, Ta-carb, Tb-carb, Th-carb, Ti-carb, Tl-carb, Tm-carb, U-carb, V-carb, W-carb, Y-carb, Yb-carb, Zn-carb, Zr-carb|15538    |AcOH(0.85N)     |0.85N acetic acid                  |ICP:MS-HR                     |
