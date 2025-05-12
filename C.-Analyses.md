@@ -148,6 +148,8 @@ In these methods, the acid and strength are specified.
 
 **Carbonate** is sometimes short-handed as 'CaCO3' in data tables, even where methods used clearly could be extracting other carbonate types (iron carbonate, dolomite etc.). On the SGP website these are all presented as 'Carbonate'. In the database, some are still recorded as 'CaCO3' where that was the published column header in data tables.
 
+The overwhelming majority of carbonate-carbon isotopes are determined by IRMS with an associated carbonate preparation device (e.g. Kiel III, Gasbench, NuCarb etc.) which uses H3PO4.
+
 
 
 |analyte(s)   |count_res|code            |translation                        |ana_method(s)                 |
