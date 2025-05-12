@@ -132,8 +132,8 @@ Total Inorganic Carbon (TIC) is usually determined by difference (Total Carbon -
 |DELTA_C13_ORG|104 |MA2b            |HCl/HF                             |EA-IRMS                       |
 |DELTA_C13_ORG|79  |H2SO3           |Sulfurous acid                     |EA-CF-IRMS                    |
 |**Rock Eval Pyrolysis/HAWK/Source Rock Analysis**|    |                |                                   |                              |
-|S1, S2, S3, Tmax           |7875|Decarb          |Decarbonated (no details provided) |REP                           |
 |S1, S2, S3, Tmax  |25599|NULL            |NULL                               |HAWK, REP, SRA, N/A                |
+|S1, S2, S3, Tmax           |7875|Decarb          |Decarbonated (no details provided) |REP                           |
 
 ### Carbonate proxies
 
