@@ -102,7 +102,7 @@ Some data from SGS labs have the method "Leach / Furnace / IR"  - this is also m
 Total Inorganic Carbon (TIC) is usually determined by difference (Total Carbon - Total Organic Carbon), by acid treatment and mass-loss/gravimetry (see also "Carbonate" in the next section), or by coulometry. Some TIC values have an acid experimental method "HCl(decarb)" and EA as the analytical method - this is for direct EA with an acidification module (rather than HCl(decarb) and mass loss/stoichiometry). (SHOULD I CHANGE THIS CODE? Ambiguous between the acid treatment to remove the carbonate and then mass-loss calculation?).
 
 
-|analyte_code|count_res|exp_method_code |exp_method_translation                     |ana_methods                                                      |
+|analyte(s)|count_res|code |translation                     |ana_method(s)                                                      |
 |------------|---------|----------------|-------------------------------------------|-----------------------------------------------------------------|
 |TOC         |26877    |NULL            |NULL                                       |COUL, CS-EA, EA, EA-CF-IRMS, EA-IRMS, HAWK, N/A, REP, SRA, TC-TIC|
 |TOC         |16271    |HCl(decarb)     |Decarbonated with HCl                      |CHNS-EA, CS-EA, EA, EA-CF-IRMS, EA-IRMS, IR, IRMS, N/A           |
@@ -252,7 +252,7 @@ One outlier method “SeqC+Ephos_Guilbaud” was added to account for a modifica
 
 https://youtu.be/2cNkWSPqMo4?si=I7rGSO8dHmWNvRcX
 
-|analyte_code(s)|count_res|code |translation             |ana_method(s)                   |
+|analyte(s)|count_res|code |translation             |ana_method(s)                   |
 |-------------|---------|----------------|-----------------------------------|------------------------------|
 |C:N, DELTA_N15|4027     |HCl(decarb)     |Decarbonated with HCl              |CHNS-EA, EA, EA-CF-IRMS, EA-IRMS, IRMS|
 |C:N, DELTA_N15, DELTA_N15_KER|1736     |NULL            |NULL                               |EA-CF-IRMS, EA-IRMS, IRMS, N/A|
