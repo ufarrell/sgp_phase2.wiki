@@ -296,6 +296,9 @@ As a result, SGP includes a numerical prefix (e.g., "2AE") where publications co
 
 Resins and eluents are generally not included in the purification code, as most isotope systems use standard combinations. However, resins are noted in the full experimental method description. When a non-standard resin is used (e.g., TRU resin instead of UTEVA for uranium), this is included in the code to highlight significant deviations from the norm.
 
+
+***
+
 #### Calcium and Magnesium Isotopes (carbonate)
 
 **Commonly cited method papers**
@@ -320,7 +323,9 @@ For calcium and magnesium isotope analysis in carbonates, automated ion chromato
 |DELTA_Ca44_Ca40_CARB|34       |HCl(0.5N)_CE    |0.5N HCl, cation exchange chromatography|TIMS                          |
 |DELTA_Mg26_CARB|13       |HCl(6N)_CE      |6N HCl, cation exchange chromatography|ICP:MS-MC                     |
 
-#### Cadmium Isotopes (carbonate)
+***
+
+#### Cadmium Isotopes
 
 **Commonly cited method papers**
 Frederiksen et al. 2022 https://doi.org/10.1016/j.scitotenv.2021.150565
