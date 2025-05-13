@@ -295,3 +295,19 @@ Where possible, we also attempt to capture the number of purification steps or c
 As a result, SGP includes a numerical prefix (e.g., "2AE") where publications consistently refer to the number of steps, stages, or columns, and particularly if a distinction is explicitly drawn between methods within one isotope system.
 
 Resins and eluents are generally not included in the purification code, as most isotope systems use standard combinations. However, resins are noted in the full experimental method description. When a non-standard resin is used (e.g., TRU resin instead of UTEVA for uranium), this is included in the code to highlight significant deviations from the norm.
+
+### Calcium and Magnesium Isotopes (carbonate)
+
+**Commonly cited method papers**
+
+* Blättler et al., 2015 http://dx.doi.org/10.1016/j.epsl.2015.03.00
+* Higgins et al., 2018 https://doi.org/10.1016/j.gca.2017.09.046
+* Husson et al., 2015 http://dx.doi.org/10.1016/j.gca.2015.03.012
+
+**Notes**
+
+For calcium and magnesium isotope analysis in carbonates, automated ion chromatography (e.g., Dionex systems) is commonly used. Some studies use traditional gravity-flow columns. Published methods sometimes lack clear detail about the number of purification steps or columns used. Experimental codes include a numerical prefix (e.g. 2AE), to reflect “two-stage” and/or “two sets of columns”, when explicitly stated. 
+
+**BioRad AG MP-50** is the standard resin used (sometimes written only as “MP 50”). 
+
+
