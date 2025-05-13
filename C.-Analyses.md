@@ -310,4 +310,13 @@ For calcium and magnesium isotope analysis in carbonates, automated ion chromato
 
 **BioRad AG MP-50** is the standard resin used (sometimes written only as “MP 50”). 
 
+|analyte(s)|count_res|code |translation             |ana_method(s)                   |
+|-------------|---------|----------------|-----------------------------------|------------------------------|
+|DELTA_Ca44_Ca40_CARB, DELTA_Mg26_CARB|518      |AcOH(dil)_AIC   |Dilute acetic acid (no strength specified),  automated ion chromatography|ICP:MS-MC                     |
+|DELTA_Ca44_Ca40_CARB, DELTA_Mg26_CARB|318      |AcOH(0.1N)_AIC  |0.1N acetic acid, automated ion chromatography|ICP:MS-MC                     |
+|DELTA_Mg26_CARB|125      |HCl(1N)_2CE     |1N HCl, two-step cation ion exchange chromatography|ICP:MS-MC                     |
+|DELTA_Mg26_CARB|69       |HCl(1N)_AIC     |1N HCl, automated ion chromatography|ICP:MS-MC                     |
+|DELTA_Mg26_CARB|39       |HCl(0.5N)_2CE   |0.5N HCl, two-step cation exchange chromatography|ICP:MS-MC                     |
+|DELTA_Ca44_Ca40_CARB|34       |HCl(0.5N)_CE    |0.5N HCl, cation exchange chromatography|TIMS                          |
+|DELTA_Mg26_CARB|13       |HCl(6N)_CE      |6N HCl, cation exchange chromatography|ICP:MS-MC                     |
 
