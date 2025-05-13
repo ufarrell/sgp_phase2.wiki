@@ -149,9 +149,9 @@ In these methods, the acid and strength are specified.
 * Zhang et al. (2018, 2019)
 * White et al. 2018
 
-**Carbonate** is sometimes short-handed as 'CaCO3' in data tables, even where methods used clearly could be extracting other carbonate types (iron carbonate, dolomite etc.). On the SGP website these are all presented as 'Carbonate'. In the database, some are still recorded as 'CaCO3' where that was the published column header in data tables.
+**Carbonate** is sometimes short-handed as 'CaCO3' in data tables, even where methods used clearly could be extracting other carbonate types (iron carbonate, dolomite etc.). On the SGP website these are all presented as 'Carbonate'. In the database, some are still recorded as 'CaCO3' where that was the published column header in data tables. 'CaCO3' with a four-acid digest in the table below is CMIBS data, results from Lewis_2010 with the method 'Major and minor elements by inductively coupled plasma-atomic emission spectrometry after digestion with HF-HCl-HNO3-HClO4; Fe2O3 by computation FeTO3 less FeO'.
 
-The overwhelming majority of carbonate-carbon and oxygen isotopes are determined by IRMS with an associated carbonate preparation device (e.g. Kiel III, Gasbench, NuCarb etc.) which uses H3PO4.
+The overwhelming majority of carbonate-carbon and oxygen isotopes are determined by IRMS with an associated carbonate preparation device (e.g. Kiel III, Gasbench, NuCarb etc.) using phosphoric acid (H3PO4).
 
 
 |analyte(s)   |count_res|code            |translation                        |ana_method(s)                 |
@@ -162,8 +162,8 @@ The overwhelming majority of carbonate-carbon and oxygen isotopes are determined
 |DELTA_C13_CARB, DELTA_O18_CARB|164      |Roast_380deg    |Roasted at 380degC                 |IRMS                          |
 |DELTA_O18_CARB|115      |LaserFluor      |Laser fluorination                 |IRMS                          |
 |**Carbonate**    |      |||                       |
-|CaCO3, Carbonate|5390     |HCl(decarb)     |Decarbonated with HCl              |ML, VOL                       |
-|CaCO3, Carbonate|1447     |NULL            |NULL                               |COUL, HAWK, N/A, STOICH       |
+|Carbonate|5390     |HCl(decarb)     |Decarbonated with HCl              |ML, VOL                       |
+|Carbonate|1447     |NULL            |NULL                               |COUL, HAWK, N/A, STOICH       |
 |CaCO3        |1407     |MA4             |HNO3/HClO4/HF/HCl                  |ICP:ES                        |
 |Carbonate    |309      |Decarb          |Decarbonated (no details provided) |EA-CF-IRMS, ML                |
 |CaCO3        |59       |SeqA            |Sodium acetate extraction, 48hr, 50degC (Poulton and Canfield 2005)|ICP:MS                        |
