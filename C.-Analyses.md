@@ -276,7 +276,9 @@ Metal isotope analysis generally includes
 * measurement by ICP:MS-MC or TIMS/NTIMS
 * mass-bias correction (double-spike/standard sample bracketing)
  
-In SGP the experimental code aims to capture the digestion and purification steps in as much relevant detail as possible. Given the complexity of the methods, and the variability in how methods are described in published papers, some compromises are necessary. These codes are a work in progress, and feedback is welcome.
+In SGP the experimental code aims to capture the digestion and purification steps in as much relevant detail as possible. Thus far we do not include information about double-spike or standard sample bracketing etc. in the code. For the most part, it appears that the approach used is standard in a given isotopic systems. 
+
+Given the complexity of the methods, and the variability in how methods are described in published papers, some compromises are necessary. These codes are a work in progress, and feedback is welcome.
 
 **Digestion**
 
