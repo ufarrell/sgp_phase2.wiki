@@ -320,3 +320,16 @@ For calcium and magnesium isotope analysis in carbonates, automated ion chromato
 |DELTA_Ca44_Ca40_CARB|34       |HCl(0.5N)_CE    |0.5N HCl, cation exchange chromatography|TIMS                          |
 |DELTA_Mg26_CARB|13       |HCl(6N)_CE      |6N HCl, cation exchange chromatography|ICP:MS-MC                     |
 
+#### Cadmium Isotopes (carboante)
+
+**Commonly cited method papers**
+Frederiksen et al. 2022 https://doi.org/10.1016/j.scitotenv.2021.150565
+
+**Notes**
+Thus far based only on one paper in SGP (Fernandes et al. 2025 https://doi.org/10.1016/j.chemgeo.2024.122548), measured along with chromium isotopes (see below).
+
+Resin used is 
+
+|analyte(s)   |count_res|code            |translation                        |ana_method(s)                 |
+|-------------|---------|----------------|-----------------------------------|------------------------------|
+|DELTA_Cd114_CARB|13       |HNO3(0.5M)_3AE  |0.5M HNO3, three step anion exchange chromatography|TIMS                          |
