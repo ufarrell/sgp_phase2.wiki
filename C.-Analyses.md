@@ -252,7 +252,7 @@ One outlier method “SeqC+Ephos_Guilbaud” was added to account for a modifica
 
 **Nitrogen**
 
-The majority of nitrogen isotopes in SGP are run using well-established methods (usually no method paper is cited). δ¹⁵N See above for carbon. C:N ratios are atomic. See element section for other measurements of N.
+The majority of nitrogen isotopes in SGP are run using well-established methods (usually no method paper is cited). See above for carbon. C:N ratios are atomic. See Element section below for other measurements of N.
 
 SGP Proxy Primer: Nitrogen isotopes (Dr. Eva Stüeken) https://youtu.be/2cNkWSPqMo4?si=I7rGSO8dHmWNvRcX
 
