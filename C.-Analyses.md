@@ -149,7 +149,9 @@ In these methods, the acid and strength are specified.
 * Zhang et al. (2018, 2019)
 * White et al. 2018
 
-**Carbonate** is sometimes short-handed as 'CaCO3' in data tables, even where methods used clearly could be extracting other carbonate types (iron carbonate, dolomite etc.). On the SGP website these are all presented as 'Carbonate'. In the database, some are still recorded as 'CaCO3' where that was the published column header in data tables. 'CaCO3' with a four-acid digest in the table below is CMIBS data, results from Lewis_2010 with the method 'Major and minor elements by inductively coupled plasma-atomic emission spectrometry after digestion with HF-HCl-HNO3-HClO4; Fe2O3 by computation FeTO3 less FeO'.
+**Carbonate** is sometimes short-handed as 'CaCO3' in data tables, even where methods used clearly could be extracting other carbonate types (iron carbonate, dolomite etc.). On the SGP website these are all presented as 'Carbonate'. In the database, some are still recorded as 'CaCO3' where that was the published column header in data tables. 
+
+Outliers include 1) 'CaCO3' with a four-acid digest - CMIBS data, results from Lewis_2010 with the method "Major and minor elements by inductively coupled plasma-atomic emission spectrometry after digestion with HF-HCl-HNO3-HClO4; Fe2O3 by computation FeTO3 less FeO". 2) CaCO3 from Stüecken et al after SeqA method: "Calcium and Mg concentrations in the acetic acid fraction were used to determine the relative abundances of CaCO3 and MgCO3 end members in the samples".
 
 The overwhelming majority of carbonate-carbon and oxygen isotopes are determined by IRMS with an associated carbonate preparation device (e.g. Kiel III, Gasbench, NuCarb etc.) using phosphoric acid (H3PO4).
 
