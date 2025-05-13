@@ -192,7 +192,8 @@ The overwhelming majority of carbonate-carbon and oxygen isotopes are determined
 
 ### Nitrogen and Phosphorus
 
-##Phosphorus
+## Phosphorus
+
 **Commonly cited method papers**
 
 * Ruttenberg 1992: https://doi.org/10.4319/lo.1992.37.7.1460
@@ -247,7 +248,7 @@ One outlier method “SeqC+Ephos_Guilbaud” was added to account for a modifica
 |P-det(seq)   |74       |SeqC+Ephos_Guilbaud|SeqC_phos + MA_5 after SeqD_phos   |MolyB                         |
 
 
-##Nitrogen
+## Nitrogen
 
 https://youtu.be/2cNkWSPqMo4?si=I7rGSO8dHmWNvRcX
 
