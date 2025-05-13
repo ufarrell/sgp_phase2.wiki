@@ -26,6 +26,8 @@ See here (LINK) for a full list of experimental methods.
 
 The sections below summarise methods based on the sections on the website. These are organised around experimental methods, which tend to be most specific to each section (whereas the analytical methods are more straightforward, and likely to be used across different groupings).
 
+***
+
 ### Iron and Sulfur
 
 **Commonly cited method papers**
@@ -87,6 +89,8 @@ For discussion of **CAS** (carbonate-associated sulfate) methods see papers by G
 |DELTA_S34_OBS                         |66  |SeqOBS              |Sequential sulfur extraction AVS/CRS/CB/BaCl2          |EA-IRMS                                |
 |DELTA_S34, DELTA_S34_CAS, DELTA_S34_PY|1188|NULL                |NULL                                                   |EA-CF-IRMS, EA-IRMS, IRMS, N/A         |
 
+***
+
 ### Carbon
 
 **Notes**
@@ -137,6 +141,8 @@ Total Inorganic Carbon (TIC) is usually determined by difference (Total Carbon -
 |**Rock Eval Pyrolysis/HAWK/Source Rock Analysis**|    |                |                                   |                              |
 |S1, S2, S3, Tmax  |25599|NULL            |NULL                               |HAWK, REP, SRA, N/A                |
 |S1, S2, S3, Tmax           |7875|Decarb          |Decarbonated (no details provided) |REP                           |
+
+***
 
 ### Carbonate proxies
 
@@ -191,6 +197,8 @@ The overwhelming majority of carbonate-carbon and oxygen isotopes are determined
 |Fe-carb      |114      |HCl(24h/cold)   |Cold HCl (1M or 10%) for 24hr (Raiswell et al. 1994)|ICP:MS                        |
 |Ca-carb      |79       |NH4Ac(1M)       |1M ammonium acetate                |ICP:MS                        |
 |Pb-carb, Th-carb, U-carb|42       |HNO3(5%)_AE(HBr-HCl)|5% HNO3, converted with HBr, anion exchange chromatography|Q-ICP:MS                      |
+
+***
 
 ### Nitrogen and Phosphorus
 
@@ -268,6 +276,8 @@ SGP Proxy Primer: Nitrogen isotopes (Dr. Eva Stüeken) https://youtu.be/2cNkWSPq
 |C:N, DELTA_N15, DELTA_N15_KER, N|3072     |NULL            |NULL                               |EA-CF-IRMS, EA-IRMS, IRMS, N/A|
 
 
+***
+
 ### Metal Isotopes
 
 Metal isotope analysis generally includes
@@ -295,7 +305,6 @@ Where possible, we also attempt to capture the number of purification steps or c
 As a result, SGP includes a numerical prefix (e.g., "2AE") where publications consistently refer to the number of steps, stages, or columns, and particularly if a distinction is explicitly drawn between methods within one isotope system.
 
 Resins and eluents are generally not included in the purification code, as most isotope systems use standard combinations. However, resins are noted in the full experimental method description. When a non-standard resin is used (e.g., TRU resin instead of UTEVA for uranium), this is included in the code to highlight significant deviations from the norm.
-
 
 ***
 
@@ -337,6 +346,8 @@ Thus far based only on one paper in SGP (Fernandes et al. 2025 https://doi.org/1
 |-------------|---------|----------------|-----------------------------------|------------------------------|
 |DELTA_Cd114_CARB|13       |HNO3(0.5M)_3AE  |0.5M HNO3, three step anion exchange chromatography|TIMS                          |
 
+***
+
 #### Chromium Isotopes
 
 **Commonly cited method papers**
@@ -375,5 +386,7 @@ In other papers, a two-step approach is used - anion followed by cation exchange
 |DELTA_Cr53_AUTH|18       |NULL            |NULL                               |CALC                          |
 
  
+***
+
 
 
