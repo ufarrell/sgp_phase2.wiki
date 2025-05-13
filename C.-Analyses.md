@@ -343,7 +343,7 @@ Ball and Bassett, 2000  https://doi.org/10.1016/S0009-2541(00)00189-3
 
 In most cases treatment with ammonium persulfate (NH4)2S2O8 is explicitly mentioned, used to oxidise Cr(III) to Cr(VI) for retention on the AG1-X8 resin. In one example (Bauer et al. 2021, samples run at Yale) potassium peroxidisulfate (K2S2O8) is used. This oxidizing step either takes place prior to the first anion exchange step, or prior to the second.
 
-The common approach is a “three-step” procedure, although depending on the details, purification/separation goals are slightly different:
+A common approach is a “three-step” procedure, although depending on the details, purification/separation goals are slightly different. 
  
 * Anion exchange with AG1-X8 resin
 * > removal of Fe from the samples (Bauer et al. 2021 (Copenhagen)) 
