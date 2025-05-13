@@ -192,7 +192,7 @@ The overwhelming majority of carbonate-carbon and oxygen isotopes are determined
 
 ### Nitrogen and Phosphorus
 
-## Phosphorus
+**Phosphorus**
 
 **Commonly cited method papers**
 
