@@ -10,7 +10,7 @@ Collaborators are asked to submit csv versions of their data when possible (espe
 
 Some of the external data sources (USGS-NGDB, USGS-CMIBS, AGS, OZCHEM) had methodological information. Where possible we matched to existing SGP method codes. The original codes (if any) are stored in the lab_method_code column (also used to store codes from commercial laboratories). 
 
-In some cases, new method codes were created. These were made in instances where a new method was genuinely needed i.e. something not yet seen in SGP data. However, in some cases new codes were added for methods which are likely to be the same or similar to existing codes, but could not be confidently/definitively matched, or could be matched only with some loss of information. This latter category includes cases where the external data source was less detailed (e.g. USGS-NGDB 'total digest' and 'partial digest'), but also cases where SGP was less detailed (e.g. ED-XRF for CMIBS, XRF only for SGP). Some codes include the data source in brackets e.g. (CMIBS method), indicating that the method code is likely specific to that data source. In other cases, new codes entered from an external data source were subsequently adopted for SGP data. In the future, some of these codes might be merged if equivalence can be confirmed.
+In some cases, new method codes were created. These were made in instances where a new method was genuinely needed i.e. something not yet seen in SGP data. However, in some cases new codes were added for methods which are likely to be the same or similar to existing SGP codes, but could not be confidently/definitively matched, or could be matched only with some loss of information. This latter category includes cases where the external data source was less detailed (e.g. USGS-NGDB 'total digest' and 'partial digest'), but also cases where SGP was less detailed (e.g. ED-XRF for CMIBS, XRF only for SGP). Some codes include the data source in brackets e.g. (CMIBS method), indicating that the method code is likely specific to that data source. In the future, some codes might be merged. In some cases new codes entered from an external data source have subsequently been adopted for SGP data. 
 
 ## Analytical Methods
 
@@ -46,14 +46,11 @@ For **total iron** see Elements section below.
 
 Some studies have modified the SeqA method for Fe-carb extraction by time or temperature. In one case carbonate iron is defined based on the cold HCl method of Raiswell. Similarly, there is one modification of SeqB by time (6h instead of 2h).
 
-Pyrite-iron, pyrite, total sulfur and pyrite-sulfur are sometimes ambiguously named in tables and/or not mentioned in the methods e.g. tables with “pyrite” or “py” in a header where the value is for “Fe-py”, or a column for sulfur but no discussion of method, such that it could be S-py by CRS, or S measured along with carbon/other elements. Sometimes, therefore, an assumption has been made based on circumstantial evidence - users should consult the original publications if in doubt.
+Pyrite-iron, pyrite, total sulfur and pyrite-sulfur are sometimes ambiguously named in tables and/or not mentioned in the methods e.g. tables with “pyrite” or “py” in a header where the value is for “Fe-py”, or a column for sulfur but no discussion of method, such that it could be S-py by CRS, or S measured along with carbon/other elements. Sometimes, therefore, an assumption has been made based on circumstantial evidence.
 
-In 2025, after the addition of “-carb” analytes, which represent targeted carbonate phases after a light acid digest, the analyte codes for sequentially extracted iron were changed to Fe-carb(seq), Fe-ox(seq), Fe-mag(seq), to avoid confusion between Fe-carb from SeqA method and Fe-carb from a light leach.
+In 2025, after the addition of “-carb” analytes (see Carbonate Proxies below) the analyte codes for sequentially extracted iron were changed to Fe-carb(seq), Fe-ox(seq), Fe-mag(seq), to avoid confusion between Fe-carb from SeqA method and Fe-carb from a light leach.
 
-For discussion of **CAS** (carbonate-associated sulfate) methods see papers by Gill et al., and Wotte et al. 2012. Variations include repetition of the NaCl leach step, and the addition (or not) of bleach. In some cases CAS is determined stoichiometrically from the mass of the BaSO4 precipitate. In other cases SO4 seems to be measured with ICP:MS or along with isotopes using EA-IRMS. Sometimes it is not directly specified in the methods, and an assumption has been made. S-org and S-SO4 values are mostly sourced from the USGS-NGDB database, with no associated methods.
-
-
-
+For discussion of **CAS** (carbonate-associated sulfate) methods see papers by Gill et al., and Wotte et al. 2012. Variations include repetition of the NaCl leach step, and the addition (or not) of bleach. In some cases CAS is determined stoichiometrically from the mass of the BaSO4 precipitate. In other cases SO4 is measured with ICP:MS or along with isotopes using EA-IRMS. S-org and S-SO4 values are mostly sourced from the USGS-NGDB database, with no associated methods.
 
 
 
@@ -98,11 +95,11 @@ Total organic carbon (**TOC**) is most commonly determined by elemental analysis
 
 CMIBS data comes with a method "Total carbon, carbonate carbon and organic carbon by an unspecified detection method after combustion; acid digestion may precede combustion for all but total C and total S". These have the experimental method "CB" and no analytical method. 
 
-CMIBS data also comes with the method "Forms of carbon and forms of sulfur by infrared detection after combustion; acid digestion may precede combustion for all but total C and total S". This is almost certainly equivalent to the SGP method of CS-EA or EA, usually by LECO. In SGP the combustion is considered an integral part of the EA process, and not coded separately. For the moment, the CMIBS data has the experimental code "CB" and the analytical code "IR", but these may be merged in the future.
+CMIBS data also comes with the method "Forms of carbon and forms of sulfur by infrared detection after combustion; acid digestion may precede combustion for all but total C and total S". This is almost certainly equivalent to the SGP method of CS-EA or EA, usually by LECO. In SGP the combustion is considered an integral part of the EA process, and not coded separately. For the moment, the CMIBS data has the experimental code "CB" and the analytical code "IR", but some of these may be merged in the future.
 
 Some data from SGS labs have the method "Leach / Furnace / IR"  - this is also most likely the equivalent of CS-EA or EA.
 
-Total Inorganic Carbon (TIC) is usually determined by difference (Total Carbon - Total Organic Carbon), by acid treatment and mass-loss/gravimetry (see also "Carbonate" in the next section), or by coulometry. Some TIC values have an acid experimental method and EA as the analytical method - this is for direct EA with an acidification module. (SHOULD I CHANGE THIS CODE? Ambiguous between the acid treatment to remove the carbonate and then mass-loss calculation?).
+Total Inorganic Carbon (TIC) is usually determined by difference (Total Carbon - Total Organic Carbon), by acid treatment and mass-loss/gravimetry (see also "Carbonate" in the next section), or by coulometry. Some TIC values have an acid experimental method "HCl(decarb)" and EA as the analytical method - this is for direct EA with an acidification module (rather than HCl(decarb) and mass loss/stoichiometry). (SHOULD I CHANGE THIS CODE? Ambiguous between the acid treatment to remove the carbonate and then mass-loss calculation?).
 
 
 |analyte_code|count_res|exp_method_code |exp_method_translation                     |ana_methods                                                      |
@@ -195,10 +192,11 @@ The overwhelming majority of carbonate-carbon and oxygen isotopes are determined
 
 ### Nitrogen and Phosphorus
 
+##Phosphorus
 **Commonly cited method papers**
 
 * Ruttenberg 1992: https://doi.org/10.4319/lo.1992.37.7.1460
-* Thomson et al. 2019 https://doi.org/10.1016/j.chemgeo.2019.07.003
+* Thompson et al. 2019 https://doi.org/10.1016/j.chemgeo.2019.07.003
 
 **Notes**
 
@@ -236,3 +234,29 @@ SGP uses **P-det** for the analyte measured from the third step (SeqCPhos), whet
 
 One outlier method “SeqC+Ephos_Guilbaud” was added to account for a modification of Guilbaud et al. 2020. This method code might be changed if other similar data is added - for now this is the only example.
 
+|analyte(s)   |count_res|code            |translation                        |ana_method(s)                 |
+|-------------|---------|----------------|-----------------------------------|------------------------------|
+|P-Fe1(seq)   |524      |SeqAphos        |CDB pH 7.6 8h (Ruttenberg 1992, Thompson et al. 2019)|ICP:ES                        |
+|P-auth(seq)  |613      |SeqBphos        |Na Acetate pH 4.0 6h (Ruttenberg 1992, Thompson et al. 2019)|MolyB                         |
+|P-det(seq)   |538      |SeqCphos        |1M HCl 16hr (Ruttenberg 1992, Thompson et al. 2019)|MolyB                         |
+|P-org(seq)   |225      |SeqDphos        |Ash 550decC, HCl (Ruttenberg 1992).|MolyB                         |
+|P-mag(seq)   |362      |SeqDphos(mod)   |Ammonium oxalate 6h (Thompson et al. 2019)|ICP:ES                        |
+|P-Fe2(seq)   |364      |SeqEphos(mod)   |CDA ph 4.8 6h (Thompson et al. 2019)|ICP:ES                        |
+|P-org(seq)   |364      |SeqFphos(mod)   |Ash 550degC, 1M HCl 6h (Thompson et al. 2019)|MolyB                         |
+|P-inorg      |38       |HCl(decarb)     |Decarbonated with HCl              |UV-Vis                        |
+|P-det(seq)   |74       |SeqC+Ephos_Guilbaud|SeqC_phos + MA_5 after SeqD_phos   |MolyB                         |
+
+
+##Nitrogen
+
+https://youtu.be/2cNkWSPqMo4?si=I7rGSO8dHmWNvRcX
+
+analyte(s)	count_res	code	translation	ana_method(s)
+C:N, DELTA_N15	4027	HCl(decarb)	Decarbonated with HCl	CHNS-EA, EA, EA-CF-IRMS, EA-IRMS, IRMS
+C:N, DELTA_N15, DELTA_N15_KER	1736	NULL	NULL	EA-CF-IRMS, EA-IRMS, IRMS, N/A
+DELTA_N15_KER	132	MA2b_ZnBr	HCl/HF,  heavy liquid separation in ZnBr	EA-IRMS
+DELTA_N15_KER	111	SOX(DCM)_MA3	Soxhlet dichloromethane-extraction, HF/HCl/HNO3	EA-IRMS
+C:N, DELTA_N15	84	HCl(decarb)_MA2b	Decarbonated with HCl, HCl/HF	EA-IRMS
+DELTA_N15, DELTA_N15_KER	62	Decarb	Decarbonated (no details provided)	EA-CF-IRMS, IRMS
+DELTA_N15_KER	61	HCl(decarb)_HF/BF3	Decarb. with HCl, HF and BF3 for kerogen extraction (see Robl and Davis 1993, Stüecken et al. 2015)	EA-CF-IRMS
+DELTA_N15_KER	51	SOX(DCM)_MA2b	Soxhlet dichloromethane-extraction, HF/HCl	EA-CF-IRMS
