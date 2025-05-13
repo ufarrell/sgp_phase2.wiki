@@ -337,9 +337,11 @@ For calcium and magnesium isotope analysis in carbonates, automated ion chromato
 #### Cadmium Isotopes
 
 **Commonly cited method papers**
+
 Frederiksen et al. 2022 https://doi.org/10.1016/j.scitotenv.2021.150565
 
 **Notes**
+
 Thus far based only on one paper in SGP (Fernandes et al. 2025 https://doi.org/10.1016/j.chemgeo.2024.122548), measured along with chromium isotopes (see below). Resin used is **AG-1X8**.
 
 |analyte(s)   |count_res|code            |translation                        |ana_method(s)                 |
