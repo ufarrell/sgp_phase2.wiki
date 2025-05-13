@@ -248,7 +248,7 @@ One outlier method “SeqC+Ephos_Guilbaud” was added to account for a modifica
 |P-det(seq)   |74       |SeqC+Ephos_Guilbaud|SeqC_phos + MA_5 after SeqD_phos   |MolyB                         |
 
 
-## Nitrogen
+**Nitrogen**
 
 https://youtu.be/2cNkWSPqMo4?si=I7rGSO8dHmWNvRcX
 
@@ -260,6 +260,6 @@ https://youtu.be/2cNkWSPqMo4?si=I7rGSO8dHmWNvRcX
 |DELTA_N15_KER|111      |SOX(DCM)_MA3    |Soxhlet dichloromethane-extraction, HF/HCl/HNO3|EA-IRMS                       |
 |C:N, DELTA_N15|84       |HCl(decarb)_MA2b|Decarbonated with HCl, HCl/HF      |EA-IRMS                       |
 |DELTA_N15, DELTA_N15_KER|62       |Decarb          |Decarbonated (no details provided) |EA-CF-IRMS, IRMS              |
-|DELTA_N15_KER|61       |HCl(decarb)_HF/BF3|Decarb. with HCl, HF and BF3 for kerogen extraction (see Robl and Davis 1993, St√ºecken et al. 2015)|EA-CF-IRMS                    |
+|DELTA_N15_KER|61       |HCl(decarb)_HF/BF3|Decarb. with HCl, HF and BF3 for kerogen extraction (see Robl and Davis 1993, Stüecken et al. 2015)|EA-CF-IRMS                    |
 |DELTA_N15_KER|51       |SOX(DCM)_MA2b   |Soxhlet dichloromethane-extraction, HF/HCl|EA-CF-IRMS                    |
 
