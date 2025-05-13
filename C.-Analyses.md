@@ -268,7 +268,7 @@ SGP Proxy Primer: Nitrogen isotopes (Dr. Eva Stüeken) https://youtu.be/2cNkWSPq
 |C:N, DELTA_N15, DELTA_N15_KER, N|3072     |NULL            |NULL                               |EA-CF-IRMS, EA-IRMS, IRMS, N/A|
 
 
-## Metal Isotopes
+### Metal Isotopes
 
 Metal isotope analysis generally includes
 * leach/digestion step
@@ -296,7 +296,7 @@ As a result, SGP includes a numerical prefix (e.g., "2AE") where publications co
 
 Resins and eluents are generally not included in the purification code, as most isotope systems use standard combinations. However, resins are noted in the full experimental method description. When a non-standard resin is used (e.g., TRU resin instead of UTEVA for uranium), this is included in the code to highlight significant deviations from the norm.
 
-### Calcium and Magnesium Isotopes (carbonate)
+#### Calcium and Magnesium Isotopes (carbonate)
 
 **Commonly cited method papers**
 
