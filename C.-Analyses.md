@@ -320,7 +320,7 @@ For calcium and magnesium isotope analysis in carbonates, automated ion chromato
 |DELTA_Ca44_Ca40_CARB|34       |HCl(0.5N)_CE    |0.5N HCl, cation exchange chromatography|TIMS                          |
 |DELTA_Mg26_CARB|13       |HCl(6N)_CE      |6N HCl, cation exchange chromatography|ICP:MS-MC                     |
 
-#### Cadmium Isotopes (carboante)
+#### Cadmium Isotopes (carbonate)
 
 **Commonly cited method papers**
 Frederiksen et al. 2022 https://doi.org/10.1016/j.scitotenv.2021.150565
@@ -331,3 +331,27 @@ Thus far based only on one paper in SGP (Fernandes et al. 2025 https://doi.org/1
 |analyte(s)   |count_res|code            |translation                        |ana_method(s)                 |
 |-------------|---------|----------------|-----------------------------------|------------------------------|
 |DELTA_Cd114_CARB|13       |HNO3(0.5M)_3AE  |0.5M HNO3, three step anion exchange chromatography|TIMS                          |
+
+#### Chromium Isotopes
+
+**Commonly cited method papers**
+Schoenberg et al. 2008 https://doi.org/10.1016/j.chemgeo.2008.01.009
+Reinhard et al. 2014 https://doi.org/10.1016/j.epsl.2014.09.024
+Ball and Bassett, 2000  https://doi.org/10.1016/S0009-2541(00)00189-3
+
+**Notes**
+
+In most cases treatment with ammonium persulfate (NH4)2S2O8 is explicitly mentioned, used to oxidise Cr(III) to Cr(VI) for retention on the AG1-X8 resin. In one example (Bauer et al. 2021, samples run at Yale) potassium peroxidisulfate (K2S2O8) is used. This oxidizing step either takes place prior to the first anion exchange step, or prior to the second.
+
+The common approach is a “three-step” procedure, although depending on the details, purification/separation goals are slightly different:
+ 
+* Anion exchange with AG1-X8 resin
+* > removal of Fe from the samples (Bauer et al. 2021 (Copenhagen)) 
+* Anion exchange (sometimes microcolumns are specified) with AG1-X8 resin
+* > V and Ti removed (Bauer et al. 2021 (Copenhagen))
+* > Traces of Fe removed/remove all remaining Fe (Bauer et al. 2021 (Yale), Mänd et al. 2022 (Yale))
+* Cation exchange with AG50W-X8 resin
+* > Cr separated from major matrix elements such as Ca, Mg, Mn and Al as well as residual Fe  (Bauer et al. 2021 (Copenhagen))
+* > to ensure complete Ti and Cr separation/to remove Ti (Bauer et al. 2021 (Yale), Mänd et al. 2022 (Yale))
+
+
