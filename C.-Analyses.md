@@ -353,6 +353,7 @@ Thus far based only on one paper in SGP (Fernandes et al. 2025 https://doi.org/1
 #### Chromium Isotopes
 
 **Commonly cited method papers**
+
 * Schoenberg et al. 2008 https://doi.org/10.1016/j.chemgeo.2008.01.009
 * Reinhard et al. 2014 https://doi.org/10.1016/j.epsl.2014.09.024
 * Ball and Bassett, 2000  https://doi.org/10.1016/S0009-2541(00)00189-3
@@ -390,5 +391,26 @@ In other papers, a two-step approach is used - anion followed by cation exchange
  
 ***
 
-#### Copper Isotopes
+#### Copper and Zinc Isotopes
 
+**Commonly cited method papers**
+
+* Marechal et al. 1999 https://doi.org/10.1016/S0009-2541(98)00191-0
+* Zhu et al. 2000 https://doi.org/10.1016/S0009-2541(99)00076-5
+* Albarède and Marechal, 2002 https://doi.org/10.1016/S0016-7037(01)00815-8
+* Albarède et al. 2004 https://doi.org/10.1515/9781501509360-015
+
+**Notes**
+
+In SGP based only on one study thus far, measured along with iron isotopes: Le Boudec et al. 2014 https://doi.org/10.1002/2013GC005068. Standard-sample bracketing is used.
+
+
+|analyte(s)   |count_res|code            |translation                        |ana_method(s)                 |
+|-------------|---------|----------------|-----------------------------------|------------------------------|
+|DELTA_Cu65, DELTA_Zn66|52       |CB_MA4_AE       |Combustion/ashing, HCl/HF, HClO4/HNO3, anion exchange chromatography (AG MP-1 resin)|ICP:MS-MC                     |
+ 
+***
+
+#### Iron Isotopes
+
+**Commonly cited method papers**
