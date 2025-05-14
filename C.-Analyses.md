@@ -416,3 +416,15 @@ In SGP based only on one study thus far, measured along with iron isotopes: Le B
 #### Iron Isotopes
 
 **Commonly cited method papers**
+
+* Weyer and Schwieters, 2003
+* Arnold et al. 2004 https://doi.org/10.1021/ac034601v
+* Schoenberg and von Blanckenburg 2005 https://doi.org/10.1016/j.ijms.2004.11.025
+* Zhu et al. 2008
+* Huang et al. 2011 https://doi.org/10.1016/j.gca.2011.03.036
+* Zhao et al. 2012
+* Swanner et al. 2015
+
+**Notes**
+
+Standard method includes a total acid digest (usually with combustion/ashing first), followed by anion exchange using AG1X8, AG1X4 or AGMP-1 resin (AG1X8 is the most common). The majority of studies use sample-standard bracketing. Arnold et al. 2004 is the most commonly cited paper.
