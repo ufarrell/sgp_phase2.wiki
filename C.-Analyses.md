@@ -425,6 +425,9 @@ In SGP based only on one study thus far, measured along with iron isotopes: Le B
 * Zhao et al. 2012
 * Swanner et al. 2015
 
+Kunzmann et al. 2017
+Halverson et al. (2011
+
 **Notes**
 
-Standard method includes a total acid digest (usually with combustion/ashing first), followed by anion exchange using AG1X8, AG1X4 or AGMP-1 resin (AG1X8 is the most common). The majority of studies use sample-standard bracketing, (in combination with an internal Cu "element spike"?). Arnold et al. 2004 is the most commonly cited paper. IRMM-14 standard.
+Standard method includes a total acid digest (usually with HF, usually with combustion/ashing first to remove organics), followed by anion exchange using AG1X8, AG1X4 or AGMP-1 resin. An intermediate acid step (e.g. taken up in HCl + heated) to ensure "complete dissolution of fluoride compounds" is sometimes described but not included in the code. The majority of studies use sample-standard bracketing (+/- in combination with an internal Cu "element spike"). The reference standard used is IRMM-14.
