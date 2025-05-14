@@ -458,13 +458,16 @@ Fe-isotopes in pyrite were measured in two studies (Duan et al. 2010, Ostrander 
 
 **Notes**
 
-Digestion and pre-treatment for shale (one study) is a total acid digest HF/HNO3 followed by HNO3/HCl, with or without perchloric acid. For carbonates, there is some variability - e.g. dilute HCl treatment, 1 M sodium acetate buffered to pH 5 with acetic acid, leach with ammonium acetate followed by a sequential leach in 0.05M HCl.
+Digestion and pre-treatment for shales is a total acid digest with HF/HNO3/HClO4 followed by HNO3/HCl, in one case perchloric acid is used "as needed". For carbonates, there is some variability - e.g. dilute HCl treatment, 1 M sodium acetate buffered to pH 5 with acetic acid, leach with ammonium acetate followed by a sequential leach in 0.05M HCl.
 
-Li et al. 2022 provide a summary of chromatographic methods. Most studies in SGP use a two-column cation exchange procedure, with AG50W-X12 resin.
+Li et al. 2022 provide a summary of chromatographic methods. Most studies in SGP use a two-column cation exchange procedure, with AG50W-X12 resin, one study follows a three-step procedure.
+
+The reference standard is LSVEC.
+
 
 |analyte(s)|count_res|code |translation             |ana_method(s)                   |
 |-------------|---------|----------------|-----------------------------------|------------------------------|
-|DELTA_Li7    |93       |MA3b_3CE        |HF/HNO3/HClO4 digest, HCl/HNO3, three cation exchange chromatography|ICP:MS-MC                     |
+|DELTA_Li7    |93       |MA3b_3CE        |HF/HNO3/HClO4, HCl/HNO3, three cation exchange chromatography|ICP:MS-MC                     |
 |DELTA_Li7    |34       |MA3b_2CE        |HF/HNO3/HClO4, HCl/HNO3, two-step cation exchange chromatography  (AG50W-X12 resin)|ICP:MS-MC                     |
 |DELTA_Li7_CARB|78       |HCl(0.1N)_2CE   |0.1N HCl, two-stage cation exchange chromatography  (AG50W-X12 resin)|ICP:MS-MC                     |
 |DELTA_Li7_CARB|58       |NH4Ac(1M)_HCl(0.05NSeq)_CE|1M ammonium acetate, 0.05N HCl in 4hr/2hr/10min seq. steps, cation exchange (AG50W-X12 resin)|ICP:MS-MC                     |
