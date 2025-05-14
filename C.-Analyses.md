@@ -568,6 +568,19 @@ Most studies in SGP with selenium isotopes are based on the methods of Stüeken 
 
 **Commonly cited method papers**
 
+* Potter et al. 2005 https://doi.org/10.1016/j.ijms.2005.08.017
+* Stirling et al. 2007 https://doi.org/10.1016/j.epsl.2007.09.019
+* Weyer et al. 2008 https://doi.org/10.1016/j.gca.2007.11.012
+* Kendall et al. 2013 https://doi.org/10.1016/j.chemgeo.2013.08.010
+* Dang et al. 2016 https://doi.org/10.1021/acs.est.6b01459
+* Lau et al. 2016 https://doi.org/10.1073/pnas.1515080113
+* Wang et al. 2016
+* White et al. 2018 https://doi.org/10.1016/j.epsl.2018.09.020 (1M HNO3 leach)
+* Clarkson et al. 2018  https://doi.org/10.1073/pnas.1715278115 (ox-red cleaning procedure)
+* Dang et al. 2018 https://doi.org/10.1016/j.scitotenv.2017.08.156
+* Lau et al. 2019 https://doi.org/10.1017/9781108584142
+* Kalderon-Asael et al. 2021 https://doi.org/10.1038/s41586-021-03612-1 (leaching procedure)
+
 **Proxy Primer**
 
 Dr. Kimberly Lau, Uranium Isotopes https://www.youtube.com/watch?v=tg7Zf6hjaMI
