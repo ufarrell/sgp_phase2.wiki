@@ -490,3 +490,22 @@ The reference standard for lithium isotopes is LSVEC.
 |DELTA_Li7_CARB|48       |NaOAc(1M)_2CE   |1M sodium acetate (AcOH buffered), two stage cation exchange chromatography  (AG50W-X12 resin)|ICP:MS-MC                     |
 |DELTA_Li7_CARB|3        |MeOH_2CE        |Methanol/ultrasonic cleaning, two-stage cation exchange chromatography (AG50W-X12 resin)|ICP:MS-MC                     |
 
+#### Lithium Isotopes
+
+**Commonly cited method papers**
+
+* Barling et al., 2001 https://doi.org/10.1016/S0012-821X(01)00514-3
+* Siebert et al. 2001 https://doi.org/10.1029/2000GC000124
+* Anbar et al. 2004 https://doi.org/10.2138/gsrmg.55.1.429
+* Arnold et al. 2004 https://doi.org/10.1126/science.1091785
+* Johnson et al. 2004 https://doi-org.stanford.idm.oclc.org/10.1515/9781501509360
+* Pearce et al. 2009 https://doi.org/10.1111/j.1751-908X.2009.00012.x (single column method)
+* Zhang et. al. 2009 (Zhang, Y.X., Wen, H.J. and Fan, H.F. (2009) Chemical Pretreatment Methods for Measurement of Mo Isotope Ratio on Geological Samples. Chinese Journal Anal. Chemistry, 37, 216-220.)
+* Voegelin et al. 2009 https://doi.org/10.1016/j.chemgeo.2009.05.015 (carbonates)
+* Duan et al., 2010 https://doi.org/10.1016/j.gca.2010.08.035
+* Wen et al. 2011 https://doi.org/10.1130/G32055.1 
+* Wille et al. 2013 http://dx.doi.org/10.1016/j.chemgeo.2012.12.018
+* Li et al. 2014: https://doi.org/10.1111/j.1751-908X.2013.00279.x
+* Romaniello et al. 2015 https://doi.org/10.1016/j.chemgeo.2016.05.019 (carbonates)
+* Thoby et al. 2019 https://doi.org/10.1130/G45706.1 (carbonates)
+
