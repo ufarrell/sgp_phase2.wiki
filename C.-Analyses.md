@@ -24,7 +24,7 @@ Creating unique, simple, yet informative codes, is a particular challenge in thi
 
 See here (LINK) for a full list of experimental methods.
 
-The sections below summarise methods based on the sections on the website. These are organised around experimental methods, which tend to be most specific to each section (whereas the analytical methods are more straightforward, and likely to be used across different groupings).
+The sections below summarise methods based on the sections on the website. These are organised around experimental methods, which tend to be most specific to each section (whereas the analytical methods are more general, and likely to be used across different groupings). These summaries are based on the studies that are included in SGP Phase2, and therefore are not intended as a complete review or recommendation of methods, but rather to give a sense of the data currently available. Where SGP proxy primers are available, they are linked to the relevant section, and these provide a detailed review of proxy use.
 
 ***
 
