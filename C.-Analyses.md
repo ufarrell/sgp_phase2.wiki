@@ -323,10 +323,11 @@ Resins and eluents are generally not included in the purification code, as most 
 * Blättler et al., 2015 http://dx.doi.org/10.1016/j.epsl.2015.03.00
 * Husson et al., 2015 http://dx.doi.org/10.1016/j.gca.2015.03.012
 * Higgins et al., 2018 https://doi.org/10.1016/j.gca.2017.09.046
+* Chakrabarti et al. 2021 https://doi.org/10.1016/j.chemgeo.2021.120398
 
 **Notes**
 
-For calcium and magnesium isotope analysis in carbonates, automated ion chromatography (e.g., Dionex systems) is commonly used. Some studies use traditional gravity-flow columns. Published methods sometimes lack clear detail about the number of purification steps or columns used. SGP experimental codes include a numerical prefix (e.g. 2AE), to reflect “two-stage” and/or “two sets of columns”, when explicitly stated. 
+For calcium and magnesium isotope analysis in carbonates, automated ion chromatography (e.g., Dionex systems) is commonly used. Some studies use traditional gravity-flow columns. Published methods sometimes lack clear detail about the number of purification steps or columns used. SGP experimental codes include a numerical prefix (e.g. 2AE), to reflect “two-stage” and/or “two sets of columns”, when explicitly stated. The majority of studies in SGP so far use ICP:MS-MC.
 
 **BioRad AG MP-50** is the standard resin used (sometimes written as “MP 50”). 
 
