@@ -56,6 +56,10 @@ For discussion of **CAS** (carbonate-associated sulfate) methods see papers by G
 
 The reference standard for sulfur isotopes is Vienna-Cañon Diablo Troilite (VCDT).
 
+**Proxy Primer**
+
+Dr. Maya Gomes, Sulfur Isotopes: https://www.youtube.com/watch?v=5nbf9JtEVlU
+
 |analyte(s)           |count_res|code      |translation                                             |ana_method(s)                                        |
 |---------------------|---------|---------------------|-------------------------------------------------------------------|---------------------------------------------------|
 |**Iron**      | | |                                        |                                    |
@@ -107,6 +111,10 @@ Total Inorganic Carbon (TIC) is usually determined by difference (Total Carbon -
 
 The reference standard for carbon isotopes is Vienna Pee Dee Belemnite (VPDB).
 
+**Proxy Primer**
+
+Dr. Alex Zumberge, Programmed Pyrolysis (Rock Eval) https://www.youtube.com/watch?v=7yz0gi-rXL4
+
 |analyte(s)|count_res|code |translation                     |ana_method(s)                                                      |
 |------------|---------|----------------|-------------------------------------------|-----------------------------------------------------------------|
 |TOC         |26877    |NULL            |NULL                                       |COUL, CS-EA, EA, EA-CF-IRMS, EA-IRMS, HAWK, N/A, REP, SRA, TC-TIC|
@@ -156,13 +164,18 @@ In these methods, the acid and strength are specified.
 * Zhang et al. (2018, 2019)
 * White et al. 2018
 
-**Carbonate** is sometimes short-handed as 'CaCO3' in data tables, even where methods used clearly could be extracting other carbonate types (iron carbonate, dolomite etc.). On the SGP website these are all presented as 'Carbonate'. In the database, some are still recorded as 'CaCO3' where that was the published column header in data tables. 
+**Carbonate** is sometimes short-handed as 'CaCO3' in data tables, even where methods used clearly could be extracting other carbonate types (iron carbonate, dolomite etc.). On the SGP website these are all presented as 'Carbonate'.
 
 Outliers include 1) 'CaCO3' with a four-acid digest - CMIBS data, results from Lewis_2010 with the method "Major and minor elements by inductively coupled plasma-atomic emission spectrometry after digestion with HF-HCl-HNO3-HClO4; Fe2O3 by computation FeTO3 less FeO". 2) CaCO3 from Stüecken et al after SeqA method: "Calcium and Mg concentrations in the acetic acid fraction were used to determine the relative abundances of CaCO3 and MgCO3 end members in the samples".
 
 The overwhelming majority of carbonate-carbon and oxygen isotopes are determined by IRMS with an associated carbonate preparation device (e.g. Kiel III, Gasbench, NuCarb etc.) using phosphoric acid (H3PO4).
 
 The reference standard for carbonate-carbon and oxygen isotopes is Vienna Pee Dee Belemnite (VPDB).
+
+**Proxy Primer**
+
+Dr. Zunli Lu, I/Ca ratios https://www.youtube.com/watch?v=wkHys_KG91A
+Dr. Rosalie Tostevin, Cerium anomalies https://www.youtube.com/watch?v=TQ8lkd_w1qI
 
 
 |analyte(s)   |count_res|code            |translation                        |ana_method(s)                 |
@@ -540,12 +553,14 @@ The reference standards used for molybdenum isotopes have been variable through 
 **Commonly cited method papers**
 
 * Stüeken et al. 2013 https://doi.org/10.1039/C3JA50186H
-* Konig et al. 2019 https://doi.org/10.1016/j.gca.2018.09.013
-* Kurzawa et al. 2019 https://doi.org/10.1016/j.chemgeo.2019.03.011
-* Yierpan et al. 2019 https://doi.org/10.1016/j.gca.2019.01.028
-* Varas-Reus et al. 2019 https://doi.org/10.1038/s41561-019-0414-7
+* Ossa Ossa et al. 2022 and references therein (Konig et al. 2019 https://doi.org/10.1016/j.gca.2018.09.013, Kurzawa et al. 2019 https://doi.org/10.1016/j.chemgeo.2019.03.011, Yierpan et al. 2019 https://doi.org/10.1016/j.gca.2019.01.028, Varas-Reus et al. 2019 https://doi.org/10.1038/s41561-019-0414-7)
 
 **Notes**
 
+Most studies in SGP with selenium isotopes are based on the methods of Stüeken et al. 2013 - refer to that paper for detailed description and diagram of steps. 
 
 
+
+**Proxy Primer**
+
+Dr. Kimberly Lau, Uranium Isotopes https://www.youtube.com/watch?v=tg7Zf6hjaMI
