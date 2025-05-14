@@ -450,8 +450,8 @@ Fe-isotopes in pyrite were measured in two studies (Duan et al. 2010, Ostrander 
 
 **Commonly cited method papers**
 
-* Moriguti and Nakamura, 1998 https://doi.org/10.1016/S0009-2541(97)00163-0
-* James and Palmer 2000 
+* Moriguti and Nakamura 1998 https://doi.org/10.1016/S0009-2541(97)00163-0
+* James and Palmer 2000 http://dx.doi.org/10.1016/S0009-2541(99)00217-X
 * Rudnick et al. 2004 https://doi.org/10.1016/j.chemgeo.2004.08.008
 * Pogge von Strandmann et al. 2011 https://doi.org/10.1016/j.gca.2011.06.026 (+other Pogge von Strandmann papers, and refs therein - carbonates)
 * Li et al. 2022 https://doi.org/10.1016/j.sab.2021.106348 (see for summary diagram of steps)
