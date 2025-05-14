@@ -54,7 +54,7 @@ In 2025, after the addition of “-carb” analytes (see Carbonate Proxies below
 
 For discussion of **CAS** (carbonate-associated sulfate) methods see papers by Gill et al., and Wotte et al. 2012. Variations include repetition of the NaCl leach step, and the addition (or not) of bleach. In some cases CAS is determined stoichiometrically from the mass of the BaSO4 precipitate. In other cases SO4 is measured with ICP:MS or along with isotopes using EA-IRMS. S-org and S-SO4 values are mostly sourced from the USGS-NGDB database, with no associated methods.
 
-
+The reference standard for sulfur isotopes is Vienna-Cañon Diablo Troilite (VCDT).
 
 |analyte(s)           |count_res|code      |translation                                             |ana_method(s)                                        |
 |---------------------|---------|---------------------|-------------------------------------------------------------------|---------------------------------------------------|
@@ -105,6 +105,7 @@ Some data from SGS labs have the method "Leach / Furnace / IR"  - this is also m
 
 Total Inorganic Carbon (TIC) is usually determined by difference (Total Carbon - Total Organic Carbon), by acid treatment and mass-loss/gravimetry (see also "Carbonate" in the next section), or by coulometry. Some TIC values have an acid experimental method "HCl(decarb)" and EA as the analytical method - this is for direct EA with an acidification module (rather than HCl(decarb) and mass loss/stoichiometry). (SHOULD I CHANGE THIS CODE? Ambiguous between the acid treatment to remove the carbonate and then mass-loss calculation?).
 
+The reference standard for carbon isotopes is Vienna Pee Dee Belemnite (VPDB).
 
 |analyte(s)|count_res|code |translation                     |ana_method(s)                                                      |
 |------------|---------|----------------|-------------------------------------------|-----------------------------------------------------------------|
@@ -160,6 +161,8 @@ In these methods, the acid and strength are specified.
 Outliers include 1) 'CaCO3' with a four-acid digest - CMIBS data, results from Lewis_2010 with the method "Major and minor elements by inductively coupled plasma-atomic emission spectrometry after digestion with HF-HCl-HNO3-HClO4; Fe2O3 by computation FeTO3 less FeO". 2) CaCO3 from Stüecken et al after SeqA method: "Calcium and Mg concentrations in the acetic acid fraction were used to determine the relative abundances of CaCO3 and MgCO3 end members in the samples".
 
 The overwhelming majority of carbonate-carbon and oxygen isotopes are determined by IRMS with an associated carbonate preparation device (e.g. Kiel III, Gasbench, NuCarb etc.) using phosphoric acid (H3PO4).
+
+The reference standard for carbonate-carbon and oxygen isotopes is Vienna Pee Dee Belemnite (VPDB).
 
 
 |analyte(s)   |count_res|code            |translation                        |ana_method(s)                 |
@@ -245,6 +248,7 @@ SGP uses **P-det** for the analyte measured from the third step (SeqCPhos), _whe
 
 One outlier method “SeqC+Ephos_Guilbaud” was added to account for a modification of Guilbaud et al. 2020. This method code might be changed if other similar data is added - for now this is the only example.
 
+
 |analyte(s)   |count_res|code            |translation                        |ana_method(s)                 |
 |-------------|---------|----------------|-----------------------------------|------------------------------|
 |P-Fe1(seq)   |524      |SeqAphos        |CDB pH 7.6 8h (Ruttenberg 1992, Thompson et al. 2019)|ICP:ES                        |
@@ -260,7 +264,9 @@ One outlier method “SeqC+Ephos_Guilbaud” was added to account for a modifica
 
 **Nitrogen**
 
-The majority of nitrogen isotopes in SGP are run using well-established methods (usually no method paper is cited). See above for carbon. C:N ratios are atomic. See Element section below for other measurements of N.
+The majority of nitrogen isotopes in SGP are run using well-established methods (usually no method paper is cited). See above for carbon. C:N ratios are atomic. See Element section below for other measurements of N. 
+
+The reference standard for nitrogen isotopes is Air.
 
 SGP Proxy Primer: Nitrogen isotopes (Dr. Eva Stüeken) https://youtu.be/2cNkWSPqMo4?si=I7rGSO8dHmWNvRcX
 
@@ -324,6 +330,8 @@ For calcium and magnesium isotope analysis in carbonates, automated ion chromato
 
 **BioRad AG MP-50** is the standard resin used (sometimes written as “MP 50”). 
 
+The reference standard for calcium isotopes is seawater (SW) and DSM3 (from Dead Sea Magnesium Ltd., Israel) for magnesium isotopes 
+
 |analyte(s)|count_res|code |translation             |ana_method(s)                   |
 |-------------|---------|----------------|-----------------------------------|------------------------------|
 |DELTA_Ca44_Ca40_CARB, DELTA_Mg26_CARB|518      |AcOH(dil)_AIC   |Dilute acetic acid (no strength specified),  automated ion chromatography|ICP:MS-MC                     |
@@ -345,6 +353,8 @@ Frederiksen et al. 2022 https://doi.org/10.1016/j.scitotenv.2021.150565
 **Notes**
 
 Thus far based only on one paper in SGP (Fernandes et al. 2025 https://doi.org/10.1016/j.chemgeo.2024.122548), measured along with chromium isotopes (see below). Resin used is **AG-1X8**.
+
+The reference standard for cadmium isotopes is NIST SRM 3108.
 
 |analyte(s)   |count_res|code            |translation                        |ana_method(s)                 |
 |-------------|---------|----------------|-----------------------------------|------------------------------|
@@ -379,6 +389,8 @@ One approach is a “three-step” procedure, although depending on the details,
 
 In other papers, a two-step approach is used - anion followed by cation exchange.
 
+The reference standard for chromium isotopes is NIST SRM 979.
+
 
 |analyte(s)   |count_res|code            |translation                        |ana_method(s)                 |
 |-------------|---------|----------------|-----------------------------------|------------------------------|
@@ -406,6 +418,8 @@ In other papers, a two-step approach is used - anion followed by cation exchange
 
 In SGP based only on one study thus far, measured along with iron isotopes: Le Boudec et al. 2014 https://doi.org/10.1002/2013GC005068. Standard-sample bracketing is used.
 
+The reference standard for copper isotopes is NIST SRM 976 and JMC 3-0749 for zinc isotopes.
+
 
 |analyte(s)   |count_res|code            |translation                        |ana_method(s)                 |
 |-------------|---------|----------------|-----------------------------------|------------------------------|
@@ -426,9 +440,11 @@ In SGP based only on one study thus far, measured along with iron isotopes: Le B
 
 **Notes**
 
-Standard method includes a total acid digest (usually with HF, usually with combustion/ashing first to remove organics), followed by anion exchange chromatography using AG1X8, AG1X4 or AGMP-1 resin. An intermediate acid step (e.g. taken up in HCl + heated) to ensure "complete dissolution of fluoride compounds" is sometimes described but not included in the code. The majority of studies use sample-standard bracketing (+/- in combination with an internal Cu "element spike"), with one exception using double-spike. The reference standard used is IRMM-14. The most commonly cited method paper is Arnold et al. 2004.
+Standard method includes a total acid digest (usually with HF, usually with combustion/ashing first to remove organics), followed by anion exchange chromatography using AG1X8, AG1X4 or AGMP-1 resin. An intermediate acid step (e.g. taken up in HCl + heated) to ensure "complete dissolution of fluoride compounds" is sometimes described but not included in the code. The majority of studies use sample-standard bracketing (+/- in combination with an internal Cu "element spike"), with one exception using double-spike. The most commonly cited method paper is Arnold et al. 2004.
 
 Fe-isotopes in pyrite were measured in two studies (Duan et al. 2010, Ostrander et al. 2022) after a sequential extraction. From Duan et al 2010: "a sequential extraction was carried out to quantify the following three individual Fe pools and in preparation for iron isotope analysis of the pyrite (Raiswell et al., 1988; Canfield 1989; Huerta-Diaz and Morse, 1990; Raiswell et al., 1994 ): (1) Fe HCl : extracted using 12 N boiling HCl for 1 min to target all Fe oxides and some of the Fe in clays, followed by (2) Fe Si : 10 N HF for 16 h to extract all residual alumino-silicate Fe and (3) Fe Py : 16 N HNO 3 for 2h to extract all pyrite Fe".
+
+The reference standard for iron isotopes is IRMM-14. 
 
 |analyte(s)   |count_res|code            |translation                        |ana_method(s)                 |
 |-------------|---------|----------------|-----------------------------------|------------------------------|
@@ -462,7 +478,7 @@ Digestion and pre-treatment for shales is a total acid digest with HF/HNO3/HClO4
 
 Li et al. 2022 provide a summary of chromatographic methods. Most studies in SGP use a two-column cation exchange procedure, with AG50W-X12 resin, one study follows a three-step procedure.
 
-The reference standard is LSVEC.
+The reference standard for lithium isotopes is LSVEC.
 
 
 |analyte(s)|count_res|code |translation             |ana_method(s)                   |
