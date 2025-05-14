@@ -32,11 +32,11 @@ The sections below summarise methods based on the sections on the website. These
 
 **Commonly cited method papers**
 * Poulton and Canfield 2005 https://doi.org/10.1016/j.chemgeo.2004.09.003 (sequential iron)
-* Canfield et al. 1986 https://doi.org/10.1016/0009-2541(86)90078-1 (pyrite)
+* Canfield et al. 1986 https://doi.org/10.1016/0009-2541(86)90078-1 (pyrite, acid-volatile sulfur)
 * Gill et al. 2008 https://doi.org/10.1016/j.gca.2008.07.001 (carbonate-associated sulfate)
 * Wotte et al. 2012 https://doi.org/10.1016/j.chemgeo.2012.07.020 (carbonate-associated sulfate)
 * Rice et al. 1993 https://doi.org/10.1016/0009-2541(93)90103-P (acid-volatile sulfur)
-* _Others_: Lord 1982, Raiswell (1994, 2011), Berner 1970
+* _Others_: Lord 1982 (pyrite), Raiswell (1994, 2011), Berner 1970
 
 **Notes**
 
