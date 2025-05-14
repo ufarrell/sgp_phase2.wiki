@@ -443,3 +443,31 @@ Fe-isotopes in pyrite were measured in two studies (Duan et al. 2010, Ostrander 
 |DELTA_Fe56_AUTH|121      |NULL            |NULL                               |CALC                          |
 |DELTA_Fe56_PY|19       |SeqPy_AE        |Seq extract of pyrite with HNO3, anion exchange (AGMP1 resin), sample-standard bracketing|ICP:MS-MC                     |
 |DELTA_Fe56_PY|18       |CB_SeqPy_AE     |Combustion/ashing, seq extract py w/ HNO3, anion exchange (AG1X8 resin), sample-standard bracketing|ICP:MS-MC                     |
+ 
+***
+
+#### Lithium Isotopes
+
+**Commonly cited method papers**
+
+* Moriguti and Nakamura, 1998 https://doi.org/10.1016/S0009-2541(97)00163-0
+* James and Palmer 2000 
+* Rudnick et al. 2004 https://doi.org/10.1016/j.chemgeo.2004.08.008
+* Pogge von Strandmann et al. 2011 https://doi.org/10.1016/j.gca.2011.06.026 (+other Pogge von Strandmann papers, and refs therein - carbonates)
+* Li et al. 2022 https://doi.org/10.1016/j.sab.2021.106348 (see for summary diagram of steps)
+
+**Notes**
+
+Digestion and pre-treatment for shale (one study) is a total acid digest HF/HNO3 followed by HNO3/HCl, with or without perchloric acid. For carbonates, there is some variability - e.g. dilute HCl treatment, 1 M sodium acetate buffered to pH 5 with acetic acid, leach with ammonium acetate followed by a sequential leach in 0.05M HCl.
+
+Li et al. 2022 provide a summary of chromatographic methods. Most studies in SGP use a two-column cation exchange procedure, with AG50W-X12 resin.
+
+|analyte(s)|count_res|code |translation             |ana_method(s)                   |
+|-------------|---------|----------------|-----------------------------------|------------------------------|
+|DELTA_Li7    |93       |MA3b_3CE        |HF/HNO3/HClO4 digest, HCl/HNO3, three cation exchange chromatography|ICP:MS-MC                     |
+|DELTA_Li7    |34       |MA3b_2CE        |HF/HNO3/HClO4, HCl/HNO3, two-step cation exchange chromatography  (AG50W-X12 resin)|ICP:MS-MC                     |
+|DELTA_Li7_CARB|78       |HCl(0.1N)_2CE   |0.1N HCl, two-stage cation exchange chromatography  (AG50W-X12 resin)|ICP:MS-MC                     |
+|DELTA_Li7_CARB|58       |NH4Ac(1M)_HCl(0.05NSeq)_CE|1M ammonium acetate, 0.05N HCl in 4hr/2hr/10min seq. steps, cation exchange (AG50W-X12 resin)|ICP:MS-MC                     |
+|DELTA_Li7_CARB|48       |NaOAc(1M)_2CE   |1M sodium acetate (AcOH buffered), two stage cation exchange chromatography  (AG50W-X12 resin)|ICP:MS-MC                     |
+|DELTA_Li7_CARB|3        |MeOH_2CE        |Methanol/ultrasonic cleaning, two-stage cation exchange chromatography (AG50W-X12 resin)|ICP:MS-MC                     |
+
