@@ -420,17 +420,13 @@ In SGP based only on one study thus far, measured along with iron isotopes: Le B
 * Weyer and Schwieters, 2003 https://doi.org/10.1016/S1387-3806(03)00078-2
 * Arnold et al. 2004 https://doi.org/10.1021/ac034601v
 * Schoenberg and von Blanckenburg 2005 https://doi.org/10.1016/j.ijms.2004.11.025
-* Zhu et al. 2008
 * Huang et al. 2011 https://doi.org/10.1016/j.gca.2011.03.036
-* Zhao et al. 2012
-* Swanner et al. 2015
-
-Kunzmann et al. 2017
-Halverson et al. (2011
+* Swanner et al. 2015 https://doi.org/10.1016/j.gca.2015.05.024
+* Kunzmann et al. 2017 http://dx.doi.org/10.1016/j.gca.2017.04.003
 
 **Notes**
 
-Standard method includes a total acid digest (usually with HF, usually with combustion/ashing first to remove organics), followed by anion exchange using AG1X8, AG1X4 or AGMP-1 resin. An intermediate acid step (e.g. taken up in HCl + heated) to ensure "complete dissolution of fluoride compounds" is sometimes described but not included in the code. The majority of studies use sample-standard bracketing (+/- in combination with an internal Cu "element spike"). The reference standard used is IRMM-14.
+Standard method includes a total acid digest (usually with HF, usually with combustion/ashing first to remove organics), followed by anion exchange chromatography using AG1X8, AG1X4 or AGMP-1 resin. An intermediate acid step (e.g. taken up in HCl + heated) to ensure "complete dissolution of fluoride compounds" is sometimes described but not included in the code. The majority of studies use sample-standard bracketing (+/- in combination with an internal Cu "element spike"), with one exception using double-spike. The reference standard used is IRMM-14. The most commonly cited method paper is Arnold et al. 2004.
 
 Fe-isotopes in pyrite were measured in two studies (Duan et al. 2010, Ostrander et al. 2022) after a sequential extraction. From Duan et al 2010: "a sequential extraction was carried out to quantify the following three individual Fe pools and in preparation for iron isotope analysis of the pyrite (Raiswell et al., 1988; Canfield 1989; Huerta-Diaz and Morse, 1990; Raiswell et al., 1994 ): (1) Fe HCl : extracted using 12 N boiling HCl for 1 min to target all Fe oxides and some of the Fe in clays, followed by (2) Fe Si : 10 N HF for 16 h to extract all residual alumino-silicate Fe and (3) Fe Py : 16 N HNO 3 for 2h to extract all pyrite Fe".
 
