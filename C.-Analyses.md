@@ -553,13 +553,20 @@ The reference standards used for molybdenum isotopes have been variable through 
 **Commonly cited method papers**
 
 * Stüeken et al. 2013 https://doi.org/10.1039/C3JA50186H
-* Ossa Ossa et al. 2022 and references therein (Konig et al. 2019 https://doi.org/10.1016/j.gca.2018.09.013, Kurzawa et al. 2019 https://doi.org/10.1016/j.chemgeo.2019.03.011, Yierpan et al. 2019 https://doi.org/10.1016/j.gca.2019.01.028, Varas-Reus et al. 2019 https://doi.org/10.1038/s41561-019-0414-7)
 
 **Notes**
 
 Most studies in SGP with selenium isotopes are based on the methods of Stüeken et al. 2013 - refer to that paper for detailed description and diagram of steps. 
 
+|analyte(s)   |count_res|code            |translation                        |ana_method(s)                 |
+|-------------|---------|----------------|-----------------------------------|------------------------------|
+|DELTA_Se82_Se78|198      |MA3b_TCF_AR     |HF/HClO4/HNO3, TCF filter, Aqua Regia (Method E of Stüeken et al. 2013)|ICP:MS-MC                     |
+|DELTA_Se82_Se78|100      |MA3b_TCF        |HF/HClO4/HNO3, TCF filter (Method D of Stüeken et al. 2013)|ICP:MS-MC                     |
+|DELTA_Se82_Se78|4        |MA3b_TCF+/-AR   |HF/HClO4/HNO3, TCF filter +/- Aqua regia (Average of Method D and Method E of Stüeken et al. 2013)|ICP:MS-MC                     |
 
+#### Uranium Isotopes
+
+**Commonly cited method papers**
 
 **Proxy Primer**
 
