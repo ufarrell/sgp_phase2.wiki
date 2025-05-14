@@ -427,4 +427,4 @@ In SGP based only on one study thus far, measured along with iron isotopes: Le B
 
 **Notes**
 
-Standard method includes a total acid digest (usually with combustion/ashing first), followed by anion exchange using AG1X8, AG1X4 or AGMP-1 resin (AG1X8 is the most common). The majority of studies use sample-standard bracketing. Arnold et al. 2004 is the most commonly cited paper.
+Standard method includes a total acid digest (usually with combustion/ashing first), followed by anion exchange using AG1X8, AG1X4 or AGMP-1 resin (AG1X8 is the most common). The majority of studies use sample-standard bracketing, (in combination with an internal Cu "element spike"?). Arnold et al. 2004 is the most commonly cited paper. IRMM-14 standard.
