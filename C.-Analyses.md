@@ -580,10 +580,12 @@ Most studies in SGP with selenium isotopes are based on the methods of Stüeken 
 * Potter et al. 2005 https://doi.org/10.1016/j.ijms.2005.08.017
 * Stirling et al. 2007 https://doi.org/10.1016/j.epsl.2007.09.019
 * Weyer et al. 2008 https://doi.org/10.1016/j.gca.2007.11.012
+Brennecka et al., 2011a
 * Kendall et al. 2013 https://doi.org/10.1016/j.chemgeo.2013.08.010
 * Dang et al. 2016 https://doi.org/10.1021/acs.est.6b01459
 * Lau et al. 2016 https://doi.org/10.1073/pnas.1515080113
 * Wang et al. 2016
+Stirling et al. 2017 
 * White et al. 2018 https://doi.org/10.1016/j.epsl.2018.09.020 (1M HNO3 leach)
 * Clarkson et al. 2018  https://doi.org/10.1073/pnas.1715278115 (incl. ox-red cleaning procedure)
 * Dang et al. 2018 https://doi.org/10.1016/j.scitotenv.2017.08.156
@@ -592,9 +594,17 @@ Clarkson et al. 2020 (carbonate)
 Zhang et al. 2020 (carbonate)
 * Kalderon-Asael et al. 2021 https://doi.org/10.1038/s41586-021-03612-1 (leaching procedure)
 
+**Notes**
 
+Uranium isotopes in SGP are relatively evenly divided between total/bulk measurements and carbonate-specific. The former are determined after a strong/total acid digest (often with a combustion/ashing step), the latter after a light or moderate-acid digest specifically targeting the carbonate phase.
 
-Double-spike is commonly used. 
+Some protocols include pre-cleaning steps, or intermediate treatments which are not coded for. For example, a) a pre-cleaning step described in Tostevin et al. 2019: "two-step reductive and oxidative cleaning procedure to remove potential Mn-oxides and residual organic matter (Clarkson et al., 2018)". b) An intermediate treatment described in Dang et al. 2022, after the initial strong-acid digest: "Clear solutions were dried at 95degC before samples were redissolved in 4 mL HCl. The solutions were dried again and a second 4 mL of HCl were added. These steps were designed to dissolve any fluoride precipitate. If needed (brown-colored solutions), 0.5 to 2 mL of H2O2 was added in HCl acid media to oxidize any residual organic content". 
+
+By far the most commonly used **resin** is Triskem/Eichrom UTEVA. Others use TRU or RE resin, these are specified in the code. 
+
+Double-spike (usually IRMM-3636 236U-233U, sometimes in-house) is universally used to correct for U isotope fractionation during the column chemistry and instrumental mass bias. Sample-standard bracketing is also commonly used.
+
+In SGP the **reference standards** used so far for uranium isotopes are CRM-145 (most common), CRM-112a and in one instance NIST SRM 950a (Kendall et al. 2013 http://dx.doi.org/10.1016/j.chemgeo.2013.08.010, with the following noted: "We report the U isotope composition of each sample relative to the SRM950a standard as  δ238U [‰] = [238/235Usample / 238/235USRM950a − 1] × 1000. We have determined that standard CRM145 (also known as CRM112a; Telus et al., 2012) has a statistically identical U isotope composition compared to SRM950a (δ238U = 0.04 ± 0.06‰; 2SD, n = 38), in agreement with initial results reported by Weyer et al. (2008)." See paper for further details.) 
 
 **Proxy Primer**
 
