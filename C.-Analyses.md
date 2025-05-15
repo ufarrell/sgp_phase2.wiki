@@ -576,10 +576,16 @@ Most studies in SGP with selenium isotopes are based on the methods of Stüeken 
 * Lau et al. 2016 https://doi.org/10.1073/pnas.1515080113
 * Wang et al. 2016
 * White et al. 2018 https://doi.org/10.1016/j.epsl.2018.09.020 (1M HNO3 leach)
-* Clarkson et al. 2018  https://doi.org/10.1073/pnas.1715278115 (ox-red cleaning procedure)
+* Clarkson et al. 2018  https://doi.org/10.1073/pnas.1715278115 (incl. ox-red cleaning procedure)
 * Dang et al. 2018 https://doi.org/10.1016/j.scitotenv.2017.08.156
 * Lau et al. 2019 https://doi.org/10.1017/9781108584142
+Clarkson et al. 2020 (carbonate)
+Zhang et al. 2020 (carbonate)
 * Kalderon-Asael et al. 2021 https://doi.org/10.1038/s41586-021-03612-1 (leaching procedure)
+
+
+
+Double-spike is commonly used. 
 
 **Proxy Primer**
 
