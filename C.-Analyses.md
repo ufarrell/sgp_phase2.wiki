@@ -495,7 +495,9 @@ The reference standard for iron isotopes is IRMM-14.
 
 **Notes**
 
-Digestion and pre-treatment for shales is a total acid digest with HF/HNO3/HClO4 followed by HNO3/HCl, in one case perchloric acid is used "as needed". For carbonates, there is some variability - e.g. dilute HCl treatment, 1 M sodium acetate buffered to pH 5 with acetic acid, leach with ammonium acetate followed by a sequential leach in 0.05M HCl.
+Digestion and pre-treatment for shales is a total acid digest with HF/HNO3/HClO4 followed by HNO3/HCl, in one case perchloric acid is used "as needed". 
+
+To target the carbonate fraction, there is some variability in approach - e.g. dilute HCl treatment, 1 M sodium acetate buffered to pH 5 with acetic acid or leach with ammonium acetate followed by a sequential leach in 0.05M HCl. See papers by Pogge von Strandmann et al. for discussion/evaluation of different approaches.
 
 Li et al. 2022 provide a summary of chromatographic methods. Most studies in SGP use a two-column cation exchange procedure, with AG50W-X12 resin, one study follows a three-step procedure.
 
