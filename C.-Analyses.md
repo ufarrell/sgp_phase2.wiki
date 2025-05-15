@@ -720,4 +720,6 @@ These are values that tend to be associated with batches of data from other meth
 LOI also has the analytical code "LOI", the experimental code is used to give a temperature, if it is provided e.g. 1000deg, 1050deg.
 
 
+**CIA**
 
+CIA is the chemical index of alteration, generally defined as follows (using Li et al. 2021 as example): "CIA is equal to [Al2O3/(Al2O3 + CaO* + Na2O + K2O)] × 100, where all oxide values are molar quantities, and CaO* represents CaO content in silicate minerals only (Nesbitt and Young, 1984), therefore, the CaO contents of carbonate and phosphate must be deducted from total CaO." See original publications for any variations on the method.
