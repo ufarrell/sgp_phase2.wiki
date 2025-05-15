@@ -278,11 +278,13 @@ One outlier method “SeqC+Ephos_Guilbaud” was added to account for a modifica
 
 **Nitrogen**
 
-The majority of nitrogen isotopes in SGP are run using well-established methods (usually no method paper is cited). See above for carbon. C:N ratios are atomic. See Element section below for other measurements of N. 
+The majority of nitrogen isotopes in SGP are run using well-established methods (usually no method paper is cited). See above for carbon. C:N ratios are atomic. N is usually measured alongside the isotopes, and included here but see Element section below for other measurements of total N. 
 
 The reference standard for nitrogen isotopes is Air.
 
-SGP Proxy Primer: Nitrogen isotopes (Dr. Eva Stüeken) https://youtu.be/2cNkWSPqMo4?si=I7rGSO8dHmWNvRcX
+**Proxy primer**
+
+Dr. Eva Stüeken, Nitrogen isotopes https://youtu.be/2cNkWSPqMo4?si=I7rGSO8dHmWNvRcX
 
 |analyte(s)   |count_res|code            |translation                        |ana_method(s)                 |
 |-------------|---------|----------------|-----------------------------------|------------------------------|
