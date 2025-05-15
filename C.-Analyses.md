@@ -694,6 +694,36 @@ It is not always explicitly stated, but where Sm and Nd concentrations are provi
 
 For example, note here that the step coded **MA3d** is described in papers as a "three-acid", but done in multiple steps e.g. Cole et al. 2020: "Powders from all sampling localities were dissolved using a three‐acid dissolution method for total dissolution of each sample. Nitric and hydrofluoric acids were added in excess of samples to dissolve for a minimum of 12 hr at 105°C. Samples were then dried down and subjected to a second dissolution step using aqua regia for a minimum of 12 hr at 105°C. Finally, samples were dried down and then redissolved in 5 ml 6 N HCl for storage and analysis." In other cases, similar methods may have a code which separates the first acid step from the second e.g. MA3_AR, based on a description in the methods as "two-step" digestion procedure. In the end, the aim/result is presumably the same - namely a total/near-total digest, and users can refer to the 'translation' version of the exp_method_code to see the acids used.
 
+**XRF**
+
+**Commonly cited method papers**
+* Norrish and Hutton, 1969 https://doi.org/10.1016/0016-7037(69)90126-4
+* Johnson et al. 1999 Advances in X-ray Analysis 41 (1999): 843-867. (https://pdxscholar.library.pdx.edu/cgi/viewcontent.cgi?filename=1&article=7598&context=open_access_etds&type=additional)
+
+**Notes**
+
+Sometimes it is explicitly stated that the sample was ashed prior to making fused beads or LOI was measured separately and adjustments made later. In contrast to the multi-acid methods, however, “CB” (for combustion/ashing) has not been included in the code, even for cases where a combustion/ashing step is clearly stated.
+
+It is not always clear whether “lithium borate” is used in the strict sense (i.e. Li2B4O7), or whether sometimes it is assumed to mean a mix of lithium borate (aka tetraborate) and lithium metaborate. The latter seems likely. A distinction is made in the experimental code where the methods are explicit, but note therefore that “LTF” is likely more of a ‘waste-basket’ code than the more precise LTMF. The generic code 'fused beads' is used for cases with no further detail provided, but it is likely to mean lithium borate/metaborate fusion of some description.
+
+Temperature and time of flux fusion is sometimes explicitly stated, but not considered in these codes.
+
+All pressed pellet methods are lumped together, but note that there are variations within - for example, Ansari et al. 2021: “pressed pellets were prepared from the oven dried powdered samples and boric acid (in 6:4 ratio) following the method described by Takahashi (2015).”
+
+
+
+|analyte(s)     |count_res|code                  |translation                                                                                     |ana_method(s)|
+|---------------|---------|----------------------|------------------------------------------------------------------------------------------------|-------------|
+|Al, Al2O3, As, Ba, Ca, CaO, Ce, Co, Cr, Cu, Ga, K, K2O, La, Mg, MgO, Mn, MnO, Mo, Na, Na2O, Nb, Ni, Pb, Rb, Sb, Sc, Si, SiO2, Sn, Sr, Th, Ti, TiO2, U, V, Y, Zn, Zr|1517     |MA2                   |HNO3/HF                                                                                         |XRF          |
+|Al, Al2O3, As, Ba, BaO, Ca, CaO, Ce, Cr, Cr2O3, Cu, Ga, K2O, La, Mg, MgO, Mn, MnO, Mo, Na2O, Nb, Nd, Ni, Pb, Rb, Sc, Si, SiO2, Sr, Th, Ti, TiO2, U, V, Y, Zn, Zr|22842    |LTF                   |Lithium tetraborate (aka lithium borate) fusion                                                 |XRF          |
+|Al2O3, CaO, Cr2O3, K2O, MgO, MnO, Na2O, SiO2, TiO2|909      |Na2O2Fus              |Sodium peroxide sinter/fusion                                                                   |XRF          |
+|Al, Al2O3, As, Ba, BaO, Ca, CaO, Ce, Co, Cr, Cr2O3, Cs, Cu, Ga, Hf, K2O, La, Mg, MgO, Mn, MnO, Mo, Na, Na2O, Nb, Nd, Ni, Pb, Pr, Rb, Re, Sc, Si, SiO2, Sm, Sr, Ta, Th, Ti, TiO2, U, V, Y, Zn, Zr|4656     |Fused beads           |Fused beads                                                                                     |XRF          |
+|Al, Al2O3, Ba, Ca, CaO, Ce, Co, Cr, Cu, Ga, K, K2O, Mg, MgO, Mn, MnO, Mo, Na, Na2O, Nb, Ni, Pb, Rb, Sc, Si, SiO2, Sr, Th, Ti, TiO2, V, Y, Zn, Zr|52739    |LMF                   |Lithium metaborate (LiBO2) fusion                                                               |XRF          |
+|Al2O3, As, Ba, CaO, Ce, Co, Cr, Cu, Ga, K2O, La, MgO, MnO, Mo, Na2O, Nb, Nd, Ni, Pb, Rb, Sc, SiO2, Sr, Th, Ti, TiO2, U, V, Y, Zn, Zr|11159    |Pressed pellet        |Pressed powder pellet                                                                           |XRF          |
+|Al, Al2O3, As, Ba, Ca, CaO, Ce, Co, Co3O4, Cr, Cr2O3, Cu, CuO, K, K2O, La, Mg, MgO, Mn, MnO, Mo, Na, Na2O, Nb, Nd, Ni, NiO, Pb, Rb, Sc, Si, SiO2, Sr, Ti, TiO2, V, V2O5, W, Y, Zn, Zr|8109     |LTMF                  |Lithium tetraborate/metaborate fusion                                                           |XRF          |
+|Al, As, Ca, Co, Cr, Cu, K, K2O, Mn, MnO, Mo, Ni, Pb, Rb, Si, Sr, Ti, TiO2, U, V, Y, Zn, Zr|6474     |Raw powder            |Raw powder                                                                                      |HHXRF        |
+|Al2O3, Ca, CaO, K2O, Mn, Mo, Ni, Rb, SiO2, Sr, TiO2, U, V, Zr|8440     |Rock surface          |Rock surface (cut, sometimes polished)                                                          |HHXRF        |
+|Ag, Al, Al2O3, As, Au, B, Ba, BaO, Be, Bi, Ca, CaO, Cd, Ce, Co, Cr, Cr2O3, Cs, Cu, Dy, Er, Eu, Ga, Gd, Ge, Hf, Hg, Ho, In, K, K2O, La, Li, Lu, Mg, MgO, Mn, MnO, MnO2, Mo, Na, Na2O, Nb, Nd, Ni, Pb, Pd, Pr, Rb, Re, Sb, Sc, Se, Si, SiO2, Sm, Sn, Sr, SrO, Ta, Tb, Te, Th, Ti, TiO2, Tl, Tm, U, V, V2O5, W, Y, Yb, Zn, Zr|345454   |NULL                  |NULL                                                                                            |ED-XRF, HHXRF, XRF|
 
 ### Mineralogy/Composition
 
