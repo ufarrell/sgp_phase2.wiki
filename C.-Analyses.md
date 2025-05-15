@@ -344,7 +344,7 @@ For calcium and magnesium isotope analysis in carbonates, automated ion chromato
 
 **BioRad AG MP-50** is the standard resin used (sometimes written as “MP 50”). 
 
-The reference standard for calcium isotopes is seawater (SW) for studies in SGP so far - but note that other reference standards can be used. The reference standard for magnesium isotopes is DSM3 (from Dead Sea Magnesium Ltd., Israel) for magnesium isotopes. 
+The reference standard for calcium isotopes is seawater (SW) for studies in SGP so far - but note that other reference standards can be used. The reference standard for magnesium isotopes is DSM3 (from Dead Sea Magnesium Ltd., Israel).
 
 |analyte(s)|count_res|code |translation             |ana_method(s)                   |
 |-------------|---------|----------------|-----------------------------------|------------------------------|
