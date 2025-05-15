@@ -175,8 +175,8 @@ The reference standard for carbonate-carbon and oxygen isotopes is Vienna Pee De
 
 **Proxy Primer**
 
-Dr. Zunli Lu, I/Ca ratios https://www.youtube.com/watch?v=wkHys_KG91A
-Dr. Rosalie Tostevin, Cerium anomalies https://www.youtube.com/watch?v=TQ8lkd_w1qI
+* Dr. Zunli Lu, I/Ca ratios https://www.youtube.com/watch?v=wkHys_KG91A
+* Dr. Rosalie Tostevin, Cerium anomalies https://www.youtube.com/watch?v=TQ8lkd_w1qI
 
 
 |analyte(s)   |count_res|code            |translation                        |ana_method(s)                 |
