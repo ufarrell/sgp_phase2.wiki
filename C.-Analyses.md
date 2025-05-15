@@ -99,11 +99,11 @@ Dr. Maya Gomes, Sulfur Isotopes: https://www.youtube.com/watch?v=5nbf9JtEVlU
 
 **Notes**
 
-Total organic carbon (**TOC**) is most commonly determined by elemental analysis (EA, CS-EA, or CHNS-EA - usually LECO) after removal of carbonate with an acid treatment (usually HCl). In some cases only EA is mentioned - it is possible/likely that the acid step occurred, but it is only included if explicitly stated. In some cases the acid type is not specified, although HCl is most likely used - these cases are coded as "Decarb" only. If TOC is determined by difference (total carbon - total inorganic carbon) no experimental step is included. 
+Total organic carbon (**TOC**) is most commonly determined by elemental analysis (EA, CS-EA, or CHNS-EA - usually LECO) after removal of carbonate with an acid treatment (usually HCl). In some cases only EA is mentioned - it is possible/likely that the acid step occurred, but it is only included if explicitly stated. In some cases the acid type is not specified, although HCl is most likely used - these cases are coded as "Decarb" only. If TOC is determined by difference (Total Carbon - Total Inorganic Carbon) no experimental step is included. 
 
 CMIBS data comes with a method "Total carbon, carbonate carbon and organic carbon by an unspecified detection method after combustion; acid digestion may precede combustion for all but total C and total S". These have the experimental method "CB" and no analytical method. 
 
-CMIBS data also comes with the method "Forms of carbon and forms of sulfur by infrared detection after combustion; acid digestion may precede combustion for all but total C and total S". This is almost certainly equivalent to the SGP method of CS-EA or EA, usually by LECO. In SGP the combustion is considered an integral part of the EA process, and not coded separately. For the moment, the CMIBS data has the experimental code "CB" and the analytical code "IR", but some of these may be merged in the future.
+CMIBS data also comes with the method "Forms of carbon and forms of sulfur by infrared detection after combustion; acid digestion may precede combustion for all but total C and total S". This is almost certainly equivalent to the SGP method of CS-EA or EA. In SGP the combustion is considered an integral part of the CS-EA process, and not coded separately. For the moment, the CMIBS data has the experimental code "CB" and the analytical code "IR", but some of these may be merged in the future.
 
 Some data from SGS labs have the method "Leach / Furnace / IR"  - this is also most likely the equivalent of CS-EA or EA.
 
@@ -159,10 +159,11 @@ In Phase2 (cut-paste here)
 
 In these methods, the acid and strength are specified.
 
-* Rongemaille et al. 2011 https://doi.org/10.1016/j.chemgeo.2011.05.001
-* Kalderon-Asael et al. 2021
-* Zhang et al. (2018, 2019)
-* White et al. 2018
+
+_(check what these are: * Rongemaille et al. 2011 https://doi.org/10.1016/j.chemgeo.2011.05.001_
+_* Kalderon-Asael et al. 2021_
+_* Zhang et al. (2018, 2019)_
+_* White et al. 2018)_
 
 **Carbonate** is sometimes short-handed as 'CaCO3' in data tables, even where methods used clearly could be extracting other carbonate types (iron carbonate, dolomite etc.). On the SGP website these are all presented as 'Carbonate'.
 
