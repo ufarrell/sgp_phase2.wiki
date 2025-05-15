@@ -320,7 +320,7 @@ Steps between the initial digest and purification are difficult to code in a sta
 
 **Purification**
 
-In addition to the acid digest, the code captures the use of anion exchange (AE), cation exchange (CE), or a combination of both.
+In addition to the acid digest, the code captures the use of ion exchange (IE) or more specifically anion exchange (AE), cation exchange (CE), or a combination of both.
 
 Where possible, we also attempt to capture the number of purification steps or columns. However, terminology in the literature is inconsistently applied: the term "step" may refer to either multiple elution stages on a single column, or to multiple columns used in sequence. Similarly, "stage" can be ambiguous (e.g., “two-stage” vs. “two-step”), and usage varies across isotope systems, and sometimes within a single isotope system (albeit less common).
 
@@ -330,7 +330,7 @@ Resins and eluents are generally not included in the purification code, as most 
 
 ***
 
-#### Calcium and Magnesium Isotopes (carbonate)
+#### Calcium and Magnesium Isotopes
 
 **Commonly cited method papers**
 
@@ -343,9 +343,13 @@ Resins and eluents are generally not included in the purification code, as most 
 
 For calcium and magnesium isotope analysis in carbonates, automated ion chromatography (e.g., Dionex systems) is commonly used. Some studies use traditional gravity-flow columns. Published methods sometimes lack clear detail about the number of purification steps or columns used. SGP experimental codes include a numerical prefix (e.g. 2AE), to reflect “two-stage” and/or “two sets of columns”, when explicitly stated. The majority of studies in SGP so far use ICP:MS-MC.
 
-**BioRad AG MP-50** is the standard resin used (sometimes written as “MP 50”). 
+**BioRad AG MP-50** is the standard resin used (variably reported as e.g. “MP 50”, "AG MP-50" etc.) 
 
-The reference standard for calcium isotopes is seawater (SW) for studies in SGP so far - but note that other reference standards can be used. The reference standard for magnesium isotopes is DSM3 (from Dead Sea Magnesium Ltd., Israel).
+The reference standard for calcium isotopes is **seawater** for studies in SGP so far - but note that other reference standards can be used. The reference standard for magnesium isotopes is DSM3 (from Dead Sea Magnesium Ltd., Israel).
+
+**Proxy Primer**
+
+Dr. Anne-Sofie Ahm, Calcium Isotopes: https://youtu.be/nQf2ykhpgpk?si=7D6OBwe1mr_tlO4v
 
 |analyte(s)|count_res|code |translation             |ana_method(s)                   |
 |-------------|---------|----------------|-----------------------------------|------------------------------|
