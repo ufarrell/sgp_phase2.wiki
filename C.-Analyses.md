@@ -437,9 +437,9 @@ The reference standard for chromium isotopes is NIST SRM 979.
 
 **Notes**
 
-In SGP based only on one study thus far, measured along with iron isotopes: Le Boudec et al. 2014 https://doi.org/10.1002/2013GC005068. Standard-sample bracketing is used.
+In SGP based only on one study thus far, measured along with iron isotopes: Le Boudec et al. 2014 https://doi.org/10.1002/2013GC005068. Sample-standard bracketing is used.
 
-The reference standard for copper isotopes is NIST SRM 976 and JMC 3-0749 for zinc isotopes.
+The reference standard used is NIST SRM 976 for copper and JMC 3-0749 for zinc.
 
 
 |analyte(s)   |count_res|code            |translation                        |ana_method(s)                 |
