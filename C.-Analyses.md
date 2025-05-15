@@ -659,11 +659,30 @@ Dr. Kimberly Lau, Uranium Isotopes https://www.youtube.com/watch?v=tg7Zf6hjaMI
 
 **Notes**
 
-Thus far data from one study, Heard et al. 2023 https://doi.org/10.1016/j.epsl.2023.118127, who used standard protocols from Woods Hole Oceanographic Institute.
+Thus far data from one study, Heard et al. 2023 https://doi.org/10.1016/j.epsl.2023.118127, who used standard protocols from Woods Hole Oceanographic Institute. The reference standard used is Alfa Aesar (AA) V specpure standard.
 
 |analyte(s)     |count_res|code                  |translation                                                                                     |ana_method(s)|
 |---------------|---------|----------------------|------------------------------------------------------------------------------------------------|-------------|
 |DELTA_V51_AUTH |18       |HNO3(2M)_CE/3AE       |2M HNO3, cation (AG50WX12 resin) and 3x anion exchange chromatography (AG1X8 resin). WHOI method.|ICP:MS-MC    |
+
+
+#### Samarium-Neodymium Isotopes 
+
+**Commonly cited method papers**
+
+**Notes**
+
+Preparation for Sm-Nd isotopes generally includes 
+1. combustion/ashing 
+2. acid digest for silicates, occasionally preceded by an acid step to remove carbonate with acetic acid.
+* HF/HNO3
+* AR
+* HCl.
+3. Chromatography
+* Anion exchange to remove iron (with AG1X8 resin)
+* Cation exchange to remove REE (usually TRU resin)
+* Cation exchange for Sm-Nd (LN resin)
+
 
 
 ### Elements 
