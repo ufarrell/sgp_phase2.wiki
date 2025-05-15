@@ -670,18 +670,24 @@ Thus far data from one study, Heard et al. 2023 https://doi.org/10.1016/j.epsl.2
 
 **Commonly cited method papers**
 
+* Pin and Zalduegui 1997 https://doi.org/10.1016/S0003-2670(96)00499-0
+* Cox et al. 2016
+
+
 **Notes**
 
-Preparation for Sm-Nd isotopes generally includes 
-1. combustion/ashing 
-2. acid digest for silicates, occasionally preceded by an acid step to remove carbonate with acetic acid.
-* HF/HNO3
-* AR
-* HCl.
-3. Chromatography
-* Anion exchange to remove iron (with AG1X8 resin)
-* Cation exchange to remove REE (usually TRU resin)
-* Cation exchange for Sm-Nd (LN resin)
+Preparation for Sm-Nd isotopes generally involves 
+* combustion/ashing step
+* strong digest, usually heated, usually in multiple stages (e.g. HF/HNO3, followed by AR, followed by HCl, or HF/HNO3 followed by HCl, followed by HNO3)
+* three-step chromatography
+1) remove iron, anion exchange, AG1X8 resin
+2) remove REE,  cation exchange, Eichrom TRU resin
+3) Sm and Nd, cation exchange, Eichrom LN resin.
+
+In one example (Maloney et al. 2024), the strong acid digest is preceded by treatment in acetic acid to remove carbonate. In another example  (Mundl et al. 2018), the sample is digested using flux fusion, and only the last chromatography step is mentioned (cation with LN resin for Sm and Nd).
+
+It is not always explicitly stated, but where Sm and Nd concentrations are provided alongside the isotopes it is assumed that they were determined by isotope dilution.
+
 
 
 
