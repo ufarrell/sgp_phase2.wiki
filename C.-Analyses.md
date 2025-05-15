@@ -597,26 +597,28 @@ Dang et al. 2022 (authigenic)
 
 **Notes**
 
-The majority of uranium isotopes in SGP are relatively evenly divided between total/bulk measurements and carbonate-specific, with rare examples of coded as authigenic. The former are determined after a strong acid digest (often with a combustion/ashing step), the latter after a light or moderate acid digest.
+The majority of uranium isotopes in SGP are relatively evenly divided between total/bulk measurements and carbonate-specific, with rare examples coded as authigenic. The former are determined after a strong acid digest (often with a combustion/ashing step), the latter after a light or moderate acid digest.
 
-For the acid digests, the initial part of the code should match the codes used in the Elements section (see below). The aim is to be consistent in how these codes are used, but sometimes variability in how methods are described/short-handed makes this difficult. 
-
-For example, note here that the step coded **MA3d** is described in papers as a "three-acid", but done in multiple steps e.g. Cole et al. 2020: "Powders from all sampling localities were dissolved using a three‐acid dissolution method for total dissolution of each sample. Nitric and hydrofluoric acids were added in excess of samples to dissolve for a minimum of 12 hr at 105°C. Samples were then dried down and subjected to a second dissolution step using aqua regia for a minimum of 12 hr at 105°C. Finally, samples were dried down and then redissolved in 5 ml 6 N HCl for storage and analysis." In other cases, similar methods may have a code which separates the first acid step from the second e.g. MA3_AR, based on a description in the methods as "two-step" digestion procedure. In the end, the aim/result is presumably the same - namely a total/near-total digest, and users can refer to the 'translation' version of the exp_method_code to see the acids used.
+_Digestion_
+For the acid digests, the initial part of the code should match the codes used in the Elements section (see below). The aim is to be consistent in how these codes are used, but sometimes variability in how methods are described/short-handed makes this difficult - see below for discussion. 
 
 White et al. 2018, and subsequent related papers describe a procedure where the "sample powder was digested at room temperature by adding 20 mL of 1M HNO3, followed by the slow addition of 3 mL of concentrated HNO3 to replace the acid neutralized by reaction with CaCO". This is coded simply as HNO3(1M).
 
 Authigenic uranium isotopes in SGP come from two studies so far. Those from Lu et al. 2020 are calculated relative to PAAS. Those from Dang et al. 2022 are measured after an aqua regia leach - see Dang et al. 2022 for discussion of authigenic components generally.
 
+_Additional steps not coded_
 Many protocols include pre-digest cleaning steps, intermediate treatments, or post-column chemistry steps, often with similar aims, which are _not coded_ for. For example:
 * a pre-digest cleaning step described in Tostevin et al. 2019, based on Clarkson et al. 2018: "two-step reductive and oxidative cleaning procedure to remove potential Mn-oxides and residual organic matter"
 * an intermediate treatment described in Dang et al. 2022 (after the initial strong-acid digest): "Clear solutions were dried at 95degC before samples were redissolved in 4 mL HCl. The solutions were dried again and a second 4 mL of HCl were added. These steps were designed to dissolve any fluoride precipitate. If needed (brown-colored solutions), 0.5 to 2 mL of H2O2 was added in HCl acid media to oxidize any residual organic content"
 * a similar intermediate treatment described in White et al. 2018, and related papers (after initial 1M HNO3 digest): " Spiked samples were subsequently dried down to equilibrate the spike mixture, and the residue was treated with a solution of 0.3 mL 32percent H2O2 and 2 mL concentrated HNO3 at approx.100°C for one hour to oxidize any residual organic carbon leached from the samples prior to column chemistry."
 * a post-column chemistry step described in Lu et al. 2023: "After column chemistry, samples were treated with both concentrated HNO3 and 30% H2O2 (hydrogen peroxide) twice to break down any residual organic matter from the resin"
 
+_Chromatography/Purification_
+
 By far the most commonly used **resin** is Triskem/Eichrom UTEVA. Others use TRU or RE resin, these are specified in the code. 
 
 In some cases, it is explicitly stated that two column steps/two column passes were used, and this is included in the code. In some cases, two steps are described with different resins, for example 
-* anion exchange with AG1X8 resin preceding ion exchange with UTEVA in Clarkson et al. 2021
+* anion exchange with AG1X8 resin, preceding ion exchange with UTEVA in Clarkson et al. 2021
 * ion exchange with DGA resin ("to remove excess Na"), after ion exchange with UTEVA e.g. Cheng et al. 2020, Remirez et al. 2024.
 
 Double-spike (usually IRMM-3636 236U-233U, sometimes in-house) is universally used, to correct for U isotope fractionation during the column chemistry and instrumental mass bias. Sample-standard bracketing is also commonly used.
@@ -652,4 +654,5 @@ Dr. Kimberly Lau, Uranium Isotopes https://www.youtube.com/watch?v=tg7Zf6hjaMI
 ### Elements 
 
 
-For example, the following has been described as a three-acid method: HF/HNO3 for a given time and temperature, followed by a second digest in Aqua regia (HNO3 and HCl in a 1:3 molar ratio). This is coded as "MA3d".  Next, we carried out a two-step digestion procedure, beginning with a 5 ml HNO3-HF mixed solution (volume ratio = 4:1) heated at 140degC overnight (≥12 h). The digest solutions were subsequently dried to evaporate most of the acid. Aqua regia (4 ml) was then added to the sample residues, which were heated at 135degC overnight (≥12 h).
+
+For example, note here that the step coded **MA3d** is described in papers as a "three-acid", but done in multiple steps e.g. Cole et al. 2020: "Powders from all sampling localities were dissolved using a three‐acid dissolution method for total dissolution of each sample. Nitric and hydrofluoric acids were added in excess of samples to dissolve for a minimum of 12 hr at 105°C. Samples were then dried down and subjected to a second dissolution step using aqua regia for a minimum of 12 hr at 105°C. Finally, samples were dried down and then redissolved in 5 ml 6 N HCl for storage and analysis." In other cases, similar methods may have a code which separates the first acid step from the second e.g. MA3_AR, based on a description in the methods as "two-step" digestion procedure. In the end, the aim/result is presumably the same - namely a total/near-total digest, and users can refer to the 'translation' version of the exp_method_code to see the acids used.
