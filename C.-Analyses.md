@@ -697,6 +697,10 @@ For example, note here that the step coded **MA3d** is described in papers as a 
 
 ### Mineralogy/Composition
 
+**XRD**
+
+For the majority of XRD data no method paper is cited. Details of sample preparation are generally not included. See for example https://pubs.usgs.gov/of/2001/of01-041/htmldocs/methods.htm for some details about preparation that could be considered. It may also be important to distinguish how data is processed, also not included in the SGP framework. For the most part we report analytes as presented in data tables.
+
  
 |analyte(s)     |count_res|code                  |translation                                                                                     |ana_method(s)|
 |---------------|---------|----------------------|------------------------------------------------------------------------------------------------|-------------|
@@ -704,3 +708,16 @@ For example, note here that the step coded **MA3d** is described in papers as a 
 |Calcite, Chlorite, Feldspar, Illite, Illite_Smectite, Kaolinite, Pyrite, Quartz, Total_Clay|423      |Oriented mount        |Oriented mount                                                                                  |XRD          |
 |1:1 clays, 2:1 clays, Detritals, Glauconite, K-Feldspar, Pyrite, Quartz, Total_Clay|391      |HCl(decarb)_RandomMount|Decarbonated with HCl, random mount                                                             |XRD          |
 |Albite, Analcime, Anatase, Anhydrite, Ankerite, Anorthite, Apatite, Aragonite, Barite, Berthierine, Biotite, Calcite, Chamosite, Chlorite, Clinochlore, Cristobalite, Dolomite, Dolomite_Iron_Dolomite, Dolomite_Siderite, Feldspar, Fluorapatite, Gypsum, Halite, Hematite, Hydroxylapatite, Illite, Illite_Mica, Illite_Montmorillonite, Illite_Muscovite, Illite_Smectite, Ilmenite, Jarosite, K-Feldspar, Kaolinite, Magnesite, Magnetite, Marcasite, Microcline, Mixed_Layer_Clays, Montmorillonite, Muscovite, Nontronite, Orthoclase, Plagioclase, Pyrite, Quartz, Quartz_Christobalite, Rhodochrosite, Rutile, Sanidine, Siderite, Smectite, Sphalerite, Sum, Talc, Total_Carbonate, Total_Clay, Total_NonClay|17773    |NULL                  |NULL                                                                                            |XRD          |
+
+**LOI/Sum/Insol**
+
+These are values that tend to be associated with batches of data from other methods e.g. XRF, ICP.
+
+* Sum = sum of components
+* Insol = acid-insoluble residue
+* LOI = loss on ignition
+
+LOI also has the analytical code "LOI", the experimental code is used to give a temperature, if it is provided e.g. 1000deg, 1050deg.
+
+
+
