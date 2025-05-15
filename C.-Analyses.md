@@ -649,7 +649,7 @@ Dr. Kimberly Lau, Uranium Isotopes https://www.youtube.com/watch?v=tg7Zf6hjaMI
 |DELTA_U238_AUTH|146      |AR_IE(TRUresin)       |Aqua regia, ion exchange chromatography (TRU resin)                                             |ICP:MS-MC    |
 |DELTA_U238_AUTH|23       |NULL                  |NULL                                                                                            |CALC         |
 
-### Vanadium Isotopes 
+#### Vanadium Isotopes 
 
 **Commonly cited method papers**
 
