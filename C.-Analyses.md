@@ -10,7 +10,10 @@ Collaborators are asked to submit csv versions of their data when possible (espe
 
 Some of the external data sources (USGS-NGDB, USGS-CMIBS, AGS, OZCHEM) had methodological information. Where possible we matched to existing SGP method codes. The original codes (if any) are stored in the lab_method_code column (also used to store codes from commercial laboratories). 
 
-In some cases, new method codes were created. These were made in instances where a new method was genuinely needed i.e. something not yet seen in SGP data. However, in some cases new codes were added for methods which are likely to be the same or similar to existing SGP codes, but could not be confidently/definitively matched, or could be matched only with some loss of information. This latter category includes cases where the external data source was less detailed (e.g. USGS-NGDB 'total digest' and 'partial digest'), but also cases where SGP was less detailed (e.g. ED-XRF for CMIBS, XRF only for SGP). Some codes include the data source in brackets e.g. (CMIBS method), indicating that the method code is likely specific to that data source. In the future, some codes might be merged. In some cases new codes entered from an external data source have subsequently been adopted for SGP data. 
+In some cases, new method codes were created. These were made in instances where a new method was genuinely needed i.e. something not yet seen in SGP data. However, in some cases new codes were added for methods which are likely to be the same or similar to existing SGP codes, but could not be confidently/definitively matched, or could be matched only with some loss of information. This latter category includes cases where the external data source was less detailed (e.g. USGS-NGDB 'total digest' and 'partial digest'), but also cases where SGP was less detailed (e.g. ED-XRF for CMIBS, XRF only for SGP). Some codes include the data source in brackets e.g. (CMIBS method), indicating that the method code is likely specific to that data source. In the future, some codes might be merged. In some cases new codes entered from an external data source have subsequently been adopted for SGP data.
+
+Labs
+![map of labs](https://github.com/ufarrell/sgp_phase2/blob/c2265337bb9b61a8ed73b027953d3003b3f1d9cf/wiki_figs/map_of_labs.png)
 
 ## Analytical Methods
 
