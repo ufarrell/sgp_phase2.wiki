@@ -4,7 +4,7 @@ The diagram below summarizes the count of individual results for each category o
 
 ![](https://github.com/ufarrell/sgp_phase2/blob/051737d444cc419108592b4af11729dbef9f189c/wiki_figs/phase2_anacat_bydatasource.png)
 
-Note that we store data as reported in the original publications. Thus we have, for example, values for both Al and Al2O3. On the SGP search website the original data can be found within the "Analyses" search. In "Simple" and "Detailed" searches the oxides are converted to elements, units are standardized and replicates are averaged.
+SGP stores data as reported in the original publications. Thus we have, for example, values for both Al and Al2O3. On the SGP search website the original data can be found within the "Analyses" search. In "Simple" and "Detailed" searches the oxides are converted to elements, units are standardized and replicates are averaged.
 
 Collaborators are asked to submit csv versions of their data when possible (especially welcome where the published version is PDF only). However they do not usually supply detailed methodological information - that information is coded by SGP from the published papers and data tables.
 
@@ -12,7 +12,7 @@ Some of the external data sources (USGS-NGDB, USGS-CMIBS, AGS, OZCHEM) had metho
 
 In some cases, new method codes were created. These were made in instances where a new method was genuinely needed i.e. something not yet seen in SGP data. However, in some cases new codes were added for methods which are likely to be the same or similar to existing SGP codes, but could not be confidently/definitively matched, or could be matched only with some loss of information. This latter category includes cases where the external data source was less detailed (e.g. USGS-NGDB 'total digest' and 'partial digest'), but also cases where SGP was less detailed (e.g. ED-XRF for CMIBS, XRF only for SGP). Some codes include the data source in brackets e.g. (CMIBS method), indicating that the method code is likely specific to that data source. In the future, some codes might be merged. In some cases new codes entered from an external data source have subsequently been adopted for SGP data.
 
-Labs
+Map of Labs 
 ![map of labs](https://github.com/ufarrell/sgp_phase2/blob/c2265337bb9b61a8ed73b027953d3003b3f1d9cf/wiki_figs/map_of_labs.png)
 
 ## Analytical Methods
@@ -23,7 +23,22 @@ The diagram below illustrates the proportion of individual results for each anal
 
 This category describes any experimental methods applied before a sample is analyzed - for example, acid digestion before ICP:MS.
 
-Creating unique, simple, yet informative codes, is a particular challenge in this case. As a result this dictionary has been extensively revised since Phase 1, prompted in particular by the addition of new carbonate and metal isotope data, and based on discussions with collaborators most familiar with the data. Further revision is anticipated as we continue these discussions and add new kinds of data. While we aim to maintain stability in our dictionary terms, improving data quality is the first priority — so users should be aware that this dictionary in particular may not remain static.
+Creating unique, simple, yet informative codes, is a particular challenge in this case. As a result this dictionary has been extensively revised since Phase 1, prompted in particular by the addition of new carbonate and metal isotope data, and based on discussions with collaborators most familiar with the data.
+
+Further revision is anticipated as we continue these discussions and add new kinds of data. While we aim to maintain stability in our dictionary terms, improving data quality is the first priority — so users should be aware that this dictionary in particular may not remain static.
+
+The aim is to create codes which summarize essential steps, and in particular provide enough detail to distinguish between methods which yield measurements for the same analytes. This is especially important if there is some debate over the relative strength of one method over another. If a method yields distinctly different phases then a new analyte code is used (e.g. the -carb suffix for elements extracted with a light leach targeting the carbonate phase.
+
+Creating codes for newer, less established methods is generally the most difficult, as small variations in procedure are tested. Where possible method papers, which set out all the key steps in detail, are linked to the code in the database (e.g. Poulton and Canfield, 2005 is linked to SeqA, B and C for iron speciation). 
+
+The codes are designed to be somewhat human-readable, and they are used in a modular way - the same code is used again if it is part of a longer protocol. 
+
+Standardized separators are used:
+* Sequential steps are separated by an underscore. Example: CB_MA3 (combustion/ashing followed by three-acid digestion).
+* Details about a single step are enclosed in brackets and presented in a fixed order. Example: HCl(0.5N/24h/hot) (acid treatment with hot 0.5N HCl for 24 hours). 
+* Multiple components of a single step are separated by a slash. Example: HCl/HNO3 (two-acid digestion using HCl and HNO3). 
+
+The experimental method dictionary has three columns (based on the model from the British Geological Survey) - the experimental_method_code, experimental_method_translation and experimental_method_desc, each with space for increasing detail. The code and translation are avaialble on the website. 
 
 See here (LINK) for a full list of experimental methods.
 
@@ -57,7 +72,7 @@ In 2025, after the addition of “-carb” analytes (see Carbonate Proxies below
 
 For discussion of **CAS** (carbonate-associated sulfate) methods see papers by Gill et al., and Wotte et al. 2012. Variations include repetition of the NaCl leach step, and the addition (or not) of bleach. In some cases CAS is determined stoichiometrically from the mass of the BaSO4 precipitate. In other cases SO4 is measured with ICP:MS or along with isotopes using EA-IRMS. S-org and S-SO4 values are mostly sourced from the USGS-NGDB database, with no associated methods.
 
-The reference standard for sulfur isotopes is Vienna-Cañon Diablo Troilite (VCDT).
+The **reference standard** for sulfur isotopes is Vienna-Cañon Diablo Troilite (VCDT).
 
 **Proxy Primer**
 
@@ -102,15 +117,19 @@ Dr. Maya Gomes, Sulfur Isotopes: https://www.youtube.com/watch?v=5nbf9JtEVlU
 
 **Notes**
 
-Total organic carbon (**TOC**) is most commonly determined by elemental analysis (EA, CS-EA, or CHNS-EA - usually LECO) after removal of carbonate with an acid treatment (usually HCl). In some cases only EA is mentioned - it is possible/likely that the acid step occurred, but it is only included if explicitly stated. In some cases the acid type is not specified, although HCl is most likely used - these cases are coded as "Decarb" only. If TOC is determined by difference (Total Carbon - Total Inorganic Carbon) no experimental step is included. 
+Total organic carbon (**TOC**) is most commonly determined by elemental analysis (usually LECO - EA, CS-EA, or CHNS-EA) after removal of carbonate with an acid treatment (usually HCl). 
 
-CMIBS data comes with a method "Total carbon, carbonate carbon and organic carbon by an unspecified detection method after combustion; acid digestion may precede combustion for all but total C and total S". These have the experimental method "CB" and no analytical method. 
+In some cases the acid type is not specified, although HCl is most likely used - these cases are coded as "Decarb" only. In other cases, the acid step is not mentioned (and not included unless explicitly stated). If TOC is determined by difference (Total Carbon - Total Inorganic Carbon) no experimental step is included. 
 
-CMIBS data also comes with the method "Forms of carbon and forms of sulfur by infrared detection after combustion; acid digestion may precede combustion for all but total C and total S". This is almost certainly equivalent to the SGP method of CS-EA or EA. In SGP the combustion is considered an integral part of the CS-EA process, and not coded separately. For the moment, the CMIBS data has the experimental code "CB" and the analytical code "IR", but some of these may be merged in the future.
+CMIBS data comes with a method _"Total carbon, carbonate carbon and organic carbon by an unspecified detection method after combustion; acid digestion may precede combustion for all but total C and total S"_. These have the experimental method "CB" and no analytical method. 
+
+CMIBS data also comes with the method _"Forms of carbon and forms of sulfur by infrared detection after combustion; acid digestion may precede combustion for all but total C and total S"_. This is almost certainly equivalent to the SGP method of CS-EA or EA. In SGP the combustion is considered an integral part of the CS-EA process, and not coded separately. For the moment, the CMIBS data has the experimental code "CB" and the analytical code "IR", but some of these may be merged in the future.
 
 Some data from SGS labs have the method "Leach / Furnace / IR"  - this is also most likely the equivalent of CS-EA or EA.
 
 Total Inorganic Carbon (TIC) is usually determined by difference (Total Carbon - Total Organic Carbon), by acid treatment and mass-loss/gravimetry (see also "Carbonate" in the next section), or by coulometry. Some TIC values have an acid experimental method "HCl(decarb)" and EA as the analytical method - this is for direct EA with an acidification module (rather than HCl(decarb) and mass loss/stoichiometry). (SHOULD I CHANGE THIS CODE? Ambiguous between the acid treatment to remove the carbonate and then mass-loss calculation?).
+
+Programmed pyrolysis...
 
 The reference standard for carbon isotopes is Vienna Pee Dee Belemnite (VPDB).
 
@@ -162,7 +181,6 @@ In Phase2 (cut-paste here)
 
 In these methods, the acid and strength are specified.
 
-
 _(check what these are: * Rongemaille et al. 2011 https://doi.org/10.1016/j.chemgeo.2011.05.001_
 _* Kalderon-Asael et al. 2021_
 _* Zhang et al. (2018, 2019)_
@@ -170,11 +188,11 @@ _* White et al. 2018)_
 
 **Carbonate** is sometimes short-handed as 'CaCO3' in data tables, even where methods used clearly could be extracting other carbonate types (iron carbonate, dolomite etc.). On the SGP website these are all presented as 'Carbonate'.
 
-Outliers include 1) 'CaCO3' with a four-acid digest - CMIBS data, results from Lewis_2010 with the method "Major and minor elements by inductively coupled plasma-atomic emission spectrometry after digestion with HF-HCl-HNO3-HClO4; Fe2O3 by computation FeTO3 less FeO". 2) CaCO3 from Stüecken et al after SeqA method: "Calcium and Mg concentrations in the acetic acid fraction were used to determine the relative abundances of CaCO3 and MgCO3 end members in the samples".
+Outliers include 1) 'CaCO3' with a four-acid digest - CMIBS data, results from Lewis_2010 with the method _"Major and minor elements by inductively coupled plasma-atomic emission spectrometry after digestion with HF-HCl-HNO3-HClO4; Fe2O3 by computation FeTO3 less FeO"_. 2) CaCO3 from Stüecken et al after SeqA method: _"Calcium and Mg concentrations in the acetic acid fraction were used to determine the relative abundances of CaCO3 and MgCO3 end members in the samples"._
 
 The overwhelming majority of carbonate-carbon and oxygen isotopes are determined by IRMS with an associated carbonate preparation device (e.g. Kiel III, Gasbench, NuCarb etc.) using phosphoric acid (H3PO4).
 
-The reference standard for carbonate-carbon and oxygen isotopes is Vienna Pee Dee Belemnite (VPDB).
+The reference standard for carbonate-carbon and -oxygen isotopes is Vienna Pee Dee Belemnite (VPDB).
 
 **Proxy Primer**
 
@@ -261,7 +279,7 @@ There is variability in how analytes are reported in papers, especially P-fe/Fe1
 
 SGP uses **P-Fe1** for the analyte measured from the first step (SeqAPhos), _whether or not_ the new or old sequential method is used (i.e. there can be studies where “P-Fe1” was measured but “P-Fe2” was not).
 
-SGP uses **P-det** for the analyte measured from the third step (SeqCPhos), _whether or not_ the new or old sequential method is used. P-cryst and Px1 are variations: Thompson et al. 2019 state that “The Pdet step of the original SEDEX procedure has been redefined as Pcryst, and represents crystalline apatite which may include recrystallized CFA as well as detrital apatite of igneous or metamorphic origin”. Creveling et al. 2014 (pre-dating Thompson) use the variation Px1, and their method is described as a “modified version of Ruttenberg”. Bowyer et al. 2020 and 2023 cite the Thompson method but use P-det as the name.
+SGP uses **P-det** for the analyte measured from the third step (SeqCPhos), _whether or not_ the new or old sequential method is used. P-cryst and Px1 are variations: Thompson et al. 2019 state that _“The Pdet step of the original SEDEX procedure has been redefined as Pcryst, and represents crystalline apatite which may include recrystallized CFA as well as detrital apatite of igneous or metamorphic origin”_. Creveling et al. 2014 (pre-dating Thompson) use the variation Px1, and their method is described as a “modified version of Ruttenberg”. Bowyer et al. 2020 and 2023 cite the Thompson method but use P-det as the name.
 
 One outlier method “SeqC+Ephos_Guilbaud” was added to account for a modification of Guilbaud et al. 2020. This method code might be changed if other similar data is added - for now this is the only example.
 
@@ -281,9 +299,9 @@ One outlier method “SeqC+Ephos_Guilbaud” was added to account for a modifica
 
 **Nitrogen**
 
-The majority of nitrogen isotopes in SGP are run using well-established methods (usually no method paper is cited). See above for carbon. C:N ratios are atomic. N is usually measured alongside the isotopes, and included here but see Element section below for other measurements of total N. 
+The majority of nitrogen isotopes in SGP are run using well-established methods (usually no method paper is cited). See above for carbon, often measured alongside. C:N ratios are atomic. N is usually measured along with the isotopes, and included here but see Element section below for other measurements of total N. 
 
-The reference standard for nitrogen isotopes is Air.
+The **reference standard** for nitrogen isotopes is Air.
 
 **Proxy primer**
 
@@ -317,7 +335,7 @@ Given the complexity of the methods, and the variability in how methods are desc
 
 **Digestion**
 
-SGP uses the same codes for this step from elemental digests (see below) e.g. CB_MA3. If the digest is partial or light the strength of the acid is included e.g. HCl(0.25N). 
+SGP uses the same codes for this step as for elemental digests (see below) e.g. CB_MA3. If the digest is partial or light the strength of the acid is included e.g. HCl(0.25N). 
 
 Steps between the initial digest and purification are difficult to code in a standardized way. These may include e.g. +/- HClO₄ +/-H₂O₂, secondary acid treatments, and various additional heating steps (e.g., microwave, ashing*). While these intermediate treatments often serve the same purpose (e.g. to prevent issues such as fluoride precipitation or to oxidize organics) they can vary in order, composition, and intensity across labs and publications. In some cases, it is not clear if these steps were included but not explicitly mentioned (authors may link to a citation which is ambiguous, or cite papers several layers deep). Users should be aware, therefore, that these steps are often not included in the code and we recommend consulting the original publications for details. 
 
@@ -346,7 +364,9 @@ Resins and eluents are generally not included in the purification code, as most 
 
 **Notes**
 
-For calcium and magnesium isotope analysis in carbonates, automated ion chromatography (e.g., Dionex systems) is commonly used. Some studies use traditional gravity-flow columns. Published methods sometimes lack clear detail about the number of purification steps or columns used. SGP experimental codes include a numerical prefix (e.g. 2AE), to reflect “two-stage” and/or “two sets of columns”, when explicitly stated. The majority of studies in SGP so far use ICP:MS-MC.
+For calcium and magnesium isotope analysis in carbonates, automated ion chromatography (e.g., Dionex systems) is commonly used. Some studies use traditional gravity-flow columns. SGP experimental codes include a numerical prefix (e.g. 2AE), to reflect “two-stage” and/or “two sets of columns”, when explicitly stated. 
+
+The majority of studies in SGP so far use ICP:MS-MC.
 
 **BioRad AG MP-50** is the standard resin used (variably reported as e.g. “MP 50”, "AG MP-50" etc.) 
 
@@ -376,9 +396,9 @@ Frederiksen et al. 2022 https://doi.org/10.1016/j.scitotenv.2021.150565
 
 **Notes**
 
-Thus far based only on one paper in SGP (Fernandes et al. 2025 https://doi.org/10.1016/j.chemgeo.2024.122548), measured along with chromium isotopes (see below). Resin used is **AG-1X8**.
+Thus far cadmium isotopes in SGP are from one paper (Fernandes et al. 2025 https://doi.org/10.1016/j.chemgeo.2024.122548) and measured along with chromium isotopes (see below). Resin used is **AG-1X8**.
 
-The reference standard for cadmium isotopes is NIST SRM 3108.
+The **reference standard** for cadmium isotopes is NIST SRM 3108.
 
 |analyte(s)   |count_res|code            |translation                        |ana_method(s)                 |
 |-------------|---------|----------------|-----------------------------------|------------------------------|
@@ -398,9 +418,7 @@ The reference standard for cadmium isotopes is NIST SRM 3108.
 
 **Notes**
 
-In most cases treatment with ammonium persulfate (NH4)2S2O8 is explicitly mentioned, used to oxidise Cr(III) to Cr(VI) for retention on the AG1-X8 resin. In one example (Bauer et al. 2021, samples run at Yale) potassium peroxidisulfate (K2S2O8) is used. This oxidizing step either takes place prior to the first anion exchange step, or prior to the second.
-
-One approach is a “three-step” procedure, although depending on the details, purification/separation goals are slightly different. 
+One approach to purification is a “three-step” procedure, although depending on the details, separation goals are slightly different.  
  
 * Anion exchange with AG1-X8 resin
 * > removal of Fe from the samples (Bauer et al. 2021 (Copenhagen)) 
@@ -410,6 +428,8 @@ One approach is a “three-step” procedure, although depending on the details,
 * Cation exchange with AG50W-X8 resin
 * > Cr separated from major matrix elements such as Ca, Mg, Mn and Al as well as residual Fe  (Bauer et al. 2021 (Copenhagen))
 * > to ensure complete Ti and Cr separation/to remove Ti (Bauer et al. 2021 (Yale), Mänd et al. 2022 (Yale))
+
+In most cases treatment with ammonium persulfate (NH4)2S2O8 is explicitly mentioned, used to oxidise Cr(III) to Cr(VI) for retention on the AG1-X8 resin. In one example (Bauer et al. 2021, samples run at Yale) potassium peroxidisulfate (K2S2O8) is used. This oxidizing step either takes place prior to the first anion exchange step, or prior to the second.
 
 In other papers, a two-step approach is used - anion followed by cation exchange.
 
@@ -442,7 +462,7 @@ The reference standard for chromium isotopes is NIST SRM 979.
 
 In SGP based only on one study thus far, measured along with iron isotopes: Le Boudec et al. 2014 https://doi.org/10.1002/2013GC005068. Sample-standard bracketing is used.
 
-The reference standard used is NIST SRM 976 for copper and JMC 3-0749 for zinc.
+The **reference standard** used is NIST SRM 976 for copper and JMC 3-0749 for zinc.
 
 
 |analyte(s)   |count_res|code            |translation                        |ana_method(s)                 |
@@ -464,11 +484,15 @@ The reference standard used is NIST SRM 976 for copper and JMC 3-0749 for zinc.
 
 **Notes**
 
-Standard method includes a total acid digest (usually with HF, usually with combustion/ashing first to remove organics), followed by anion exchange chromatography using AG1X8, AG1X4 or AGMP-1 resin. An intermediate acid step (e.g. taken up in HCl + heated) to ensure "complete dissolution of fluoride compounds" is sometimes described but not included in the code. The majority of studies use sample-standard bracketing (+/- in combination with an internal Cu "element spike"), with one exception using double-spike. The most commonly cited method paper is Arnold et al. 2004.
+Standard method includes a total acid digest (usually with HF, usually with combustion/ashing first to remove organics), followed by anion exchange chromatography using AG1X8, AG1X4 or AGMP-1 resin. 
 
-Fe-isotopes in pyrite were measured in two studies (Duan et al. 2010, Ostrander et al. 2022) after a sequential extraction. From Duan et al 2010: "a sequential extraction was carried out to quantify the following three individual Fe pools and in preparation for iron isotope analysis of the pyrite (Raiswell et al., 1988; Canfield 1989; Huerta-Diaz and Morse, 1990; Raiswell et al., 1994 ): (1) Fe HCl : extracted using 12 N boiling HCl for 1 min to target all Fe oxides and some of the Fe in clays, followed by (2) Fe Si : 10 N HF for 16 h to extract all residual alumino-silicate Fe and (3) Fe Py : 16 N HNO 3 for 2h to extract all pyrite Fe".
+An intermediate acid step (e.g. taken up in HCl + heated) to ensure "complete dissolution of fluoride compounds" is sometimes described but not included in the code. 
 
-The reference standard for iron isotopes is IRMM-14. 
+The majority of studies use sample-standard bracketing (+/- in combination with an internal Cu "element spike"), with one exception using double-spike. The most commonly cited method paper is Arnold et al. 2004.
+
+Fe-isotopes in pyrite were measured in two studies (Duan et al. 2010, Ostrander et al. 2022) after a sequential extraction. From Duan et al 2010: _"a sequential extraction was carried out to quantify the following three individual Fe pools and in preparation for iron isotope analysis of the pyrite (Raiswell et al., 1988; Canfield 1989; Huerta-Diaz and Morse, 1990; Raiswell et al., 1994 ): (1) Fe HCl : extracted using 12 N boiling HCl for 1 min to target all Fe oxides and some of the Fe in clays, followed by (2) Fe Si : 10 N HF for 16 h to extract all residual alumino-silicate Fe and (3) Fe Py : 16 N HNO 3 for 2h to extract all pyrite Fe"_.
+
+The **reference standard** for iron isotopes is IRMM-14. 
 
 |analyte(s)   |count_res|code            |translation                        |ana_method(s)                 |
 |-------------|---------|----------------|-----------------------------------|------------------------------|
@@ -504,7 +528,7 @@ To target the carbonate fraction, there is some variability in approach - e.g. d
 
 Li et al. 2022 provide a summary of chromatographic methods. Most studies in SGP use a two-column cation exchange procedure, with AG50W-X12 resin, one study follows a three-step procedure.
 
-The reference standard for lithium isotopes is LSVEC.
+The **reference standard** for lithium isotopes is LSVEC.
 
 
 |analyte(s)|count_res|code |translation             |ana_method(s)                   |
@@ -540,13 +564,15 @@ The reference standard for lithium isotopes is LSVEC.
 
 **Notes**
 
-The majority of the molybdenum isotopes in SGP are from a total acid digest (with or without a combustion/ashing initial step), followed by a two-step chromatographic procedure: anion exchange (with AG1-X8 resin) and cation exchange (with AG50W-X8), referencing e.g. Barling et al. 2001 and Duan et al. 2010. Scheller et al. 2018 (https://doi.org/10.1016/j.precamres.2017.12.009) use a reverse-aqua regia digest and a single-column approach (referencing Pearce et al. 2009).
+The majority of the molybdenum isotopes in SGP are from a total acid digest (with or without a combustion/ashing initial step), followed by a two-step chromatographic procedure: anion exchange (with AG1-X8 resin) and cation exchange (with AG50W-X8), referencing e.g. Barling et al. 2001 and Duan et al. 2010. 
+
+Scheller et al. 2018 (https://doi.org/10.1016/j.precamres.2017.12.009) use a reverse-aqua regia digest and a single-column approach, referencing Pearce et al. 2009.
 
 Three studies - Luo et al. 2021, Hodgskiss et al. 2021, O'Sullivan et al. 2022 - have molybdenum isotopes from carbonate fractions, after a (relatively) light digest. 
 
 Most studies use a double-spike to correct for fractionation during chromatography and to correct for mass-bias. Some studies use sample-standard bracketing, and some compare both double-spike and sample-standard bracketing. 
 
-The reference standards used for molybdenum isotopes have been variable through time, with older studies tending to use a variety of in-house standards (e.g. RochMo2, various other Johnson Matthey (JMC) Specpure ICP Mo standard solutions). Most studies now report measurements relative to NIST SRM 3134 "where the standard NIST 3134 = 0.25permil".  See Goldberg et al. 2013 and Nägler et al. 2013 for discussion, and refer to original papers for details.
+The **reference standards** used for molybdenum isotopes have been variable through time, with older studies tending to use a variety of in-house standards (e.g. RochMo2, various other Johnson Matthey (JMC) Specpure ICP Mo standard solutions). Most studies now report measurements relative to NIST SRM 3134 "where the standard NIST 3134 = 0.25permil".  See Goldberg et al. 2013 and Nägler et al. 2013 for discussion, and refer to original papers for details.
 
 |analyte(s)   |count_res|code            |translation                        |ana_method(s)                 |
 |-------------|---------|----------------|-----------------------------------|------------------------------|
@@ -599,17 +625,14 @@ Most studies in SGP with selenium isotopes are based on the methods of Stüeken 
 
 **Notes**
 
-The majority of uranium isotopes in SGP are relatively evenly divided between total/bulk measurements and carbonate-specific, with rare examples coded as authigenic. The former are determined after a strong acid digest (often with a combustion/ashing step), the latter after a light or moderate acid digest.
-
-_Digestion_
-For the acid digests, the initial part of the code should match the codes used in the Elements section (see below). The aim is to be consistent in how these codes are used, but sometimes variability in how methods are described/short-handed makes this difficult - see below for discussion. 
+The majority of uranium isotopes in SGP are relatively evenly divided between total/bulk and carbonate-specific measurements, with rare examples coded as authigenic. Bulk isotopes are determined after a strong acid digest (often with a combustion/ashing step), carbonate (and one authigenic) after a light or moderate acid digest.
 
 White et al. 2018, and subsequent related papers, describe a procedure where the "sample powder was digested at room temperature by adding 20 mL of 1M HNO3, followed by the slow addition of 3 mL of concentrated HNO3 to replace the acid neutralized by reaction with CaCO". This is coded simply as HNO3(1M).
 
 Authigenic uranium isotopes in SGP come from two studies so far. Those from Lu et al. 2020 are calculated relative to PAAS. Those from Dang et al. 2022 are measured after an aqua regia leach - see Dang et al. 2022 for discussion of authigenic components generally.
 
 _Additional steps not coded_
-Many protocols include pre-digest cleaning steps, intermediate treatments, or post-column chemistry steps, often with similar aims, which are _not coded_ for. For example:
+As discussed above, many protocols include pre-digest cleaning steps, intermediate treatments, or post-column-chemistry steps, often with similar aims, which are _not coded_ for. For example:
 * a pre-digest cleaning step described in Tostevin et al. 2019, based on Clarkson et al. 2018: "two-step reductive and oxidative cleaning procedure to remove potential Mn-oxides and residual organic matter"
 * an intermediate treatment described in Dang et al. 2022 (after initial acid digest): "Clear solutions were dried at 95degC before samples were redissolved in 4 mL HCl. The solutions were dried again and a second 4 mL of HCl were added. These steps were designed to dissolve any fluoride precipitate. If needed (brown-colored solutions), 0.5 to 2 mL of H2O2 was added in HCl acid media to oxidize any residual organic content"
 * a similar intermediate treatment described in White et al. 2018, and related papers (after initial 1M HNO3 digest): " Spiked samples were subsequently dried down to equilibrate the spike mixture, and the residue was treated with a solution of 0.3 mL 32percent H2O2 and 2 mL concentrated HNO3 at approx.100°C for one hour to oxidize any residual organic carbon leached from the samples prior to column chemistry."
@@ -623,7 +646,7 @@ In some cases, it is explicitly stated that two column steps/two column passes w
 * anion exchange with AG1X8 resin, preceding ion exchange with UTEVA in Clarkson et al. 2021
 * ion exchange with DGA resin ("to remove excess Na"), after ion exchange with UTEVA e.g. Cheng et al. 2020, Remirez et al. 2024.
 
-Double-spike (usually IRMM-3636 236U-233U, sometimes in-house) is universally used, to correct for U isotope fractionation during the column chemistry and instrumental mass bias. Sample-standard bracketing is also commonly used.
+Double-spike (usually IRMM-3636 236U-233U, sometimes in-house) is used to correct for U isotope fractionation during the column chemistry and instrumental mass bias. Sample-standard bracketing is also commonly used.
 
 In SGP the **reference standards** used so far for uranium isotopes are CRM-145 (most common), CRM-112a and in one instance NIST SRM 950a (Kendall et al. 2013 http://dx.doi.org/10.1016/j.chemgeo.2013.08.010, with the following noted: "We report the U isotope composition of each sample relative to the SRM950a standard as  δ238U [‰] = [238/235Usample / 238/235USRM950a − 1] × 1000. We have determined that standard CRM145 (also known as CRM112a; Telus et al., 2012) has a statistically identical U isotope composition compared to SRM950a (δ238U = 0.04 ± 0.06‰; 2SD, n = 38), in agreement with initial results reported by Weyer et al. (2008)." See paper for further details.) 
 
@@ -662,7 +685,7 @@ Dr. Kimberly Lau, Uranium Isotopes https://www.youtube.com/watch?v=tg7Zf6hjaMI
 
 **Notes**
 
-Thus far data from one study, Heard et al. 2023 https://doi.org/10.1016/j.epsl.2023.118127, who used standard protocols from Woods Hole Oceanographic Institute. The reference standard used is Alfa Aesar (AA) V specpure standard.
+Thus far data from one study, Heard et al. 2023 https://doi.org/10.1016/j.epsl.2023.118127, who used standard protocols from Woods Hole Oceanographic Institute. The **reference standard** used is Alfa Aesar (AA) V specpure standard.
 
 |analyte(s)     |count_res|code                  |translation                                                                                     |ana_method(s)|
 |---------------|---------|----------------------|------------------------------------------------------------------------------------------------|-------------|
