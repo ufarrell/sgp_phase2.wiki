@@ -769,7 +769,7 @@ Dr. Alan Rooney, Re-Os geochronology and Os isotopes https://www.youtube.com/wat
 
 Many do not cite a method paper, so the selection above may be limited. See Karen Parker, Strontium Separation Procedures, from the University of Alabama: https://radis.as.ua.edu/wp-content/uploads/2017/02/UA-ISOPET-SrProcedure17.pdf for a review of separation methods.
 
-See Chen et al. 2024 https://doi.org/10.1111/ggr.12531 and proxy primer linked below for in-depth discussion of methodology and leaching protocols in particular.
+See Chen et al. 2024 https://doi.org/10.1111/ggr.12531 and proxy primer linked below for in-depth discussion of methodology and leaching protocols in particular. 
 
 **Proxy Primer**
 
