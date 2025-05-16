@@ -745,6 +745,8 @@ Selby and Creaser (2003) is the most commonly cited paper, see for detailed desc
 
 One exception is Chen et al. 2016, measuring Re-Os isotopes alongside PGE. In that case, digestion was "conducted in a mixture of 2.5 mL of triple-distilled, concentrated HCl and 5 mL triple-distilled, concentrated HNO3". 
 
+Os187_Os188(I) (on the website as Osi) = initial 187Os/188Os isotope ratio
+
 **Proxy Primer**
 
 Dr. Alan Rooney, Re-Os geochronology and Os isotopes https://www.youtube.com/watch?v=pFRMgyohXbo
@@ -753,6 +755,8 @@ Dr. Alan Rooney, Re-Os geochronology and Os isotopes https://www.youtube.com/wat
 |------------------------------------------------|---------|-------------------------|----------------------------------------------------------------------------------------------|--------------|
 |192Os, Os, Os187_Os188, Re, Re187_Os188         |1011     |Carius(CrVI-H2S04)_SE/MD/AE|Carius tube digest CrVI-H2SO4, solvent extract./microdist./anion ex. chrom. (Selby and Creaser 2003)|ICP:MS, ID-NTIMS, NTIMS|
 |Os, Os187_Os188, Re, Re187_Os188                |104      |Carius(HCl/HNO3)_SE/MD/AE|Carius tube digest HCl/HNO3, solvent extract./microdist/anion exchange chromatography         |ICP:MS, NTIMS |
+|Osi)                                  |219      |NULL                     |NULL                                                                                          |CALC          |
+
 
 
 ### Elements 
