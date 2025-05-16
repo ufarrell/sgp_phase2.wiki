@@ -715,9 +715,15 @@ In one example (Maloney et al. 2024), the strong acid digest is preceded by trea
 
 It is not always explicitly stated, but where Sm and Nd concentrations are provided alongside the isotopes it is assumed that they were determined by isotope dilution.
 
-Other present difference of the 143Nd/144Nd ratio in the sample from that in the CHUR (chondritic uniform reservoir)
+present difference of the 143Nd/144Nd ratio in the sample from that in the CHUR (chondritic uniform reservoir)
 
+**εNd(0)** (aka εNd) is the present-day deviation of the sample from CHUR, defines as follows: 
 
+εNd = [(143Nd/144Nd)sample – (143Nd/144Nd)CHUR] – 1 * 10000
+
+**εNd(t)**. As described in Maloney et al. 2024: "values are commonly presented as a function of age where both the sample and CHUR 143Nd/144Nd ratios are corrected for 143Nd ingrowth since the time the rocks were deposited.". The age used is stored in the database, but not yet available in the website - refer to original publications for details. 
+
+**εNdi** Initial ɛNd at time of rock formation
 
 ### Elements 
 
