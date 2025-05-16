@@ -708,7 +708,7 @@ Thus far data from one study, Heard et al. 2023 https://doi.org/10.1016/j.epsl.2
 
 Preparation for Sm-Nd isotopes generally involves a combustion/ashing step, strong multi-acid digest, usually heated, usually in multiple stages, and chromatography 
 * anion exchange, AG1X8 resin to remove iron (not always mentioned)
-* cation exchange, Eichrom TRU resin, to remove REE 
+* cation exchange, Eichrom TRU resin or Bio-Rad AG50W, to remove REE 
 * cation exchange, Eichrom LN resin, for Sm and Nd.
 
 In one example (Maloney et al. 2024), the strong acid digest is preceded by treatment in acetic acid to remove carbonate. In another example  (Mundl et al. 2018), the sample is digested using flux fusion, and only the last chromatography step is mentioned (cation with LN resin for Sm and Nd).
