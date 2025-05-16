@@ -719,6 +719,16 @@ In one example (Maloney et al. 2024), the strong acid digest is preceded by trea
 
 **εNdi** Initial ɛNd at time of rock formation
 
+|analytes                                        |count_res|code                     |translation                                                                                   |ana_methods   |
+|------------------------------------------------|---------|-------------------------|----------------------------------------------------------------------------------------------|--------------|
+|Nd, Nd143_Nd144, Sm, Sm147_Nd144, eNd(0)        |70       |MA2_2CE                  |HF/HNO3, two-step cation exchange chromatography (Sm Nd with LN resin)                        |ID-NTIMS, TIMS|
+|Nd, Nd143_Nd144, Sm, Sm147_Nd144, eNd(t)        |30       |LTMF_CE                  |Lithium tetraborate/metaborate fusion, cation exchange chromatography (LN resin)              |ID-NTIMS, TIMS|
+|Nd, Nd143_Nd144, Sm, Sm147_Nd144, eNd(0), eNd(t)|72       |CB_AcOH_MA2_AR/HCl_AE/2CE|Ash, AcOH decarb, HF/HNO3, aqua regia, HCl, chrom. (anion AG1X8,  cation TRU, cation LN)      |ICP:MS-MC     |
+|Nd, Nd143_Nd144, Sm, Sm147_Nd144, eNd(0), eNd(t)|168      |CB_MA2_HCl/HNO3_AE/2CE   |Combustion/ashing, HF/HNO3, HCl/HNO3, 3step chrom (anion AG1X8,  cation TRU, cation LN)       |ICP:MS-MC     |
+|Nd, Nd143_Nd144, Sm, Sm147_Nd144, eNdi          |250      |CB_MA2_AR/HCl_AE/2CE     |Combustion/ashing, HF/HNO3, aqua regia, HCl, 3step chrom. (anion AG1X8, cation TRU, cation LN)|TIMS/ICP:MS-MC|
+|Nd, Nd143_Nd144, Sm, Sm147_Nd144, eNd(0), eNd(t)|90       |CB_MA2_HCl/HNO3_2CE      |Combustion/ashing, HF/HNO3, HCl/HNO3, cation ex. chrom x 2 (AG50W for REE, LN resin for Sm Nd)|ID-NTIMS, TIMS|
+
+
 ### Elements 
 
 
