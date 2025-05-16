@@ -713,13 +713,7 @@ Preparation for Sm-Nd isotopes generally involves a combustion/ashing step, stro
 
 In one example (Maloney et al. 2024), the strong acid digest is preceded by treatment in acetic acid to remove carbonate. In another example  (Mundl et al. 2018), the sample is digested using flux fusion, and only the last chromatography step is mentioned (cation with LN resin for Sm and Nd).
 
-It is not always explicitly stated, but where Sm and Nd concentrations are provided alongside the isotopes it is assumed that they were determined by isotope dilution.
-
-present difference of the 143Nd/144Nd ratio in the sample from that in the CHUR (chondritic uniform reservoir)
-
-**εNd(0)** (aka εNd) is the present-day deviation of the sample from CHUR, defines as follows: 
-
-εNd = [(143Nd/144Nd)sample – (143Nd/144Nd)CHUR] – 1 * 10000
+**εNd(0)** (aka εNd) is the present-day deviation of the sample from CHUR, defines as follows: εNd = [(143Nd/144Nd)sample – (143Nd/144Nd)CHUR] – 1 * 10000
 
 **εNd(t)**. As described in Maloney et al. 2024: "values are commonly presented as a function of age where both the sample and CHUR 143Nd/144Nd ratios are corrected for 143Nd ingrowth since the time the rocks were deposited.". The age used is stored in the database, but not yet available in the website - refer to original publications for details. 
 
