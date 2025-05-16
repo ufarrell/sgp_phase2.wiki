@@ -786,7 +786,7 @@ Dr. Graham Shields and Dr. Ying Zhou https://youtu.be/kVmntRYaap8?si=ohzDhT7iWXS
 |Sr87_Sr86                                       |14       |HNO3(0.5M)_CE   |0.5M HNO3, cation exchange chromatography (Sr Spec resin)                            |TIMS          |
 |Sr87_Sr86                                       |11       |NULL                     |NULL                                                                                          |TIMS          |
 
-### Thallium isotopes
+#### Thallium isotopes
 
 **Commonly cited method papers**
 
@@ -795,7 +795,7 @@ Dr. Graham Shields and Dr. Ying Zhou https://youtu.be/kVmntRYaap8?si=ohzDhT7iWXS
 * Nielsen et al. 2011 https://doi.org/10.1016/j.gca.2011.07.047
 * Owens et al., 2017 http://dx.doi.org/10.1016/j.gca.2017.06.041
 * Owens et al. 2019 https://doi.org/10.1017/9781108688697
-* Wang et al. 2023? https://doi.org/10.1016/j.chemgeo.2023.121457 (a newer method - all SGP data entered so far are older than this paper)
+* Wang et al. 2023 https://doi.org/10.1016/j.chemgeo.2023.121457 (a newer method - all SGP data entered so far are older than this paper)
 
 **Notes**
 For all studies in SGP the digestion procedure starts with a standard step: 2M HNO3 for 12hrs at 130deg. This is used to separate authigenic Tl bound to pyrite from detrital Tl. One study applies a HNO3/HF digest step on the residue left from this step, in order to determine authigenic Tl.
@@ -838,8 +838,6 @@ It is not always clear whether “lithium borate” is used in the strict sense 
 Temperature and time of flux fusion is sometimes explicitly stated, but not considered in these codes.
 
 All pressed pellet methods are lumped together, but note that there are variations within - for example, Ansari et al. 2021: “pressed pellets were prepared from the oven dried powdered samples and boric acid (in 6:4 ratio) following the method described by Takahashi (2015).”
-
-
 
 |analyte(s)     |count_res|code                  |translation                                                                                     |ana_method(s)|
 |---------------|---------|----------------------|------------------------------------------------------------------------------------------------|-------------|
