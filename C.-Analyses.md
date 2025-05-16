@@ -23,11 +23,11 @@ The diagram below illustrates the proportion of individual results for each anal
 
 This category describes any experimental methods applied before a sample is analyzed - for example, acid digestion before ICP:MS.
 
-Creating unique, simple, yet informative codes, is a particular challenge in this case. As a result this dictionary has been extensively revised since Phase 1, prompted in particular by the addition of new carbonate and metal isotope data, and based on discussions with collaborators most familiar with the data.
+Creating unique, simple, yet informative codes, is particularly challenging in this case. As a result this dictionary has been extensively revised since Phase 1, prompted partly by the addition of new carbonate and metal isotope data, and based on discussions with collaborators most familiar with the data.
 
 Further revision is anticipated as we continue these discussions and add new kinds of data. While we aim to maintain stability in our dictionary terms, improving data quality is the first priority — so users should be aware that this dictionary in particular may not remain static.
 
-The aim is to create codes which summarize essential steps, and in particular provide enough detail to distinguish between methods which yield measurements for the same analytes. This is especially important if there is some debate over the relative strength of one method over another. If a method yields distinctly different phases then a new analyte code is used (e.g. the -carb suffix for elements extracted with a light leach targeting the carbonate phase.
+The aim is to create codes which summarize essential steps, and in particular provide enough detail to distinguish between methods which yield measurements for the same analytes. This is especially important if there is some debate over the relative strength of one method over another. If a method yields distinctly different phases, on the other hand, then a new analyte code is used (e.g. the -carb suffix for elements extracted with a light leach targeting the carbonate phase).
 
 Creating codes for newer, less established methods is generally the most difficult, as small variations in procedure are tested. Where possible method papers, which set out all the key steps in detail, are linked to the code in the database (e.g. Poulton and Canfield, 2005 is linked to SeqA, B and C for iron speciation). 
 
@@ -38,7 +38,7 @@ Standardized separators are used:
 * Details about a single step are enclosed in brackets and presented in a fixed order. Example: HCl(0.5N/24h/hot) (acid treatment with hot 0.5N HCl for 24 hours). 
 * Multiple components of a single step are separated by a slash. Example: HCl/HNO3 (two-acid digestion using HCl and HNO3). 
 
-The experimental method dictionary has three columns (based on the model from the British Geological Survey) - the experimental_method_code, experimental_method_translation and experimental_method_desc, each with space for increasing detail. The code and translation are avaialble on the website. 
+The experimental method dictionary has three columns (based on the schema from the British Geological Survey): the experimental_method_code, experimental_method_translation and experimental_method_desc. Each is slightly more detailed than the last. The code and translation are available on the website. 
 
 See here (LINK) for a full list of experimental methods.
 
@@ -351,6 +351,10 @@ As a result, SGP includes a numerical prefix (e.g., "2AE") where publications co
 
 Resins and eluents are generally not included in the purification code, as most isotope systems use standard combinations. However, resins are noted in the full experimental method description. When a non-standard resin is used (e.g., TRU resin instead of UTEVA for uranium), this is included in the code to highlight significant deviations from the norm.
 
+**Isotope Dilution**
+
+Element concentrations are sometimes/often measured alongside isotopes by isotope dilution methods. 
+
 ***
 
 #### Calcium and Magnesium Isotopes
@@ -380,11 +384,11 @@ Dr. Anne-Sofie Ahm, Calcium Isotopes: https://youtu.be/nQf2ykhpgpk?si=7D6OBwe1mr
 |-------------|---------|----------------|-----------------------------------|------------------------------|
 |DELTA_Ca44_Ca40_CARB, DELTA_Mg26_CARB|518      |AcOH(dil)_AIC   |Dilute acetic acid (no strength specified),  automated ion chromatography|ICP:MS-MC                     |
 |DELTA_Ca44_Ca40_CARB, DELTA_Mg26_CARB|318      |AcOH(0.1N)_AIC  |0.1N acetic acid, automated ion chromatography|ICP:MS-MC                     |
-|DELTA_Mg26_CARB|125      |HCl(1N)_2CE     |1N HCl, two-step cation ion exchange chromatography|ICP:MS-MC                     |
-|DELTA_Mg26_CARB|69       |HCl(1N)_AIC     |1N HCl, automated ion chromatography|ICP:MS-MC                     |
-|DELTA_Mg26_CARB|39       |HCl(0.5N)_2CE   |0.5N HCl, two-step cation exchange chromatography|ICP:MS-MC                     |
-|DELTA_Ca44_Ca40_CARB|34       |HCl(0.5N)_CE    |0.5N HCl, cation exchange chromatography|TIMS                          |
-|DELTA_Mg26_CARB|13       |HCl(6N)_CE      |6N HCl, cation exchange chromatography|ICP:MS-MC                     |
+|DELTA_Mg26_CARB|125      |HCl(1N)_2CE     |1N HCl, two-step cation ion exchange chromatography (AGMP-50 resin) |ICP:MS-MC                     |
+|DELTA_Mg26_CARB|69       |HCl(1N)_AIC     |1N HCl, automated ion chromatography |ICP:MS-MC                     |
+|DELTA_Mg26_CARB|39       |HCl(0.5N)_2CE   |0.5N HCl, two-step cation exchange chromatography (AGMP-50 resin)|ICP:MS-MC                     |
+|DELTA_Ca44_Ca40_CARB|34       |HCl(0.5N)_CE    |0.5N HCl, cation exchange chromatography (AGMP-50 resin)|TIMS                          |
+|DELTA_Mg26_CARB|13       |HCl(6N)_CE      |6N HCl, cation exchange chromatography (AGMP-50 resin)|ICP:MS-MC                     |
 
 ***
 
