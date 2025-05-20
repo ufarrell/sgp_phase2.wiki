@@ -6,7 +6,7 @@ The Phase 2 SGP data freeze includes **126005** samples with **4133023** publicl
 
 Breakdown of total samples in the SGP database at the end of Phase 2 is as follows: 
 * 129819 samples total.
-* 126005 samples are publicly available in the Phase 2 data freeze: a subset has been hidden, see discussion about CARE principles for indigenous data governance (https://www.gida-global.org/care).
+* 126005 samples are publicly available in the Phase 2 data freeze: a subset has been hidden in keeping with [CARE](https://www.gida-global.org/care) (Collective benefit, Authority to control, Responsibility, and Ethics) principles.
 * 121046 of those samples have data (4222523 results total): some samples are entered into the database but not yet linked to data.
 * 120516 samples have data from analytes that are visible on the website (4133023 results total): some unusual/less useful analytes have data stored in the database, but not presented on the website.
 
