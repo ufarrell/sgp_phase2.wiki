@@ -27,7 +27,7 @@ Samples are linked to a data sources through batches of data. The same sample ca
 **19734** sites from **84** countries/oceans (for 126005 public samples)
 
 **Map of all sites by data source**
-![](https://github.com/ufarrell/sgp_phase2/blob/d6ae10ce4c00ccf89ff9038d6034086fdcf8b526/wiki_figs/map_all_sources2.png)
+![](https://github.com/ufarrell/sgp_phase2/blob/121955e97fcff184939c686de36be76036f72dba/wiki_figs/phase2_map_all_sources.png)
 
 The majority of sites are outcrop sites. However, core sites tend to have larger numbers of associated samples: 49% samples are from outcrop, 43% are from core (7% unknown, 1% modern/other). 
 
