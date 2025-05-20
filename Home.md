@@ -29,7 +29,7 @@ Samples are linked to a data sources through batches of data. The same sample ca
 **Map of all sites by data source**
 ![](https://github.com/ufarrell/sgp_phase2/blob/121955e97fcff184939c686de36be76036f72dba/wiki_figs/phase2_map_all_sources.png)
 
-The majority of sites are outcrop sites. However, core sites tend to have larger numbers of associated samples: 49% samples are from outcrop, 43% are from core (7% unknown, 1% modern/other). 
+The majority of sites are outcrop sites. However, core sites tend to have larger numbers of associated samples: 49% samples are from outcrop, 43% are from core (8% unknown/modern/other). 
 
 **Site type - grouped by number of sites and by number of samples**
 ![](https://github.com/ufarrell/sgp_phase2/blob/e026a05a66a3e1ad04d63abeb581cb84f7565241/wiki_figs/phase2_site_type.png)
