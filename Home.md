@@ -79,8 +79,8 @@ The majority of sites are outcrop sites. However, core sites tend to have larger
 
 ## Data
 
-The diagram below summarizes the count of individual results for each category of analytes. Categories are based on those used on our search website (http://sgp-search.io/).
+The diagram below summarizes the count of individual results for each category of analytes. Categories are based on those used on our search website (http://sgp-search.io/). See [C. Analyses](https://github.com/ufarrell/sgp_phase2/wiki/C.-Analyses) for details.
 
 ![](https://github.com/ufarrell/sgp_phase2/blob/051737d444cc419108592b4af11729dbef9f189c/wiki_figs/phase2_anacat_bydatasource.png)
 
-See [C. Analyses](https://github.com/ufarrell/sgp_phase2/wiki/C.-Analyses) for details.
+
