@@ -10,8 +10,6 @@ Breakdown of total samples in the SGP database at the end of Phase 2 is as follo
 * 121046 of those samples have data (4222523 results total): some samples are entered into the database but not yet linked to data.
 * 120516 samples have data from analytes that are visible on the website (4133023 results total): some unusual/less useful analytes have data stored in the database, but not presented on the website.
 
-Throughout this wiki we present counts based on the publicly available Phase2 samples/data.
-
 The [SGP database](https://github.com/ufarrell/sgp_phase2/wiki/Database-description) design was inspired by several existing data models in the geological and natural history museum communities. Tables and relationships for analytical geochemistry are from the British Geological Survey (BGS) geochemistry data model, with minor modifications (Watson et al. 2014). Tables for geological, geographical and sample details are modeled on established collection management databases [Specify6](https://www.specifysoftware.org) and [Arctos](https://arctosdb.org/), in addition to the [Observations Data Model 2](https://github.com/ODM2/ODM2), an information model for earth observations.
 
 There are six primary sources of data:
@@ -26,7 +24,7 @@ There are six primary sources of data:
 Samples are linked to a data sources through batches of data. The same sample can in theory be linked to multiple data sources - so far this is the case for just two USGS standards: SGR-1 and SDO-1.
 
 ## Geography
-**19734** sites from **84** countries/oceans.
+**19734** sites from **84** countries/oceans (for 126005 public samples)
 
 **Map of all sites by data source**
 ![](https://github.com/ufarrell/sgp_phase2/blob/d6ae10ce4c00ccf89ff9038d6034086fdcf8b526/wiki_figs/map_all_sources2.png)
@@ -41,29 +39,12 @@ The majority of sites are outcrop sites. However, core sites tend to have larger
 **Samples through time, by phase** (age based on interpreted age in Ma)
 ![](https://github.com/ufarrell/sgp_phase2/blob/c8aea11e5075360f90d032b95a53b79c74561d00/wiki_figs/phase1_phase2.png)
 
-
 **Samples through time, by data source** (age based on interpreted age in Ma)
 ![](https://github.com/ufarrell/sgp_phase2/blob/c8aea11e5075360f90d032b95a53b79c74561d00/wiki_figs/phase2_by_age.png)
 
+(114687 samples - 126005 public samples, 11318 have no interpreted age - though note 4654 of those samples are associated with a geological age of some level, see table below)
 
 **Count samples** (based on interpreted age in Ma, geological age bin where interpreted age is not available)
-|age           |all   |sgp  |ngdb |cmibs|ozchem|ags |dmsed|
-|-------------------|------|-----|-----|-----|------|----|-----|
-|Cenozoic           |16514 |697  |14015|591  |4     |9   |1198 |
-|Mesozoic           |21890 |4144 |9742 |2551 |24    |2895|2534 |
-|Paleozoic          |44653 |17277|16884|6306 |438   |1015|2733 |
-|Phanerozoic (indet)|2     |2    |0    |0    |0     |0   |0    |
-|Neoproterozoic     |13295 |11723|87   |359  |366   |0   |760  |
-|Mesoproterozoic    |6467  |4455 |1184 |466  |157   |0   |205  |
-|Paleoproterozoic   |8323  |4524 |149  |540  |2996  |0   |114  |
-|Proterozoic (indet)|233   |0    |0    |159  |74    |0   |0    |
-|Neoarchean         |1477  |723  |9    |413  |146   |0   |186  |
-|Mesoarchean        |383   |95   |0    |154  |100   |0   |34   |
-|Paleoarchean       |110   |29   |0    |41   |13    |0   |27   |
-|Eoarchaen          |31    |0    |0    |31   |0     |0   |0    |
-|Archean (indet)    |461   |0    |0    |461  |0     |0   |0    |
-|NULL               |5586  |3616 |0    |204  |1495  |273 |0    |
-|TOTAL              |119425|47285|42070|12276|5813  |4192|7791 |
 
 
 ## Lithology
