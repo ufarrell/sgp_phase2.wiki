@@ -84,7 +84,3 @@ The diagram below summarizes the count of individual results for each category o
 ![](https://github.com/ufarrell/sgp_phase2/blob/051737d444cc419108592b4af11729dbef9f189c/wiki_figs/phase2_anacat_bydatasource.png)
 
 See [C. Analyses](https://github.com/ufarrell/sgp_phase2/wiki/C.-Analyses) for details.
-
-***
-
-*Counts on this wiki are for samples which are a) publicly available and b) have associated data. The live database includes some samples which do not yet have associated data, and some samples/data which are not public - e.g. see discussion about CARE principles for indigenous data governance https://www.gida-global.org/care. Note that some samples (USGS standards) are associated with multiple data sources.
