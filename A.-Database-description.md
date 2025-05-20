@@ -133,6 +133,6 @@ In SGP we make every effort not to include the same result twice. However replic
 Abundance can only be empty (NULL) if the measurement is explicitly recorded as below or above detection limits. 
 
 
-### Projects
+## Projects
 
 Samples can be grouped into projects, and projects can be associated with zero, one or more publications. Projects can searched on the SGP website, and provide one way to access related data, in particular data that appears in a given publication (original to that publication, or linked to the samples from that publication). 
