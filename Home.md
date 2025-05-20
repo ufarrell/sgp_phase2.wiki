@@ -44,7 +44,24 @@ The majority of sites are outcrop sites. However, core sites tend to have larger
 
 (114687 samples - 126005 public samples, 11318 have no interpreted age - though note 4654 of those samples are associated with a geological age of some level, see table below)
 
-**Count samples** (based on interpreted age in Ma, geological age bin where interpreted age is not available)
+**Count samples** based on interpreted age in Ma firstly, and geological age bin where interpreted age is not available.
+|geol age           |all   |sgp  |usgs-ngdb|usgs-cmibs|ozchem|ags |dm-sed|
+|-------------------|------|-----|---------|----------|------|----|------|
+|Cenozoic           |17137 |667  |14420    |591       |4     |9   |1219  |
+|Mesozoic           |23011 |4174 |9683     |2558      |6     |2895|2783  |
+|Paleozoic          |46488 |17257|17069    |6299      |456   |1015|2679  |
+|Phanerozoic (indet)|2     |2    |0        |0         |0     |0   |0     |
+|Neoproterozoic     |14388 |12597|85       |349       |366   |0   |778   |
+|Mesoproterozoic    |7221  |4460 |1170     |482       |157   |0   |201   |
+|Paleoproterozoic   |8050  |4208 |149      |515       |2996  |0   |119   |
+|Proterozoic (indet)|233   |0    |0        |159       |74    |0   |0     |
+|Neoarchean         |1818  |1040 |9        |432       |146   |0   |189   |
+|Mesoarchean        |389   |96   |0        |154       |100   |0   |34    |
+|Paleoarchean       |123   |29   |0        |52        |13    |0   |27    |
+|Eoarchean          |20    |0    |0        |20        |0     |0   |0     |
+|Archean (indet)    |461   |0    |0        |461       |0     |0   |0     |
+|NULL               |6664  |3633 |0        |204       |1495  |273 |0     |
+|                   |126005|48163|42585    |12276     |5813  |4192|8029  |
 
 
 ## Lithology
