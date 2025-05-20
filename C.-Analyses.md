@@ -4,13 +4,27 @@ The diagram below summarizes the count of individual results for each category o
 
 ![](https://github.com/ufarrell/sgp_phase2/blob/051737d444cc419108592b4af11729dbef9f189c/wiki_figs/phase2_anacat_bydatasource.png)
 
-SGP stores data as reported in the original publications. Thus we have, for example, values for both Al and Al2O3. On the SGP search website the original data can be found within the "Analyses" search. In "Simple" and "Detailed" searches the oxides are converted to elements, units are standardized and replicates are averaged.
+SGP stores data as reported in the original publications. Thus we have, for example, values for both Al and Al2O3. On the SGP search website the original data can be found within the "Analyses" search. In "Simple" and "Detailed" searches the oxides are converted to elements, units are standardized, and replicates are averaged.
 
-Collaborators are asked to submit csv versions of their data when possible (especially welcome where the published version is PDF only). However they do not usually supply detailed methodological information - that information is coded by SGP from the published papers and data tables.
+Collaborators are asked to submit csv versions of their data when possible (especially if the published version is in PDF format). However methodological information is coded by SGP from the published papers and data tables.
 
-Some of the external data sources (USGS-NGDB, USGS-CMIBS, AGS, OZCHEM) had methodological information. Where possible we matched to existing SGP method codes. The original codes (if any) are stored in the lab_method_code column (also used to store codes from commercial laboratories). 
+Some of the external data sources (USGS-NGDB, USGS-CMIBS, OZCHEM, AGS) had methodological information. Where possible we matched to existing SGP method codes. The original codes (if any) are stored in the lab_method_code column (also used to store codes from commercial laboratories). 
 
-In some cases, new method codes were created. These were made in instances where a new method was genuinely needed i.e. something not yet seen in SGP data. However, in some cases new codes were added for methods which are likely to be the same or similar to existing SGP codes, but could not be confidently/definitively matched, or could be matched only with some loss of information. This latter category includes cases where the external data source was less detailed (e.g. USGS-NGDB 'total digest' and 'partial digest'), but also cases where SGP was less detailed (e.g. ED-XRF for CMIBS, XRF only for SGP). Some codes include the data source in brackets e.g. (CMIBS method), indicating that the method code is likely specific to that data source. In the future, some codes might be merged. In some cases new codes entered from an external data source have subsequently been adopted for SGP data.
+In some cases, however, new method codes were created. These were made in cases where a new method was genuinely needed i.e. something not yet seen in SGP data. On the other hand, in some cases new codes were added for methods which are likely to be the same or similar to existing SGP codes, but could not be confidently/definitively matched, or could be matched only with some loss of information. This latter category includes cases where the external data source was less detailed (e.g. USGS-NGDB 'total digest' and 'partial digest'), but also cases where SGP was less detailed (e.g. ED-XRF for CMIBS, XRF only for SGP). Some codes include the data source in brackets e.g. (CMIBS method), indicating that the method code is likely specific to, or originated from, that data source. In the future, some codes might be merged. In some cases new codes entered from an external data source have subsequently been adopted for SGP data.
+
+## Analytical metadata
+
+We store information in the database about
+
+* the lab where analyses are run
+* the instruments used
+* the dates of the analyses
+* the person running the experiment
+* the person providing the data, especially if the data is unpublished 
+
+These categories are variably populated and there is a distinct contrast between a) published b) unpublished, provided by collaborators and c) Sperling Lab data from Stanford. 
+
+For example, the person running the experiment (run_by) and the dates of analyses are precisely known for Sperling lab data, and in this regard the SGP database can be partly used as a local lab database. In contrast, the person providing data (provided_by) is known for data coming from collaborators, but the person/people running individual analyses, and the dates, are usually unknown in that case. The lab where analyses are run, and the instruments used are variably available in published papers, sometimes only mentioned for a subset of the data.
 
 Map of Labs 
 ![map of labs](https://github.com/ufarrell/sgp_phase2/blob/c2265337bb9b61a8ed73b027953d3003b3f1d9cf/wiki_figs/map_of_labs.png)
