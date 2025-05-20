@@ -51,7 +51,7 @@ The majority of sites are outcrop sites. However, core sites tend to have larger
 
 **Lithology for all samples**
 
-![](https://github.com/ufarrell/sgp_phase2/blob/dd63f4c1410a842ee1beeff8f95a2944fec71ee7/wiki_figs/phase2_liths_all.png)
+![](https://github.com/ufarrell/sgp_phase2/blob/9aec1572931d5f1a9e7fa9a8ea08d6271dd063e6/wiki_figs/phase2_liths_all.png)
 
 
 **Lithology by data source**
