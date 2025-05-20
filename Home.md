@@ -2,7 +2,15 @@
 
 Phase 2 of the Sedimentary Geochemistry and Paleoenvironments Project (SGP) data collection ended in February 2025. A static version of the database was archived, and made available to collaborators through the [website](http://sgp-search.io/).
 
-The Phase 2 data freeze includes **119425** samples with **4108817** analytical results*.
+The Phase 2 SGP data freeze includes **120564** samples with **413545** publicly available results.
+
+Breakdown of total samples in the live SGP database at the end of Phase 2 is as follows: 
+* 129819 samples total.
+* 126005 samples are publicly available in the Phase 2 data freeze: a subset has been hidden, see discussion about CARE principles for indigenous data governance (https://www.gida-global.org/care).
+* 121046 of those samples have data (4222523 results total): some samples are entered into the database but not yet linked to data.
+* 120516 samples have data from analytes that are visible on the website (4135451 results total): some unusual/less useful analytes have data stored in the database, but not yet presented on the website.
+
+Throughout this wiki we present counts based on the publicly available Phase2 samples/data.
 
 The [SGP database](https://github.com/ufarrell/sgp_phase2/wiki/Database-description) design was inspired by several existing data models in the geological and natural history museum communities. Tables and relationships for analytical geochemistry are from the British Geological Survey (BGS) geochemistry data model, with minor modifications (Watson et al. 2014). Tables for geological, geographical and sample details are modeled on established collection management databases [Specify6](https://www.specifysoftware.org) and [Arctos](https://arctosdb.org/), in addition to the [Observations Data Model 2](https://github.com/ODM2/ODM2), an information model for earth observations.
 
@@ -14,6 +22,8 @@ There are six primary sources of data:
 4. [OZCHEM](https://github.com/ufarrell/sgp_phase2/wiki/4.-OZCHEM): a subset of data from the Geoscience Australia OZCHEM National Whole Rock Geochemistry Dataset.
 5. [AGS](https://github.com/ufarrell/sgp_phase2/wiki/5.-AGS): six datasets from Alberta Geological Survey Digital Data.
 6. [DM-SED](https://github.com/ufarrell/sgp_phase2/wiki/6.-DM-SED): a subset of data compiled for the Deep-Time Marine Sedimentary Element Database of Lai et al. 2025 https://doi.org/10.5194/essd-17-1613-2025.
+
+Samples are linked to a data sources through data batches. The same sample can in theory be linked to multiple data sources - so far this is the case for just two USGS standards: SGR-1 and SDO-1.
 
 ## Geography
 **19734** sites from **84** countries/oceans.
