@@ -12,7 +12,7 @@ Some of the external data sources (USGS-NGDB, USGS-CMIBS, OZCHEM, AGS) had metho
 
 In some cases, however, new method codes were created. These were made in cases where a new method was genuinely needed i.e. something not yet seen in SGP data. On the other hand, in some cases new codes were added for methods which are likely to be the same or similar to existing SGP codes, but could not be confidently/definitively matched, or could be matched only with some loss of information. This latter category includes cases where the external data source was less detailed (e.g. USGS-NGDB 'total digest' and 'partial digest'), but also cases where SGP was less detailed (e.g. ED-XRF for CMIBS, XRF only for SGP). Some codes include the data source in brackets e.g. (CMIBS method), indicating that the method code is likely specific to, or originated from, that data source. In the future, some codes might be merged. In some cases new codes entered from an external data source have subsequently been adopted for SGP data.
 
-## Analytical metadata
+## Analytical Metadata
 
 We store information in the database about
 
@@ -22,7 +22,7 @@ We store information in the database about
 * the person running the experiment
 * the person providing the data, especially if the data is unpublished 
 
-These categories are variably populated and there is a distinct contrast between a) published b) unpublished, provided by collaborators and c) Sperling Lab data from Stanford. 
+These categories are variably populated and there is a distinct contrast between a) published b) unpublished, provided by collaborators and c) data from the Historical Geobiology Lab at Stanford.
 
 For example, the person running the experiment (run_by) and the dates of analyses are precisely known for Sperling lab data, and in this regard the SGP database can be partly used as a local lab database. In contrast, the person providing data (provided_by) is known for data coming from collaborators, but the person/people running individual analyses, and the dates, are usually unknown in that case. The lab where analyses are run, and the instruments used are variably available in published papers, sometimes only mentioned for a subset of the data.
 
