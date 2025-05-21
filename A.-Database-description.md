@@ -64,12 +64,16 @@ Basin types were originally based the Richardson-Tellus classification but after
 
 Sites have a locality description, higher level geography (country, state/province, county) and coordinates which are stored verbatim and as decimal latitude and decimal longitude. If coordinates are not provided then the site is georeferenced according to [georeferencing best-practices](https://www.idigbio.org/wiki/images/1/1e/GeoreferencingQuickReferenceGuide.pdf)
 
-Sites are also categorized into three low-grade metamorphic bins, which are roughly based on metapelite zones: 
+Sites are also categorized primarily into three low-grade metamorphic bins, which are roughly based on metapelite zones: 
 
 * Diagenetic zone: under mature, preserved biomarkers, KI>0.42, CAI<=3, Ro<2.0, zeolite-subgreenschist facies, diagenesis to very low grade
 * Anchizone: over mature, no preserved biomarkers, CAI=4, Ro 2-4, subgreenschist facies, very low grade
 * Epizone: Ro>4, CAI =5, KI<0.25, greenschist facies, low-grade
 
+Two additional higher-grade categories were added in Phase 2, these are only used for a small minority of samples:
+
+* Amphibolite	
+* Catazone (added to accommodate samples from Wang et al. 2024 EPSL)
 
 ## Geological context
 
