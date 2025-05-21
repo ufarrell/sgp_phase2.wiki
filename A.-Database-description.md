@@ -91,17 +91,22 @@ The biostratigraphical information provided by authors is recorded verbatim, and
 ### Depositional environment
 Contributors in Phase 1 were asked to classify their samples into one of the following depositional environmental bins, with 1-3 based on Canfield et al. 2008 and subsequently Sperling et al. 2015:
 
-* Inner Shelf: Shale interbedded with abundant shallow-water indicators. This includes clastic beds with wave-generated sedimentary structures as well as shallow-water carbonates such as stromatolites, oolites, and rip-up conglomerates. Evidence of exposure—i.e. mudcracks, karsting, teepee structures—are often in relatively close stratigraphic proximity on the meters to 10s of meters scale.
+* Inner Shelf (marine): Shale interbedded with abundant shallow-water indicators. This includes clastic beds with wave-generated sedimentary structures as well as shallow-water carbonates such as stromatolites, oolites, and rip-up conglomerates. Evidence of exposure—i.e. mudcracks, karsting, teepee structures—are often in relatively close stratigraphic proximity on the meters to 10s of meters scale.
 
-* Outer Shelf: Shale from sequences that generally show little wave activity, but with occasional evidence for storm and/or wave activity, such as hummocky cross-stratified sands encased in shales. Evidence for exposure is not in close stratigraphic proximity.
+* Outer Shelf (marine): Shale from sequences that generally show little wave activity, but with occasional evidence for storm and/or wave activity, such as hummocky cross-stratified sands encased in shales. Evidence for exposure is not in close stratigraphic proximity.
 
-* Basinal: Shale from successions with no evidence for any storm and/or wave activity for an appreciable (i.e. >50 m) stratigraphic distance. Generally located considerably basin-ward of shallower-water facies.
+* Basinal (marine): Shale from successions with no evidence for any storm and/or wave activity for an appreciable (i.e. >50 m) stratigraphic distance. Generally located considerably basin-ward of shallower-water facies.
 
 * Lacustrine
 
 * Fluvial
 
-These bins and descriptions are shale-centric, this was in keeping with the Phase 1 goals. In 2021 a secondary dictionary (dic_env_detail) was added to cater in particular for the addition of more carbonate samples, although it covers siliciclastic environments as well. The dictionary is based on Macrostrat environments: see https://macrostrat.org/api/defs/environments?all. This dictionary allows for distinctions to be made between, for example, different kinds of inner shelf environments e.g. peritidal, reef, shoal. It also allows for more subtle classifications of siliciclastic environments. The original environmental bins remain unchanged, and remain one of the key pieces of data that collaborators are asked to contribute. 
+In Phase 2 two extra categories were added to accommodate specific samples, very rarely used: 
+
+* Estuarine
+* Igneous (sill)
+
+These bins and descriptions are shale-centric, this was in keeping with the Phase 1 goals. In 2021 a secondary dictionary (dic_env_detail) was added to cater in particular for the addition of more carbonate samples, although it covers siliciclastic environments as well. The dictionary is based on Macrostrat environments: see https://macrostrat.org/api/defs/environments?all. This dictionary allows for distinctions to be made between, for example, different kinds of inner shelf environments e.g. peritidal, reef, shoal. The original environmental bins remain unchanged, and remain one of the key pieces of data that collaborators are asked to contribute. 
 
 In addition to the defined dictionary terms, contributors also have the opportunity to provide any other details that may be relevant in a notes field.
 
