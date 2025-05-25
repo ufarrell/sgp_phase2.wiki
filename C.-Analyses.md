@@ -4,10 +4,8 @@ The diagram below summarizes the count of individual results for each category o
 
 ![](https://github.com/ufarrell/sgp_phase2/blob/051737d444cc419108592b4af11729dbef9f189c/wiki_figs/phase2_anacat_bydatasource.png)
 
-SGP stores data as reported in the original publications. Thus we have, for example, values for both Al and Al2O3. On the SGP search website the original data can be found within the "Analyses" search. In "Simple" and "Detailed" searches the oxides are converted to elements, units are standardized, and replicates are averaged.
-
 Collaborators are asked to submit csv versions of their data when possible (especially if the published version is in PDF format). However methodological information is coded by SGP from the published papers and data tables.
-
+ 
 Some of the external data sources (USGS-NGDB, USGS-CMIBS, OZCHEM, AGS) had methodological information. Where possible we matched to existing SGP method codes. The original codes (if any) are stored in the lab_method_code column (also used to store codes from commercial laboratories). 
 
 In some cases, however, new method codes were created. These were made in cases where a new method was genuinely needed i.e. something not yet seen in SGP data. On the other hand, in some cases new codes were added for methods which are likely to be the same or similar to existing SGP codes, but could not be confidently/definitively matched, or could be matched only with some loss of information. This latter category includes cases where the external data source was less detailed (e.g. USGS-NGDB 'total digest' and 'partial digest'), but also cases where SGP was less detailed (e.g. ED-XRF for CMIBS, XRF only for SGP). Some codes include the data source in brackets e.g. (CMIBS method), indicating that the method code is likely specific to, or originated from, that data source. In the future, some codes might be merged. In some cases new codes entered from an external data source have subsequently been adopted for SGP data.
