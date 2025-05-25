@@ -106,7 +106,7 @@ In Phase 2 two extra categories were added to accommodate specific samples, very
 * Estuarine
 * Igneous (sill)
 
-These bins and descriptions are shale-centric, this was in keeping with the Phase 1 goals. In 2021 a secondary dictionary (dic_env_detail) was added to cater in particular for the addition of more carbonate samples, although it covers siliciclastic environments as well. The dictionary is based on Macrostrat environments: see https://macrostrat.org/api/defs/environments?all. This dictionary allows for distinctions to be made between, for example, different kinds of inner shelf environments e.g. peritidal, reef, shoal. The original environmental bins remain unchanged, and remain one of the key pieces of data that collaborators are asked to contribute. 
+These bins and descriptions are shale-centric - in keeping with the Phase 1 goals. In 2021 a secondary dictionary (dic_env_detail) was added to cater for the addition of more carbonate samples, although it covers siliciclastic environments as well. The dictionary is based on Macrostrat environments: see https://macrostrat.org/api/defs/environments?all. It allows for distinctions to be made between, for example, different kinds of inner shelf environments e.g. peritidal, reef, shoal. The original environmental bins remain unchanged, and are still one of the key pieces of information that collaborators are asked to contribute. 
 
 In addition to the defined dictionary terms, contributors also have the opportunity to provide any other details that may be relevant in a notes field.
 
@@ -137,11 +137,13 @@ Uncertainty details, such as standard error and standard deviation, are also sto
 
 If the results are published, they are linked directly to a reference work on an individual basis so a fine level distinction can be made between published and related unpublished data from the same samples. In addition, the same data can often appear in related published papers - samples can be linked to multiple papers, individual results are linked to the publication they first appeared in.
 
-In SGP we make every effort not to include the same result twice. However replicates may legitimately be added, if the same sample has undergone analysis for the same analyte more than once. In Phase 1 we did not assign sample identifiers to sub-samples. In Phase 2 a parent-child relationship was added to accommodate carbonate samples in particular e.g. a brachiopod sample from within a grainstone sample. However, thus far this capability has rarely been used. 
+In SGP we make every effort not to include the same result twice. However replicates may legitimately be added, if the same sample has undergone analysis for the same analyte more than once. 
+
+In Phase 1 we did not assign sample identifiers to sub-samples. In Phase 2 a parent-child relationship was added to accommodate carbonate samples e.g. a brachiopod sample from within a grainstone sample. However, thus far this capability has rarely been used. 
 
 Abundance can only be empty (NULL) if the measurement is explicitly recorded as below or above detection limits. 
 
 
 ## Projects
 
-Samples can be grouped into projects, and projects can be associated with zero, one or more publications. Projects can searched on the SGP website, and provide one way to access related data, in particular data that appears in a given publication (original to that publication, or linked to the samples from that publication). 
+Samples can be grouped into projects, and projects can be associated with zero, one or more publications. Projects can searched on the SGP website, and provide one way to access related data, in particular any data associated with a given publication, which is original to that publication, or linked to the samples from that publication.
