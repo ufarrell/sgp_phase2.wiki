@@ -112,6 +112,8 @@ In addition to the defined dictionary terms, contributors also have the opportun
 
 ## Analytical data
 
+See [C. Analyses](https://github.com/ufarrell/sgp_phase2/wiki/C.-Analyses) for more detail.
+
 The BGS model for analytical methods and geochemical results has been adopted almost without modification. In SGP we currently store only the raw analytical data, and do not standardize the results to any given unit (see Watson for discussion). This has advantages (faster data entry, more accurate reflection of published studies) but also makes retrieval of data more complex. In the SGP website users can access data in the original format (Analyses), or data that has been standardized: converted to a given unit, replicates averaged, and oxides converted to elements (Simple Search and Detailed Search). See [C. Analyses](https://github.com/ufarrell/sgp_phase2/wiki/C.-Analyses)
 
 ### Batch
@@ -127,7 +129,7 @@ Each batch may include one or more kinds of analysis e.g. isotopic and trace ele
 
 The preparation type usually describes the way the rock sample was crushed to a powder for analysis. In SGP we are most concerned with the material the sample is powdered with e.g. Tungsten carbide shatterbox. The experimental method provides details of any treatment applied to the sample before is it measured e.g. a three-acid digestion. The analytical method provides details of how the sample is analyzed e.g. ICP:MS. Controlled vocabularies were initially based on [EarthChem lists](https://www.earthchem.org/data/templates), but additions were required in order to take into account the level of detail needed for SGP research. See [C. Analyses](https://github.com/ufarrell/sgp_phase2/wiki/C.-Analyses)
 
-Analyses may be run by and/or provided by a person. The former concept is useful locally for tracing data sheets to the person who ran the experiment. The latter is useful for assigning ownership to unpublished data. This is one example where the database is designed to deal with information at two scales - firstly, tracing results within a lab, where fine level detail is available (e.g. lab experiments producing data on a day-to-day basis in the Stanford Historical Geobiology Lab), and secondly dealing with legacy data (e.g. a collaborator might provide a batch of unpublished data produced at a lab over a longer time period, and the specifics of the lab personnel running the experiments is no longer available). See [C. Analyses](https://github.com/ufarrell/sgp_phase2/wiki/C.-Analyses)
+Analyses may be run by and/or provided by a person. The former concept is useful locally for tracing data sheets to the person who ran the experiment. The latter is useful for assigning ownership to unpublished data. This is one example where the database is designed to deal with information at two scales - firstly, tracing results within a lab, where fine level detail is available (e.g. lab experiments producing data on a day-to-day basis in the Stanford Historical Geobiology Lab), and secondly dealing with legacy data (e.g. a collaborator might provide a batch of unpublished data produced at a lab over a longer time period, and the specifics of the lab personnel running the experiments is no longer available).
 
 ### Results
 
@@ -143,6 +145,9 @@ In Phase 1 we did not assign sample identifiers to sub-samples. In Phase 2 a par
 
 Abundance can only be empty (NULL) if the measurement is explicitly recorded as below or above detection limits. 
 
+### Proxy
+
+A data table often includes calculated values, in addition to directly measured results. For example Ca-carb, Mg-carb and Ca-carb/Mg-carb. The published calculated values are stored in the proxy table. On the search website, the calculations are made from the components first, and the published is only presented if the components are not available.
 
 ## Projects
 
