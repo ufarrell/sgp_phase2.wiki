@@ -23,6 +23,8 @@ Map of Labs
 
 The diagram below illustrates the proportion of individual results for each analytical method. Some methods have been simplified/concatenated for clarity. See here (LINK) for a full list of analytical methods. See [A. Database Description](https://github.com/ufarrell/sgp_phase2/wiki/A.-Database-description
 
+![](https://github.com/ufarrell/sgp_phase2/blob/ad7af87a585848ad3faca683059c5786d5aebd67/wiki_figs/phase2_ana_methods.png)
+
 ## Experimental Methods
 
 This category describes any experimental methods applied before a sample is analyzed - for example, acid digestion before ICP:MS.
