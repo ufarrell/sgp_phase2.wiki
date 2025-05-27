@@ -21,7 +21,7 @@ Map of Labs
 
 ## Analytical Methods
 
-The diagram below illustrates the proportion of individual results for each analytical method. Some methods have been simplified/concatenated for clarity. See here (LINK) for a full list of analytical methods. See [A. Database Description](https://github.com/ufarrell/sgp_phase2/wiki/A.-Database-description
+The diagram below illustrates the proportion of individual results for each analytical method. Some methods have been simplified/concatenated for clarity. See [here](https://github.com/ufarrell/sgp_phase2/blob/af5ac8e7fc2bbea392fff6355b854b136856a79a/wiki_docs/phase2_ana_methods_all.csv) for a full list of analytical methods.
 
 ![](https://github.com/ufarrell/sgp_phase2/blob/ad7af87a585848ad3faca683059c5786d5aebd67/wiki_figs/phase2_ana_methods.png)
 
