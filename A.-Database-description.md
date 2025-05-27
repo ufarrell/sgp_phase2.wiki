@@ -112,9 +112,9 @@ In addition to the defined dictionary terms, contributors also have the opportun
 
 ## Analytical data
 
-See [C. Analyses](https://github.com/ufarrell/sgp_phase2/wiki/C.-Analyses) for more detail.
+The BGS model for analytical methods and geochemical results has been adopted almost without modification. In SGP we currently store only the raw analytical data, and do not standardize the results to any given unit (see Watson for discussion). This has advantages (faster data entry, more accurate reflection of published studies) but also makes retrieval of data more complex. In the SGP website users can access data in the original format (Analyses Search), or data that has been standardized: converted to a given unit, replicates averaged, and oxides converted to elements (Simple Search and Detailed Search). 
 
-The BGS model for analytical methods and geochemical results has been adopted almost without modification. In SGP we currently store only the raw analytical data, and do not standardize the results to any given unit (see Watson for discussion). This has advantages (faster data entry, more accurate reflection of published studies) but also makes retrieval of data more complex. In the SGP website users can access data in the original format (Analyses), or data that has been standardized: converted to a given unit, replicates averaged, and oxides converted to elements (Simple Search and Detailed Search). See [C. Analyses](https://github.com/ufarrell/sgp_phase2/wiki/C.-Analyses)
+See [C. Analyses](https://github.com/ufarrell/sgp_phase2/wiki/C.-Analyses) for more discussion.
 
 ### Batch
 
