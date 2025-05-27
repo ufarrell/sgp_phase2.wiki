@@ -4,14 +4,6 @@ The diagram below summarizes the count of individual results for each category o
 
 ![](https://github.com/ufarrell/sgp_phase2/blob/051737d444cc419108592b4af11729dbef9f189c/wiki_figs/phase2_anacat_bydatasource.png)
 
-Collaborators are asked to submit csv versions of their data when possible (especially if the published version is in PDF format). However methodological information is coded by SGP from the published papers and data tables.
- 
-Some of the external data sources (USGS-NGDB, USGS-CMIBS, OZCHEM, AGS) had methodological information. Where possible we matched to existing SGP method codes. The original codes (if any) are stored in the lab_method_code column of the analysis table (also used to store codes from commercial laboratories). 
-
-In some cases, however, new method codes were added to the SGP dictionary. These were made in cases where a new method was genuinely needed i.e. something not yet seen in SGP data. On the other hand, some were added for methods which are likely to be the same or similar to existing SGP codes, but could not be confidently/definitively matched, or could be matched only with some loss of information. This latter category includes cases where the external data source was less detailed (e.g. USGS-NGDB 'total digest' and 'partial digest'), but also cases where SGP was less detailed (e.g. ED-XRF for CMIBS, XRF only for SGP). 
-
-Some codes include the data source in brackets (e.g. (CMIBS method)), indicating that the method code is likely specific to, or originated from, that data source. In some cases new codes entered from an external data source have subsequently been adopted for SGP data. In the future, some codes might be merged.
-
 ## Analytical Metadata
 
 We store information in the database about
@@ -29,7 +21,7 @@ Map of Labs
 
 ## Analytical Methods
 
-The diagram below illustrates the proportion of individual results for each analytical method. Some methods have been simplified/concatenated for clarity. See here (LINK) for a full list of analytical methods.
+The diagram below illustrates the proportion of individual results for each analytical method. Some methods have been simplified/concatenated for clarity. See here (LINK) for a full list of analytical methods. See [A. Database Description](https://github.com/ufarrell/sgp_phase2/wiki/A.-Database-description
 
 ## Experimental Methods
 
@@ -46,15 +38,13 @@ Creating codes for newer, less established methods is generally the most difficu
 The codes are designed to be somewhat human-readable, and they are used in a modular way - the same code is used again if it is part of a longer protocol. 
 
 Standardized separators are used:
-* Sequential steps are separated by an underscore. Example: CB_MA3 (combustion/ashing followed by three-acid digestion).
+* Sequential steps are separated by an underscore. Example: CB_MA3 (combustion/ashing followed by a three-acid digestion).
 * Details about a single step are enclosed in brackets and presented in a fixed order. Example: HCl(0.5N/24h/hot) (acid treatment with hot 0.5N HCl for 24 hours). 
 * Multiple components of a single step are separated by a slash. Example: HCl/HNO3 (two-acid digestion using HCl and HNO3). 
 
 The experimental method dictionary has three columns (based on the schema from the British Geological Survey): the experimental_method_code, experimental_method_translation and experimental_method_desc. Each is slightly more detailed than the last. The code and translation are available on the website. 
 
-See here (LINK) for a full list of experimental methods.
-
-The sections below summarise methods based on the sections on the website. The tables are based around experimental methods, which tend to be most specific to each section (whereas the analytical methods are more likely to be used across different groupings). These summaries are based on the studies that are included in SGP Phase2, and therefore are not intended as a complete review or recommendation of methods, but rather to give a sense of the data currently available. Where SGP proxy primers are available, they are linked to the relevant section, and these provide a detailed review of proxy use.
+The sections below summarise methods based on the sections on the website. The tables are based around experimental methods, which tend to be most specific to each section (whereas the analytical methods are more likely to be used across different groupings). These summaries are based on the studies that are included in SGP Phase 2, and therefore are not intended as a complete review or recommendation of methods, but rather to give a sense of the data currently available. Where SGP proxy primers are available, they are linked to the relevant section, and these provide a detailed review of proxy use.
 
 ***
 
@@ -131,11 +121,11 @@ Dr. Maya Gomes, Sulfur Isotopes: https://www.youtube.com/watch?v=5nbf9JtEVlU
 
 Total organic carbon (**TOC**) is most commonly determined by elemental analysis (usually LECO - EA, CS-EA, or CHNS-EA) after removal of carbonate with an acid treatment (usually HCl). 
 
-In some cases the acid type is not specified, although HCl is most likely used - these cases are coded as "Decarb" only. In other cases, the acid step is not mentioned (and not included unless explicitly stated). If TOC is determined by difference (Total Carbon - Total Inorganic Carbon) no experimental step is included. 
+In some cases the acid type is not specified, although HCl is most likely used - these cases are coded as "Decarb" only. If TOC is determined by difference (Total Carbon - Total Inorganic Carbon) no experimental step is included. 
 
-CMIBS data comes with a method _"Total carbon, carbonate carbon and organic carbon by an unspecified detection method after combustion; acid digestion may precede combustion for all but total C and total S"_. These have the experimental method "CB" and no analytical method. 
-
-CMIBS data also comes with the method _"Forms of carbon and forms of sulfur by infrared detection after combustion; acid digestion may precede combustion for all but total C and total S"_. This is almost certainly equivalent to the SGP method of CS-EA or EA. In SGP the combustion is considered an integral part of the CS-EA process, and not coded separately. For the moment, the CMIBS data has the experimental code "CB" and the analytical code "IR", but some of these may be merged in the future.
+CMIBS methods have not all been directly matched to SGP codes. In particular CMIBS data comes with a methods 
+1. _"Total carbon, carbonate carbon and organic carbon by an unspecified detection method after combustion; acid digestion may precede combustion for all but total C and total S"_. These have the experimental method "CB" and no analytical method. 
+2.  _"Forms of carbon and forms of sulfur by infrared detection after combustion; acid digestion may precede combustion for all but total C and total S"_. This is almost certainly equivalent to the SGP method of CS-EA or EA. In SGP the combustion is considered an integral part of the CS-EA process, and not coded separately. For the moment, the CMIBS data has the experimental code "CB" and the analytical code "IR", but some of these may be merged in the future.
 
 Some data from SGS labs have the method "Leach / Furnace / IR"  - this is also most likely the equivalent of CS-EA or EA.
 
