@@ -24,7 +24,7 @@ Map of Labs
 The diagram below illustrates the proportion of individual results for each analytical method. Some methods have been simplified/concatenated for clarity. See [here](https://github.com/ufarrell/sgp_phase2/blob/af5ac8e7fc2bbea392fff6355b854b136856a79a/wiki_docs/phase2_ana_methods_all.csv) for a full list of analytical methods.
 
 ![](https://github.com/ufarrell/sgp_phase2/blob/ad7af87a585848ad3faca683059c5786d5aebd67/wiki_figs/phase2_ana_methods.png)
-FSP = Ferrozine Spectrophotometry, Pyrol. includes SRA (source rock analysis), as well as REP (Rock Eval pyrolysis, Vinci Technologies), and HAWK (Hydrocarbon Analysis With Kinetics, Wildcat Technologies). CALC/STOICH includes all calculated data (e.g. TC-TIC for organic carbon), and results calculated by stoichiometry (Fe-py after CRS).
+FSP = Ferrozine Spectrophotometry, NAA includes NAA, INAA and DNAA, Pyrol. includes SRA (source rock analysis), as well as REP (Rock Eval pyrolysis, Vinci Technologies), and HAWK (Hydrocarbon Analysis With Kinetics, Wildcat Technologies). CALC/STOICH includes all calculated data (e.g. TC-TIC for organic carbon), and results calculated by stoichiometry (Fe-py after CRS).
  
 ## Experimental Methods
 
