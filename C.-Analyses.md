@@ -14,7 +14,7 @@ We store information in the database about
 * the person running the experiment
 * the person providing the data, especially if the data is unpublished 
 
-These categories are variably populated and there is a distinct contrast between a) published b) unpublished, provided by collaborators and c) data from the Historical Geobiology Lab at Stanford (see [A. Database Description](https://github.com/ufarrell/sgp_phase2/wiki/A.-Database-description).
+These categories are variably populated and there is a distinct contrast between a) published b) unpublished, provided by collaborators and c) data from the Historical Geobiology Lab at Stanford (see [A. Database Description](https://github.com/ufarrell/sgp_phase2/wiki/A.-Database-description)).
 
 Map of Labs 
 ![map of labs](https://github.com/ufarrell/sgp_phase2/blob/c2265337bb9b61a8ed73b027953d3003b3f1d9cf/wiki_figs/map_of_labs.png)
