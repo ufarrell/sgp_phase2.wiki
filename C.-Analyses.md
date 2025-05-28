@@ -78,7 +78,7 @@ The experimental method dictionary has three columns (based on the schema from t
 
 The sections below summarise methods based on the sections on the website. The tables are based around experimental methods which tend to be most specific to each section (whereas the analytical methods are more likely to be used across different groupings). Analytes and analytical method codes are grouped by section and then by experimental code. 
 
-These summaries are based on the studies that are included in SGP Phase 2, and therefore are not intended as a complete review or recommendation of methods, but rather to give a sense of the data currently available. Where SGP proxy primers are available, they are linked to the relevant section - these provide a detailed review of proxy use.
+These summaries are based on the studies that are included in SGP Phase 2, and therefore are not intended as a complete review or recommendation of methods, but rather to give a sense of the data currently available. Commonly cited papers are subjectively taken from the methods sections of published papers, where we see the same citation turning up frequently - they may well be limited/biased therefore, where we have just one or two papers with data of a particular type, or a large number of related papers from the same author. Where SGP proxy primers are available, they are linked to the relevant section - these provide a detailed review of proxy use.
 
 ***
 
