@@ -855,7 +855,7 @@ The primary distinction in the purification step is between one or two columns:
 
 Analysis of elemental concentrations by ICP:MS, ICP:ES or XRF make up the majority of data in SGP.
 
-**Elements by ICP:MS/ICP:ES/Other**
+#### ICP:MS/ICP:ES/Other
 
 **Notes**
 
@@ -944,7 +944,7 @@ As an example, all of the following methods are currently coded as "CB_MA3", but
 |Ag, Al, Al2O3, As, Au, B, Ba, Be, Bi, Ca, CaO, Cd, Ce, Co, Cr, Cr2O3, Cs, Cu, Dy, Er, Eu, Ga, Gd, Ge, HREE, Hf, Hg, Ho, In, Ir, K, K2O, LREE, La, Li, Lu, Mg, MgO, Mn, MnO, Mo, Na, Na2O, Nb, Nd, Ni, Os, Pb, Pd, Pr, Pt, REE, REY, Rb, Re, Sb, Sc, Se, Si, SiO2, Sm, Sn, Sr, SrO, Ta, Tb, Te, Th, Ti, TiO2, Tl, Tm, U, V, V2O5, W, Y, Yb, Zn, Zr|1367856  |NULL                     |NULL                                                                                          |AAS, COLOR, CVAAS, DNAA, DNC, ED-XRF, EDEM, ES, ES_Q, ES_SQ, FA, FLOUR, GR, GR-INAA, HgAna, ICP:ES, ICP:ES/MS, ICP:MS, ICP:MS-ID, ICP:MS-LA, ICP:MS-MC, INAA, LC-INAA, LQS, N/A, NAA, NIR, Q-ICP:MS, SC-INAA, SSMS|
 
 
-**XRF**
+#### XRF
 
 **Commonly cited method papers**
 * Norrish and Hutton, 1969 https://doi.org/10.1016/0016-7037(69)90126-4
