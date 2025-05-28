@@ -16,8 +16,23 @@ We store information in the database about
 
 These categories are variably populated and there is a distinct contrast between a) published b) unpublished, provided by collaborators and c) data from the Historical Geobiology Lab at Stanford (see [A. Database Description](https://github.com/ufarrell/sgp_phase2/wiki/A.-Database-description)).
 
-Map of Labs 
 ![map of labs](https://github.com/ufarrell/sgp_phase2/blob/c2265337bb9b61a8ed73b027953d3003b3f1d9cf/wiki_figs/map_of_labs.png)
+
+34% of all data has information about the location of the analysis, jumping to 81% for SGP-entered data. Unsurprisingly, the labs associated with the most results are commercial laboratories, where large amounts of data tend to be generated for each sample. 
+
+Top ten labs, by count of results.
+|Institution                            |Count Results|
+|--------------------------------------|-------------|
+|Bureau Veritas Minerals Laboratories  |615055       |
+|Intertek-Genalysis Laboratory         |138800       |
+|SGS                                   |90910        |
+|Activation Laboratories Ltd. (Actlabs)|49371        |
+|Stanford University                   |45855        |
+|AGAT Laboratories                     |32419        |
+|Chemostrat                            |29601        |
+|LabWest Minerals Analysis Pty Ltd.    |28995        |
+|Arizona State University              |21293        |
+|Geological Survey of Canada, Calgary  |19354        |
 
 ## Analytical Methods
 
