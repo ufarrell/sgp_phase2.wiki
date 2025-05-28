@@ -18,21 +18,35 @@ These categories are variably populated and there is a distinct contrast between
 
 ![map of labs](https://github.com/ufarrell/sgp_phase2/blob/c2265337bb9b61a8ed73b027953d3003b3f1d9cf/wiki_figs/map_of_labs.png)
 
-34% of all data has information about the location of the analysis, jumping to 81% for SGP-entered data. Unsurprisingly, the labs associated with the most results are commercial laboratories, where large amounts of data tend to be generated for each sample. 
+34% of data from all data sources and 81% of SGP-entered data have information about location of the analysis. The labs associated with the most results are commercial laboratories, where large amounts of data tend to be generated for each sample. University laboratories associated with most results are Stanford University,  Virginia Polytechnic Institute and State University, 
 
-Top ten labs, by count of results.
+University labs, by count of results (top ten).
+|Institution                            |Count Results|
+|--------------------------------------|-------------|
+|Stanford University                   |45855        |
+|Arizona State University              |21293        |
+|University of Maryland                |16084        |
+|University of Cincinnati              |13701        |
+|University of California, Riverside   |12677        |
+|McGill University                     |12213        |
+|Virginia Polytechnic Institute and State University|9438         |
+|Harvard University                    |8874         |
+|University of Texas Permian Basin     |8869         |
+|Yale University                       |8603         |
+
+Commercial/Survey labs, by count of results (top ten)
 |Institution                            |Count Results|
 |--------------------------------------|-------------|
 |Bureau Veritas Minerals Laboratories  |615055       |
 |Intertek-Genalysis Laboratory         |138800       |
 |SGS                                   |90910        |
 |Activation Laboratories Ltd. (Actlabs)|49371        |
-|Stanford University                   |45855        |
 |AGAT Laboratories                     |32419        |
 |Chemostrat                            |29601        |
 |LabWest Minerals Analysis Pty Ltd.    |28995        |
-|Arizona State University              |21293        |
 |Geological Survey of Canada, Calgary  |19354        |
+|Pôle Spectrométrie Océan              |16249        |
+|GeoMark Research, Ltd., Texas         |13444        |
 
 ## Analytical Methods
 
