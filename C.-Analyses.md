@@ -863,7 +863,7 @@ Many of these analyses are run using standard procedures at commercial laborator
 
 _Fusion_
 
-Flux **fusion** (usually with lithium borate of some description) is a common digestion method. Note that the base codes for fusion digestion methods are generally the same, whether or not a glass bead is prepared for XRF (see below) or a subsequent acid digestion is used to prepare the sample for ICP:MS. One exception specifies the HNO3 digest prior to ICP:MS, since the information was available.
+Flux **fusion** (usually with lithium borate of some description) is a common digestion method. Note that the base codes for fusion digestion methods are generally the same, whether or not a glass bead is prepared for XRF (see below) or a subsequent acid digestion is used to prepare the sample for ICP:MS. (One exception specifies the HNO3 digest prior to ICP:MS, since the information was available).
 
 _Multi-acid digestion_
 The other common experimental method is **multi acid digestion**. The specific acids used are listed in the exp_method_translation. The acid-digestion steps described here are all aiming for **total or near-total digestion**, and the use of strong acids is assumed  - by contrast, see Carbonate Proxies above where the acid strength is an important component of the experimental code.
@@ -977,7 +977,7 @@ All pressed pellet methods are lumped together, but note that there are variatio
 
 **XRD**
 
-For the majority of XRD data no method paper is cited. Details of sample preparation are generally not included. See for example https://pubs.usgs.gov/of/2001/of01-041/htmldocs/methods.htm for some details about preparation that could be considered. It may also be important to distinguish how data is processed, also not included in the SGP framework. For the most part we report analytes as presented in data tables.
+For the majority of XRD data no method paper is cited. Details of sample preparation are generally not included. See for example https://pubs.usgs.gov/of/2001/of01-041/htmldocs/methods.htm for some details about preparation that could be considered. For the most part we report analytes as presented in data tables.
 
  
 |analyte(s)     |count_res|code                  |translation                                                                                     |ana_method(s)|
