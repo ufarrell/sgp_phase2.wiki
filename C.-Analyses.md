@@ -34,7 +34,7 @@ University labs, by count of results (top ten).
 |University of Texas Permian Basin     |8869         |
 |Yale University                       |8603         |
 
-Commercial labs/Geological Surveys/Analytical centers by count of results (top ten)
+Commercial labs/Geological Surveys/Analytical Centers by count of results (top ten)
 |Institution                            |Count Results|
 |--------------------------------------|-------------|
 |Bureau Veritas Minerals Laboratories  |615055       |
