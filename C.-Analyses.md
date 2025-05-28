@@ -853,29 +853,30 @@ The primary distinction in the purification step is between one or two columns:
 
 ### Elements 
 
+Analysis of elemental concentrations by ICP:MS, ICP:ES or XRF make up the majority of data in SGP.
+
+**Elements by ICP:MS/ICP:ES/Other**
+
 **Notes**
 
-Analysis of elemental concentrations by ICP:MS, ICP:ES or XRF make up the majority of data in SGP. Many of these are run using standard acid-digestion procedures at commercial laboratories, and some of the initial experimental codes were based on those protocols (e.g MA4 for a four-acid digest from Bureau Veritas Labs). 
+Many of these analyses are run using standard procedures at commercial laboratories, and some of the initial experimental codes were based on those protocols (e.g MA4 for a four-acid digest from Bureau Veritas Labs). 
 
-Another common experimental method is flux fusion (usually with lithium borate of some description). Note that the base codes for fusion digestion methods are generally the same, whether or not a glass bead is prepared for XRF or a subsequent acid digestion is used to prepare the sample for ICP:MS. One exception specifies the HNO3 digest prior to ICP:MS, since the information was available.
+_Fusion_
 
-For ** multi acid digests**, the specific acids used are listed in the exp_method_translation. 
+Flux **fusion** (usually with lithium borate of some description) is a common digestion method. Note that the base codes for fusion digestion methods are generally the same, whether or not a glass bead is prepared for XRF (see below) or a subsequent acid digestion is used to prepare the sample for ICP:MS. One exception specifies the HNO3 digest prior to ICP:MS, since the information was available.
+
+_Multi-acid digestion_
+The other common experimental method is **multi acid digestion**. The specific acids used are listed in the exp_method_translation. The acid-digestion steps described here are all aiming for **total or near-total digestion**, and the use of strong acids is assumed  - by contrast, see Carbonate Proxies above where the acid strength is an important component of the experimental code.
 
 Note that the experimental codes allow for the distinction between multiple sequentially administered acid digestion steps, separated by an underscore, but these steps may be short-handed elsewhere as e.g. "a standard X-acid digestion". This can lead to a mix of specific and general classifications, depending on how the procedures were described in the original publications. The choice of code/code creation has been a balance between a) distinguishing meaningfully different methods where possible, and b) speed of data entry - sometimes it is easier to code individual steps if they are specified, and lump them in with a "standard" procedure later.
 
-As an example, all of the following methods are currently coded as "CB_MA3", but note the difference in steps, combinations of acids, and specificity. Previously some of these were coded as "CB_MA2_AR_HCl", where MA2 corresponds to HNO3/HF a common two-acid digestion used elsewhere. 
+As an example, all of the following methods are currently coded as "CB_MA3", but note the difference in steps, combinations of acids, and specificity. Previously some of these were coded as "CB_MA2_AR_HCl", where MA2 corresponds to HNO3/HF a common two-acid digestion used elsewhere.
+
 * Approximately 100 mg of powder was ashed overnight at 550°C to oxidize organic matter. Ashed powders were digested at 110°C in 2.5 ml concentrated HNO3 and 0.5 ml concentrated HF for 48 h, followed by digestion in 4 ml aqua regia for 48 h and finally in 2 ml concentrated HCl for 24 h (Kunert and Kendall 2023). 
-
 * Finely powdered samples were first ashed at 550°C overnight to remove volatiles, and the loss on ignition was recorded and used later to correct elemental abundances for the original sample weight. 10-20 mg of ashed sample was then dissolved using a **standard multi-acid (HNO3-HCl-HF) digestion** (Kendall et al., 2010). The digestion procedure involved progressive acid treatments at ~150°C in Savillex Teflon bombs with HF-NHO3, aqua regia (HNO3-HCl), and finally, HCl. A subset of samples was processed using perchloric acid (HClO4) to digest organic matter, rather than loss on ignition (Guilleaudeau and Kah 2013).
-
 * Powdered sample splits were ashed for 8-10 h at 550°C and dissolved by HF-HNO3-HCl acid digestion (Sahoo et al. 2016). 
-
 * In short, powdered samples were ashed overnight in a muffled furnace at 550°C to help rid samples of organic material. Then, each sample was transferred to a trace metal clean lab and subjected to multiple rounds of concentrated acid digestion using trace metal grade hydrofluoric, hydrochloric, and nitric acid (Ostrander et al. 2020).
-
 * Concentrations of total Fe (FeT) and Mo were measured using **a standard multi-acid digestion (HNO3-HCl-HF)** as follows. Distilled HNO3 and HCl and trace-metal grade HF reagents were used in all cases. An aliquot of powdered sample was weighed into a porcelain crucible, ashed at 850°C for 12 h, and weighed again after cooling. The mass lost on ignition (LOI) was recorded and used later for correction of the elemental abundances. About 100 mg of ashed sample were weighed accurately in a 15 ml Savillex Teflon bomb equipped with a screw cap. The sample was first digested by adding ~0.2 ml water and ~ 1 ml concentrated HNO3 and heated at 200°C for 2 h. The sample was then transferred to a sterile 15 ml centrifuge tube after cooling and spun at 6,000 r.p.m. for 5 min. The supernatant was removed and retained, while the residual undigested sample was returned to the Teflon bomb. The purpose of this step was to remove cations such as Ca2+ (primarily from carbonates) that can form insoluble fluoride precipitates during reaction with HF. This step was repeated for carbonate-rich samples (usually >30pct). The sample residue was further digested by adding ~0.2 ml water and ~ 1 ml HNO3/HF (1:2) and heated at 200°C for at least 24 h. The sample was subsequently dried down in order to evaporate the acids. The last digestion was in ~0.2 ml water and ~1 ml concentrated HCl, which was heated at 200°C for at least 2 h. If the rock powders were not completely digested after this treatment, additional rounds of digestion were performed (Li et al. 2012).
-
-In the end the multi-acid digestions described here are all aiming for total or near-total digestion, and the use of strong acids is assumed  - by contrast, see Carbonate Proxies above where the acid strength is an important component of the experimental code.
-
 
 
 |analyte(s)                                      |count_res|code                     |translation                                                                                   |ana_method(s) |
