@@ -852,7 +852,11 @@ Analysis of elemental concentrations by ICP:MS, ICP:ES or XRF make up the majori
 
 **Notes**
 
-Many of these analyses are run using standard procedures at commercial laboratories, and some of the initial experimental codes were based on those protocols (e.g MA4 for a four-acid digest from Bureau Veritas Labs). 
+Many of these analyses are run using standard procedures at commercial laboratories, and some of the initial experimental codes were based on those protocols (e.g MA4 for a four-acid digest from Bureau Veritas Labs). The digestion protocol chosen will depend on the rock type, target elements and analytical method. 
+
+_Combustion/ashing_
+
+The code ‘CB’ (previously ‘CBST’) has been used as a catch-all for combustion or ashing at a range of temperatures, and is a common prefix for multi-acid digests, indicating a heating step used to oxidize organics. The most common temperature is around 500/550 degrees C, which should perhaps more accurately be called ashing, especially since it is the ash powder that is used for the next step of the analysis. However, there are also examples of treatment up to 900 degrees C, or acid treatment after “LOI”, and for now all of these are lumped in together. ‘Calcination’ is also sometimes specified, and lumped in with the ‘CB’ code.
 
 _Fusion_
 
@@ -860,7 +864,7 @@ Flux **fusion** (usually with lithium borate of some description) is a common di
 
 _Multi-acid digestion_
 
-The other common experimental method is **multi acid digestion**. The specific acids used are listed in the exp_method_translation. The acid-digestion steps described here are all aiming for **total or near-total digestion**, and the use of strong acids is assumed  - by contrast, see Carbonate Proxies above where the acid strength is an important component of the experimental code.
+The other common experimental method is **multi acid digestion**. The specific acids used are listed in the exp_method_translation. The acid-digestion steps described here are generally aiming for **total or near-total digestion**, and the use of strong acids is assumed  - by contrast, see Carbonate Proxies above where the acid strength is an important component of the experimental code.
 
 Note that the experimental codes allow for the distinction between multiple sequentially administered acid digestion steps, separated by an underscore, but these steps may be short-handed elsewhere as e.g. "a standard X-acid digestion". This can lead to a mix of specific and general classifications, depending on how the procedures were described in the original publications. The choice of code/code creation has been a balance between a) distinguishing meaningfully different methods where possible, and b) speed of data entry - sometimes it is easier to code individual steps if they are specified, and lump them in with a "standard" procedure later.
 
