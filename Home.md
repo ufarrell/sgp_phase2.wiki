@@ -51,7 +51,7 @@ The majority of sites are outcrop sites. However, core sites tend to have larger
 |Mesozoic           |23011 |4174 |9683     |2558      |6     |2895|2783  |
 |Paleozoic          |46488 |17257|17069    |6299      |456   |1015|2679  |
 |Phanerozoic (indet)|2     |2    |0        |0         |0     |0   |0     |
-|Neoproterozoic     |14388 |12597|85       |349       |366   |0   |778   |
+|Neoproterozoic     |14388 |12587|85       |349       |366   |0   |778   |
 |Mesoproterozoic    |7221  |4460 |1170     |482       |157   |0   |201   |
 |Paleoproterozoic   |8050  |4208 |149      |515       |2996  |0   |119   |
 |Proterozoic (indet)|233   |0    |0        |159       |74    |0   |0     |
@@ -61,7 +61,7 @@ The majority of sites are outcrop sites. However, core sites tend to have larger
 |Eoarchean          |20    |0    |0        |20        |0     |0   |0     |
 |Archean (indet)    |461   |0    |0        |461       |0     |0   |0     |
 |NULL               |6664  |3633 |0        |204       |1495  |273 |0     |
-|                   |126005|48163|42585    |12276     |5813  |4192|8029  |
+|                   |126005|48153|42585    |12276     |5813  |4192|8029  |
 
 
 ## Lithology
