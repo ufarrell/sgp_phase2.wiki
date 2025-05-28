@@ -18,7 +18,7 @@ These categories are variably populated and there is a distinct contrast between
 
 ![map of labs](https://github.com/ufarrell/sgp_phase2/blob/c2265337bb9b61a8ed73b027953d3003b3f1d9cf/wiki_figs/map_of_labs.png)
 
-34% of data from all data sources and 81% of SGP-entered data have information about location of the analysis. The labs associated with the most results are commercial laboratories, where large amounts of data tend to be generated for each sample. University laboratories associated with most results are Stanford University,  Virginia Polytechnic Institute and State University, 
+34% of all data, and 81% of SGP-entered data are associated with a lab. Those with the most results are commercial laboratories, where large amounts of data tend to be generated for each sample.
 
 University labs, by count of results (top ten).
 |Institution                            |Count Results|
@@ -34,7 +34,7 @@ University labs, by count of results (top ten).
 |University of Texas Permian Basin     |8869         |
 |Yale University                       |8603         |
 
-Commercial/Survey labs, by count of results (top ten)
+Commercial labs/Geological Surveys/Analytical centers by count of results (top ten)
 |Institution                            |Count Results|
 |--------------------------------------|-------------|
 |Bureau Veritas Minerals Laboratories  |615055       |
