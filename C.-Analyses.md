@@ -208,14 +208,7 @@ Dr. Alex Zumberge, Programmed Pyrolysis (Rock Eval) https://www.youtube.com/watc
 
 ### Carbonate proxies
 
-In Phase2 
-
-In these methods, the acid and strength are specified.
-
-_(check what these are: * Rongemaille et al. 2011 https://doi.org/10.1016/j.chemgeo.2011.05.001_
-_* Kalderon-Asael et al. 2021_
-_* Zhang et al. (2018, 2019)_
-_* White et al. 2018)_
+In Phase2, new analytes with the subscript "_carb" were added to accommodate carbonate data from a light acid leach, specifically targeting metals in the carbonate crystal lattice. These analyses usually involve a single-acid leach of various strengths. Some protocols used a relatively strong acid (e.g., a 6N HCl) which may leach elements from clay or detrital minerals compared to a lighter leach, but that are philosophically targeting the carbonate fraction. The acid strength is key part of the experimental code in this instance (by contrast, see Elements, where strong acids are assumed).
 
 **Carbonate** is sometimes short-handed as 'CaCO3' in data tables, even where methods used clearly could be extracting other carbonate types (iron carbonate, dolomite etc.). On the SGP website these are all presented as 'Carbonate'.
 
@@ -866,6 +859,7 @@ _Fusion_
 Flux **fusion** (usually with lithium borate of some description) is a common digestion method. Note that the base codes for fusion digestion methods are generally the same, whether or not a glass bead is prepared for XRF (see below) or a subsequent acid digestion is used to prepare the sample for ICP:MS. (One exception specifies the HNO3 digest prior to ICP:MS, since the information was available).
 
 _Multi-acid digestion_
+
 The other common experimental method is **multi acid digestion**. The specific acids used are listed in the exp_method_translation. The acid-digestion steps described here are all aiming for **total or near-total digestion**, and the use of strong acids is assumed  - by contrast, see Carbonate Proxies above where the acid strength is an important component of the experimental code.
 
 Note that the experimental codes allow for the distinction between multiple sequentially administered acid digestion steps, separated by an underscore, but these steps may be short-handed elsewhere as e.g. "a standard X-acid digestion". This can lead to a mix of specific and general classifications, depending on how the procedures were described in the original publications. The choice of code/code creation has been a balance between a) distinguishing meaningfully different methods where possible, and b) speed of data entry - sometimes it is easier to code individual steps if they are specified, and lump them in with a "standard" procedure later.
