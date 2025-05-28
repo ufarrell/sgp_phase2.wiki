@@ -96,15 +96,15 @@ These summaries are based on the studies that are included in SGP Phase 2, and t
 
 In SGP the overwhelming majority of **sequential iron**/targeted iron extractions are done using the method of Poulton and Canfield 2005, (SeqA, SeqB, SeqC), along with **pyrite-iron** measurements sensu Canfield et al. 1986 (CRS).
 
-Published **FeHR, FeHR/FeT and Fe-py/FeHR** are stored in the SGP database, as well as the component parts. On the website, the presented values are calculated based on the component parts in the first instance. Published values are used if components are not available.
+In 2025, after the addition of “-carb” analytes (see Carbonate Proxies below) the analyte codes for sequentially extracted iron were changed to Fe-carb(seq), Fe-ox(seq), Fe-mag(seq), to avoid confusion between Fe-carb from SeqA method and Fe-carb from a light leach.
+
+Published ratios **FeHR, FeHR/FeT and Fe-py/FeHR** are stored in the proxy table. On the website, the presented values are calculated based on the component parts in the first instance, published values are used if components are not available.
 
 For **total iron** see Elements section below.
 
 Some studies have modified the SeqA method for Fe-carb extraction by time or temperature. In one case carbonate iron is defined based on the cold HCl method of Raiswell. Similarly, there is one modification of SeqB by time (6h instead of 2h).
 
 Pyrite-iron, pyrite, total sulfur and pyrite-sulfur are sometimes ambiguously named in tables and/or not mentioned in the methods e.g. tables with “pyrite” or “py” in a header where the value is for “Fe-py”, or a column for sulfur but no discussion of method, such that it could be S-py by CRS, or S measured along with carbon/other elements. Sometimes, therefore, an assumption has been made based on circumstantial evidence.
-
-In 2025, after the addition of “-carb” analytes (see Carbonate Proxies below) the analyte codes for sequentially extracted iron were changed to Fe-carb(seq), Fe-ox(seq), Fe-mag(seq), to avoid confusion between Fe-carb from SeqA method and Fe-carb from a light leach.
 
 For discussion of **CAS** (carbonate-associated sulfate) methods see papers by Gill et al., and Wotte et al. 2012. Variations include repetition of the NaCl leach step, and the addition (or not) of bleach. In some cases CAS is determined stoichiometrically from the mass of the BaSO4 precipitate. In other cases SO4 is measured with ICP:MS or along with isotopes using EA-IRMS. S-org and S-SO4 values are mostly sourced from the USGS-NGDB database, with no associated methods.
 
@@ -155,17 +155,15 @@ Dr. Maya Gomes, Sulfur Isotopes: https://www.youtube.com/watch?v=5nbf9JtEVlU
 
 Total organic carbon (**TOC**) is most commonly determined by elemental analysis (usually LECO - EA, CS-EA, or CHNS-EA) after removal of carbonate with an acid treatment (usually HCl). 
 
-In some cases the acid type is not specified, although HCl is most likely used - these cases are coded as "Decarb" only. If TOC is determined by difference (Total Carbon - Total Inorganic Carbon) no experimental step is included. 
+In some cases the acid type is not specified, although HCl is most likely used - these cases are coded as "Decarb" only. A proportion of TOC is determined by EA, without any acid treatment - note that, in at least some of these cases, it is quite possible that an acid treatment was used but not specifically mentioned. If TOC is determined by difference (Total Carbon - Total Inorganic Carbon) no experimental step is included. 
 
-CMIBS methods have not all been directly matched to SGP codes. In particular CMIBS data comes with a methods 
+Some external methods have not (yet) all been directly matched to SGP codes. In particular some CMIBS data comes with the following method descriptions:
 1. _"Total carbon, carbonate carbon and organic carbon by an unspecified detection method after combustion; acid digestion may precede combustion for all but total C and total S"_. These have the experimental method "CB" and no analytical method. 
-2.  _"Forms of carbon and forms of sulfur by infrared detection after combustion; acid digestion may precede combustion for all but total C and total S"_. This is almost certainly equivalent to the SGP method of CS-EA or EA. In SGP the combustion is considered an integral part of the CS-EA process, and not coded separately. For the moment, the CMIBS data has the experimental code "CB" and the analytical code "IR", but some of these may be merged in the future.
-
-Some data from SGS labs have the method "Leach / Furnace / IR"  - this is also most likely the equivalent of CS-EA or EA.
+2.  _"Forms of carbon and forms of sulfur by infrared detection after combustion; acid digestion may precede combustion for all but total C and total S"_. This is almost certainly equivalent to the SGP method of CS-EA or EA. In SGP the combustion is considered an integral part of the CS-EA process, and not coded separately. For the moment, the CMIBS data has the experimental code "CB" and the analytical code "IR", but some of these may be merged in the future. (MERGE NOW?)
 
 Total Inorganic Carbon (TIC) is usually determined by difference (Total Carbon - Total Organic Carbon), by acid treatment and mass-loss/gravimetry (see also "Carbonate" in the next section), or by coulometry. Some TIC values have an acid experimental method "HCl(decarb)" and EA as the analytical method - this is for direct EA with an acidification module (rather than HCl(decarb) and mass loss/stoichiometry). (SHOULD I CHANGE THIS CODE? Ambiguous between the acid treatment to remove the carbonate and then mass-loss calculation?).
 
-Programmed pyrolysis...
+Programmed pyrolysis are 
 
 The reference standard for carbon isotopes is Vienna Pee Dee Belemnite (VPDB).
 
@@ -177,14 +175,13 @@ Dr. Alex Zumberge, Programmed Pyrolysis (Rock Eval) https://www.youtube.com/watc
 |------------|---------|----------------|-------------------------------------------|-----------------------------------------------------------------|
 |TOC         |26877    |NULL            |NULL                                       |COUL, CS-EA, EA, EA-CF-IRMS, EA-IRMS, HAWK, N/A, REP, SRA, TC-TIC|
 |TOC         |16271    |HCl(decarb)     |Decarbonated with HCl                      |CHNS-EA, CS-EA, EA, EA-CF-IRMS, EA-IRMS, IR, IRMS, N/A           |
-|TOC         |2994     |Decarb          |Decarbonated (no details provided)        |CS-EA, EA-CF-IRMS, EA-IRMS, REP                                  |
+|TOC         |3039     |Decarb          |Decarbonated (no details provided)        |CS-EA, EA-CF-IRMS, EA-IRMS, REP                                  |
 |TOC         |1894     |CB              |Combustion/ashing                          |CHNS-EA, COUL, IR, N/A, TC                                       |
 |TOC         |701      |WO_H2SO4        |Wet oxidation with H2SO4 (CMIBS method)    |GRAV                                                             |
 |TOC         |202      |HCl(decarb)_MA2b|Decarbonated with HCl, HCl/HF              |EA                                                               |
 |TOC         |130      |500deg          |Heated to 500degC                          |LOI                                                              |
 |TOC         |128      |Acid_CB         |Acidified before Dumas combustion technique|VD                                                               |
-|TOC         |70       |H2SO3           |Sulfurous acid                             |EA-CF-IRMS                                                       |
-|TOC         |45       |LeachFurnace    |Leach and furnace (SGS method)             |IR                                                               |
+|TOC         |70       |H2SO3           |Sulfurous acid                             |EA-CF-IRMS                                                       |                                                         |
 |TOC         |26       |MA3             |HNO3/HCl/HF                                |CS-EA                                                            |
 |TOC         |12       |Digest          |Unspecified digestion (CMIBS method)       |ICP:MS                                                           |
 |TIC         |13208    |NULL            |NULL                                       |COUL, CS-EA, EA, EA-IRMS, HAWK, N/A, TC-TOC, TTR, VOL            |
