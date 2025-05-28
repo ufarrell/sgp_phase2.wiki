@@ -76,7 +76,9 @@ Standardized separators are used:
 
 The experimental method dictionary has three columns (based on the schema from the British Geological Survey): the experimental_method_code, experimental_method_translation and experimental_method_desc. Each is slightly more detailed than the last. The code and translation are available on the website. 
 
-The sections below summarise methods based on the sections on the website. The tables are based around experimental methods, which tend to be most specific to each section (whereas the analytical methods are more likely to be used across different groupings). These summaries are based on the studies that are included in SGP Phase 2, and therefore are not intended as a complete review or recommendation of methods, but rather to give a sense of the data currently available. Where SGP proxy primers are available, they are linked to the relevant section, and these provide a detailed review of proxy use.
+The sections below summarise methods based on the sections on the website. The tables are based around experimental methods which tend to be most specific to each section (whereas the analytical methods are more likely to be used across different groupings). Analytes and analytical method codes are grouped by section and then by experimental code. 
+
+These summaries are based on the studies that are included in SGP Phase 2, and therefore are not intended as a complete review or recommendation of methods, but rather to give a sense of the data currently available. Where SGP proxy primers are available, they are linked to the relevant section - these provide a detailed review of proxy use.
 
 ***
 
