@@ -171,7 +171,7 @@ Total Inorganic Carbon (TIC) is usually determined by difference (Total Carbon -
 
 Programmed pyrolysis data are most commonly using Rock Eval (Vinci Technologies), with some by HAWK (Wildcat Technologies) or Source Rock Analysis (Weatherford Labs TPH-TOC Workstation). A small minority of studies had no reported methods for programmed pyrolysis analytes, and Rock Eval was assumed based on circumstantial evidence.
 
-The reference standard for carbon isotopes is Vienna Pee Dee Belemnite (VPDB).
+The **reference standard** for carbon isotopes is Vienna Pee Dee Belemnite (VPDB).
 
 **Proxy Primer**
 
