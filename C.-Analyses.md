@@ -63,7 +63,7 @@ Creating unique, simple, yet informative codes, is particularly challenging in t
 
 Further revision is anticipated as we continue these discussions and add new kinds of data. While we aim to maintain stability in our dictionary terms, improving data quality is the first priority — so users should be aware that this dictionary in particular may not remain static.
 
-The aim is to create codes which summarize essential steps, and in particular provide enough detail to distinguish between methods which yield measurements for the same analytes. This is especially important if there is some debate over the relative strength of one method over another. If a method yields distinctly different phases, on the other hand, then a new analyte code is used (e.g. the -carb suffix for elements extracted with a light leach targeting the carbonate phase).
+The aim is to create codes which summarize essential steps, and in particular provide enough detail to distinguish between methods which yield measurements for the same analytes. This is especially important if there is some debate over the relative strength of one method over another.
 
 Creating codes for newer, less established methods is generally the most difficult, as small variations in procedure are tested. Where possible method papers, which set out all the key steps in detail, are linked to the code in the database (e.g. Poulton and Canfield, 2005 is linked to SeqA, B and C for iron speciation). 
 
