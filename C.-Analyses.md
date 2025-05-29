@@ -385,7 +385,7 @@ Resins and eluents are generally not included in the purification code, as most 
 
 **Isotope Dilution**
 
-Element concentrations are sometimes/often measured alongside isotopes by isotope dilution methods. We note that, on occasion, thisis it can be difficult to tell in a data table whether an element has been measured with the isotopes, or with other elements by e.g. standard acid-digest and ICP:MS etc.  
+Element concentrations are sometimes/often measured alongside isotopes by isotope dilution methods. We note that, on occasion, it can be difficult to tell in a data table whether an element has been measured with the isotopes, or with other elements by e.g. standard acid-digest and ICP:MS etc.  
 
 ***
 
