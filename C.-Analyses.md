@@ -247,7 +247,6 @@ Of 24 studies in SGP with Ce/Ce* values
 * 5 use the linear formula [Ce/Ce* = 2Ce/(La+Pr)]
 * 1 uses the liner formula [Ce/Ce* = 3Ce/(2La+Nd)] 
 * 3 are unknown.
-Lu et al. (2010) and Wei et al. (2019).
 
 **Proxy Primer**
 
@@ -257,9 +256,8 @@ Dr. Rosalie Tostevin, Cerium anomalies https://www.youtube.com/watch?v=TQ8lkd_w1
 
 **Commonly cited method papers**
 
-* Lu et al. 2010 https://doi.org/10.1130/G31145.1
+* Lu et al. 2010 https://doi.org/10.1130/G31145.1 (and other subsequent papers by the same author/authors)
 * Zhou et al. 2015 http://dx.doi.org/10.1002/2014PA002741
-* Lu et al. 2017 https://doi.org/10.7185/geochemlet.1746
 * Wei et al. 2019 https://doi.org/10.1016/j.precamres.2019.01.007
 
 **Proxy Primer**
