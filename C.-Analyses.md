@@ -428,7 +428,7 @@ Element concentrations are sometimes/often measured alongside isotopes by isotop
 
 **Commonly cited method papers**
 
-* Blättler et al., 2015 http://dx.doi.org/10.1016/j.epsl.2015.03.00
+* Blättler et al., 2015 http://dx.doi.org/10.1016/j.epsl.2015.03.006
 * Husson et al., 2015 http://dx.doi.org/10.1016/j.gca.2015.03.012
 * Higgins et al., 2018 https://doi.org/10.1016/j.gca.2017.09.046
 * Chakrabarti et al. 2021 https://doi.org/10.1016/j.chemgeo.2021.120398
@@ -529,7 +529,7 @@ The **reference standard** for chromium isotopes is NIST SRM 979.
 * Marechal et al. 1999 https://doi.org/10.1016/S0009-2541(98)00191-0
 * Zhu et al. 2000 https://doi.org/10.1016/S0009-2541(99)00076-5
 * Albarède and Marechal, 2002 https://doi.org/10.1016/S0016-7037(01)00815-8
-* Albarède et al. 2004 https://doi.org/10.1515/9781501509360-015
+* Albarède 2004 https://doi.org/10.1515/9781501509360-015
 
 **Notes**
 
@@ -618,7 +618,7 @@ The **reference standard** for lithium isotopes is LSVEC.
 
 * Barling et al. 2001 https://doi.org/10.1016/S0012-821X(01)00514-3
 * Siebert et al. 2001 https://doi.org/10.1029/2000GC000124
-* Anbar et al. 2004 https://doi.org/10.2138/gsrmg.55.1.429
+* Anbar 2004 https://doi.org/10.2138/gsrmg.55.1.429
 * Arnold et al. 2004 https://doi.org/10.1126/science.1091785
 * Johnson et al. 2004 https://doi-org.stanford.idm.oclc.org/10.1515/9781501509360
 * Pearce et al. 2009 https://doi.org/10.1111/j.1751-908X.2009.00012.x (single column method)
@@ -626,12 +626,12 @@ The **reference standard** for lithium isotopes is LSVEC.
 * Voegelin et al. 2009 https://doi.org/10.1016/j.chemgeo.2009.05.015 (carbonates)
 * Duan et al., 2010 https://doi.org/10.1016/j.gca.2010.08.035
 * Wen et al. 2011 https://doi.org/10.1130/G32055.1 
-* Greber et al. 2011 https://doi.org/10.1111/j.1751-908X.2012.00160.x
+* Greber et al. 2012 https://doi.org/10.1111/j.1751-908X.2012.00160.x
 * Nägler et al. 2013 https://doi.org/10.1111/j.1751-908X.2013.00275.x (standards)
 * Goldberg et al. 2013 https://doi.org/10.1039/c3ja30375f (standards)
 * Wille et al. 2013 http://dx.doi.org/10.1016/j.chemgeo.2012.12.018
 * Li et al. 2014: https://doi.org/10.1111/j.1751-908X.2013.00279.x
-* Romaniello et al. 2015 https://doi.org/10.1016/j.chemgeo.2016.05.019 (carbonates)
+* Romaniello et al. 2016 https://doi.org/10.1016/j.chemgeo.2016.05.019 (carbonates)
 * Thoby et al. 2019 https://doi.org/10.1130/G45706.1 (carbonates)
 
 **Notes**
@@ -755,7 +755,7 @@ Dr. Kimberly Lau, Uranium Isotopes https://www.youtube.com/watch?v=tg7Zf6hjaMI
 
 * Nielsen et al. 2011 https://doi.org/10.1111/j.1751-908X.2011.00106.x
 * Nielsen et al. 2016 https://doi.org/10.1039/C5JA00397K
-* Nielsen et al. 2019 http://dx.doi.org/10.1039/c5ja00397k
+* Nielsen et al. 2019 https://doi.org/10.1016/j.epsl.2018.10.029
 
 **Notes**
 
@@ -840,7 +840,7 @@ Dr. Alan Rooney, Re-Os geochronology and Os isotopes https://www.youtube.com/wat
 
 **Notes**
 
-Many studies do not cite a method paper, so the selection above may be limited. See Chen et al. 2024 https://doi.org/10.1111/ggr.12531 and the Proxy Primer linked below for in-depth discussion of methodology and leaching protocols in particular. 
+Many studies do not cite a method paper, so the selection above may be limited. See Chen et al. 2023 https://doi.org/10.1111/ggr.12531 and the Proxy Primer linked below for in-depth discussion of methodology and leaching protocols in particular. 
 
 **Proxy Primer**
 
