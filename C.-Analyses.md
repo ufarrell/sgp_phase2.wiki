@@ -491,14 +491,14 @@ The **reference standard** for cadmium isotopes is NIST SRM 3108.
 
 One approach to purification for chromium isotopes is a “three-step” procedure, although depending on the details, separation goals are slightly different.  
  
-* Anion exchange with AG1-X8 resin
-* > removal of Fe from the samples (Bauer et al. 2021 (Copenhagen)) 
-* Anion exchange (sometimes microcolumns are specified) with AG1-X8 resin
-* > V and Ti removed (Bauer et al. 2021 (Copenhagen))
-* > Traces of Fe removed/remove all remaining Fe (Bauer et al. 2021 (Yale), Mänd et al. 2022 (Yale))
-* Cation exchange with AG50W-X8 resin
-* > Cr separated from major matrix elements such as Ca, Mg, Mn and Al as well as residual Fe  (Bauer et al. 2021 (Copenhagen))
-* > to ensure complete Ti and Cr separation/to remove Ti (Bauer et al. 2021 (Yale), Mänd et al. 2022 (Yale))
+Anion exchange with AG1-X8 resin
+* removal of Fe from the samples (Bauer et al. 2021 (Copenhagen)) 
+Anion exchange (sometimes microcolumns are specified) with AG1-X8 resin
+* V and Ti removed (Bauer et al. 2021 (Copenhagen))
+* Traces of Fe removed/remove all remaining Fe (Bauer et al. 2021 (Yale), Mänd et al. 2022 (Yale))
+Cation exchange with AG50W-X8 resin
+* Cr separated from major matrix elements such as Ca, Mg, Mn and Al as well as residual Fe  (Bauer et al. 2021 (Copenhagen))
+* to ensure complete Ti and Cr separation/to remove Ti (Bauer et al. 2021 (Yale), Mänd et al. 2022 (Yale))
 
 In most cases treatment with ammonium persulfate (NH4)2S2O8 is explicitly mentioned, which is used to oxidise Cr(III) to Cr(VI) for retention on the AG1-X8 resin. In one example (Bauer et al. 2021, samples run at Yale) potassium peroxidisulfate (K2S2O8) is used. This oxidizing step either takes place prior to the first anion exchange step, or prior to the second.
 
