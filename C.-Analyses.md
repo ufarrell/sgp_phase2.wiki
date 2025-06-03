@@ -396,7 +396,7 @@ Metal isotope analysis generally includes
 * measurement by ICP:MS-MC or TIMS/NTIMS
 * analytical correction (double-spike/standard sample bracketing)
  
-In SGP the experimental code aims to capture the digestion and purification steps in as much relevant detail as possible. Thus far we do not include information in the code itself about analytical correction methods (e.g. mass-bias correction) such as double-spike or standard sample bracketing. For the most part, the approach used tends to be standardized within a given isotopic system, in some instances double-spike and bracketing are used in combination.
+In SGP the experimental code aims to capture the digestion and purification steps in as much relevant detail as possible. Thus far we do not include information in the code itself about analytical correction methods (e.g. mass-bias correction) such as double-spike or standard sample bracketing. For the most part the approach used tends to be standardized within a given isotopic system; in some instances double-spike and bracketing are used in combination.
 
 Given the methodological complexity and the inconsistency in how procedures are reported across the literature, some degree of compromise has been necessary. These codes are a work in progress, and feedback is welcome.
 
@@ -500,7 +500,7 @@ One approach to purification for chromium isotopes is a “three-step” procedu
 * > Cr separated from major matrix elements such as Ca, Mg, Mn and Al as well as residual Fe  (Bauer et al. 2021 (Copenhagen))
 * > to ensure complete Ti and Cr separation/to remove Ti (Bauer et al. 2021 (Yale), Mänd et al. 2022 (Yale))
 
-In most cases treatment with ammonium persulfate (NH4)2S2O8 is explicitly mentioned, used to oxidise Cr(III) to Cr(VI) for retention on the AG1-X8 resin. In one example (Bauer et al. 2021, samples run at Yale) potassium peroxidisulfate (K2S2O8) is used. This oxidizing step either takes place prior to the first anion exchange step, or prior to the second.
+In most cases treatment with ammonium persulfate (NH4)2S2O8 is explicitly mentioned, which is used to oxidise Cr(III) to Cr(VI) for retention on the AG1-X8 resin. In one example (Bauer et al. 2021, samples run at Yale) potassium peroxidisulfate (K2S2O8) is used. This oxidizing step either takes place prior to the first anion exchange step, or prior to the second.
 
 In other papers, a two-step approach is used - anion followed by cation exchange.
 
@@ -642,7 +642,9 @@ Three studies - Luo et al. 2021, Hodgskiss et al. 2021, O'Sullivan et al. 2022 -
 
 Most studies use a double-spike to correct for fractionation during chromatography and to correct for mass-bias. Some studies use sample-standard bracketing, and some compare both double-spike and sample-standard bracketing. 
 
-The **reference standards** used for molybdenum isotopes have been variable through time, with older studies tending to use a variety of in-house standards (e.g. RochMo2, various other Johnson Matthey (JMC) Specpure ICP Mo standard solutions). Most studies now report measurements relative to NIST SRM 3134 "where the standard NIST 3134 = 0.25permil".  See Goldberg et al. 2013 and Nägler et al. 2013 for discussion, and refer to original papers for details.
+The **reference standards** used for molybdenum isotopes have been variable through time, with older studies tending to use a variety of in-house standards (e.g. RochMo2, various other Johnson Matthey (JMC) Specpure ICP Mo standard solutions). Most studies now report measurements relative to NIST SRM 3134 "where the standard NIST 3134 = 0.25permil".  See Goldberg et al. 2013 and Nägler et al. 2013 for discussion. Five studies older than 2013 in SGP use RochMo2, JMC Specpure lot#702499I and JMC-Mo Sie lot#602332B.
+
+
 
 |analyte(s)   |count_res|code            |translation                        |ana_method(s)                 |
 |-------------|---------|----------------|-----------------------------------|------------------------------|
@@ -705,7 +707,7 @@ _Additional steps not coded_
 As discussed above, many protocols include pre-digest cleaning steps, intermediate treatments, or post-column-chemistry steps, often with similar aims, which are _not coded_ for. For example:
 * a pre-digest cleaning step described in Tostevin et al. 2019, based on Clarkson et al. 2018: "two-step reductive and oxidative cleaning procedure to remove potential Mn-oxides and residual organic matter"
 * an intermediate treatment described in Dang et al. 2022 (after initial acid digest): "Clear solutions were dried at 95degC before samples were redissolved in 4 mL HCl. The solutions were dried again and a second 4 mL of HCl were added. These steps were designed to dissolve any fluoride precipitate. If needed (brown-colored solutions), 0.5 to 2 mL of H2O2 was added in HCl acid media to oxidize any residual organic content"
-* a similar intermediate treatment described in White et al. 2018, and related papers (after initial 1M HNO3 digest): " Spiked samples were subsequently dried down to equilibrate the spike mixture, and the residue was treated with a solution of 0.3 mL 32percent H2O2 and 2 mL concentrated HNO3 at approx.100°C for one hour to oxidize any residual organic carbon leached from the samples prior to column chemistry."
+* a similar intermediate treatment described in White et al. 2018, and related papers (after initial 1M HNO3 digest): " Spiked samples were subsequently dried down to equilibrate the spike mixture, and the residue was treated with a solution of 0.3 mL 32% H2O2 and 2 mL concentrated HNO3 at ~100°C for one hour to oxidize any residual organic carbon leached from the samples prior to column chemistry."
 * a post-column chemistry step described in Lu et al. 2023: "After column chemistry, samples were treated with both concentrated HNO3 and 30% H2O2 (hydrogen peroxide) twice to break down any residual organic matter from the resin"
 
 _Chromatography/Purification_
@@ -718,7 +720,7 @@ In some cases, it is explicitly stated that two column steps/two column passes w
 
 Double-spike (usually IRMM-3636 236U-233U, sometimes in-house) is used to correct for U isotope fractionation during the column chemistry and instrumental mass bias. Sample-standard bracketing is also commonly used.
 
-In SGP the **reference standards** used so far for uranium isotopes are CRM-145 (most common), CRM-112a, and in one instance NIST SRM 950a (Kendall et al. 2013 http://dx.doi.org/10.1016/j.chemgeo.2013.08.010, with the following noted: "We report the U isotope composition of each sample relative to the SRM950a standard as  δ238U [‰] = [238/235Usample / 238/235USRM950a − 1] × 1000. We have determined that standard CRM145 (also known as CRM112a; Telus et al., 2012) has a statistically identical U isotope composition compared to SRM950a (δ238U = 0.04 ± 0.06‰; 2SD, n = 38), in agreement with initial results reported by Weyer et al. (2008)." See paper for further details.) 
+In SGP the **reference standard** used so far for uranium isotopes is CRM-145/CRM-112a, and in one instance NIST SRM 950a (Kendall et al. 2013 http://dx.doi.org/10.1016/j.chemgeo.2013.08.010, with the following noted: "We report the U isotope composition of each sample relative to the SRM950a standard as  δ238U [‰] = [238/235Usample / 238/235USRM950a − 1] × 1000. We have determined that standard CRM145 (also known as CRM112a; Telus et al., 2012) has a statistically identical U isotope composition compared to SRM950a (δ238U = 0.04 ± 0.06‰; 2SD, n = 38), in agreement with initial results reported by Weyer et al. (2008)."
 
 **Proxy Primer**
 
@@ -755,7 +757,7 @@ Dr. Kimberly Lau, Uranium Isotopes https://www.youtube.com/watch?v=tg7Zf6hjaMI
 
 **Notes**
 
-Thus far data from one study, Heard et al. 2023 https://doi.org/10.1016/j.epsl.2023.118127, who used standard protocols from Woods Hole Oceanographic Institute. 
+Thus far SGP contains data from one study, Heard et al. 2023 https://doi.org/10.1016/j.epsl.2023.118127, who used standard protocols from Woods Hole Oceanographic Institute. 
 
 The **reference standard** used is Alfa Aesar (AA) V specpure standard.
 
@@ -772,16 +774,17 @@ The **reference standard** used is Alfa Aesar (AA) V specpure standard.
 
 **Notes**
 
-Preparation for Sm-Nd isotopes generally involves a combustion/ashing step, strong multi-acid digest, usually heated, usually in multiple stages, and chromatography 
+Preparation for Sm-Nd isotopes generally involves a combustion/ashing step, strong multi-acid digest, usually heated, usually in multiple stages, and chromatography:
+ 
 * anion exchange, AG1X8 resin to remove iron (not always mentioned)
 * cation exchange, Eichrom TRU resin or Bio-Rad AG50W, to remove REE 
 * cation exchange, Eichrom LN resin, for Sm and Nd.
 
 In one example (Maloney et al. 2024), the strong acid digest is preceded by treatment in acetic acid to remove carbonate. In another example  (Mundl et al. 2018), the sample is digested using flux fusion, and only the last chromatography step is mentioned (cation with LN resin for Sm and Nd).
 
-**εNd(0)** (aka εNd) is the present-day deviation of the sample from CHUR, defines as follows: εNd = [(143Nd/144Nd)sample – (143Nd/144Nd)CHUR] – 1 * 10000
+**εNd(0)** (aka εNd) is the present-day deviation of the sample from CHUR, defined as follows: εNd = [(143Nd/144Nd)sample – (143Nd/144Nd)CHUR] – 1 * 10000
 
-**εNd(t)**. As described in Maloney et al. 2024: "values are commonly presented as a function of age where both the sample and CHUR 143Nd/144Nd ratios are corrected for 143Nd ingrowth since the time the rocks were deposited.". The age used is stored in the database, but not yet available in the website - refer to original publications for details. 
+**εNd(t)**. As described in Maloney et al. 2024: "values are commonly presented as a function of age where both the sample and CHUR 143Nd/144Nd ratios are corrected for 143Nd ingrowth since the time the rocks were deposited.". The age used is stored in the database, but not yet available on the website - refer to original publications for details. 
 
 **εNdi** = Initial ɛNd at time of rock formation
 
@@ -799,9 +802,9 @@ In one example (Maloney et al. 2024), the strong acid digest is preceded by trea
 **Commonly cited method papers**
 
 * Creaser et al. 2002 https://doi.org/10.1016/S0016-7037(02)00939-0
-* Selby and Creaser 2003 doi:10.1016/S0009-2541(03)00199-2
+* Selby and Creaser 2003 https://doi:10.1016/S0009-2541(03)00199-2
 * Selby 2007 (Norwegian Journal of Geology, vol. 87, pp. 291-299)
-* Kendall et al. 2004 doi:10.1016/j.epsl.2004.04.004
+* Kendall et al. 2004 https://doi:10.1016/j.epsl.2004.04.004
 * Xu et al. 2009 https://doi.org/10.1016/j.epsl.2009.10.022
 * Georgiev et al. 2012 https://doi.org/10.1016/j.chemgeo.2012.01.003
 * Cumming et al. 2013 https://doi.org/10.1130/G34299.1
@@ -809,7 +812,7 @@ In one example (Maloney et al. 2024), the strong acid digest is preceded by trea
 
 **Notes**
 
-Selby and Creaser (2003) is the most commonly cited paper, see for detailed description of methods. The standard protocol involves Carius-tube digestion with 185Re and 190Os spike/tracer in CrVIO3-H2SO4 solution. Osmium is purified by solvent extraction using chloroform then back-extracted into concentrated HBr and then further purified by micro-distillation. Rhenium is purified using anion exchange chromatography. Re and Os then analysed by NTIMS (Ni filament for Re, Pt filament for Os).
+Selby and Creaser (2003) is the most commonly cited paper, see for detailed description of methods. The standard protocol involves Carius-tube digestion with 185Re and 190Os spike/tracer in CrVIO3-H2SO4 solution. Osmium is purified by solvent extraction using chloroform then back-extracted into concentrated HBr and then further purified by micro-distillation. Rhenium is purified using anion exchange chromatography. Re and Os are then analysed by NTIMS (Ni filament for Re, Pt filament for Os).
 
 One exception is Chen et al. 2016, measuring Re-Os isotopes alongside PGE. In that case, digestion was "conducted in a mixture of 2.5 mL of triple-distilled, concentrated HCl and 5 mL triple-distilled, concentrated HNO3". 
 
@@ -823,7 +826,7 @@ Dr. Alan Rooney, Re-Os geochronology and Os isotopes https://www.youtube.com/wat
 |------------------------------------------------|---------|-------------------------|----------------------------------------------------------------------------------------------|--------------|
 |192Os, Os, Os187_Os188, Re, Re187_Os188         |1011     |Carius(CrVI-H2S04)_SE/MD/AE|Carius tube digest CrVI-H2SO4, solvent extract./microdist./anion ex. chrom. (Selby and Creaser 2003)|ICP:MS, ID-NTIMS, NTIMS|
 |Os, Os187_Os188, Re, Re187_Os188                |104      |Carius(HCl/HNO3)_SE/MD/AE|Carius tube digest HCl/HNO3, solvent extract./microdist/anion exchange chromatography         |ICP:MS, NTIMS |
-|Osi)                                  |219      |NULL                     |NULL                                                                                          |CALC          |
+|Osi                                  |219      |NULL                     |NULL                                                                                          |CALC          |
 
 #### Strontium Isotopes
 
@@ -835,9 +838,7 @@ Dr. Alan Rooney, Re-Os geochronology and Os isotopes https://www.youtube.com/wat
 
 **Notes**
 
-Many do not cite a method paper, so the selection above may be limited.
-
-See Chen et al. 2024 https://doi.org/10.1111/ggr.12531 and the Proxy Primer linked below for in-depth discussion of methodology and leaching protocols in particular. 
+Many studies do not cite a method paper, so the selection above may be limited. See Chen et al. 2024 https://doi.org/10.1111/ggr.12531 and the Proxy Primer linked below for in-depth discussion of methodology and leaching protocols in particular. 
 
 **Proxy Primer**
 
@@ -1001,6 +1002,9 @@ Temperature and time of flux fusion is sometimes explicitly stated, but not cons
 
 All pressed pellet methods are lumped together, but note that there are variations within - for example, Ansari et al. 2021: “pressed pellets were prepared from the oven dried powdered samples and boric acid (in 6:4 ratio) following the method described by Takahashi (2015).”
 
+Some samples were analyzed via Handheld XRF (HHXRF), although these represent a minority of analyses analyzed by broader XRF methods. The accuracy of HHXRF measurements can vary widely by instrument and by element (see Rowe et al., 2013 https://doi.org/10.1016/j.chemgeo.2011.12.023 and Dahl et al., 2013 http://dx.doi.org/10.1016/j.chemgeo.2013.10.022).
+
+
 |analyte(s)     |count_res|code                  |translation                                                                                     |ana_method(s)|
 |---------------|---------|----------------------|------------------------------------------------------------------------------------------------|-------------|
 |Al, Al2O3, As, Ba, Ca, CaO, Ce, Co, Cr, Cu, Ga, K, K2O, La, Mg, MgO, Mn, MnO, Mo, Na, Na2O, Nb, Ni, Pb, Rb, Sb, Sc, Si, SiO2, Sn, Sr, Th, Ti, TiO2, U, V, Y, Zn, Zr|1517     |MA2                   |HNO3/HF                                                                                         |XRF          |
@@ -1041,4 +1045,4 @@ LOI also has the analytical code "LOI", the experimental code is used to give a 
 
 **CIA**
 
-CIA is the chemical index of alteration, generally defined as follows (using Li et al. 2021 as example): "CIA is equal to [Al2O3/(Al2O3 + CaO* + Na2O + K2O)] × 100, where all oxide values are molar quantities, and CaO* represents CaO content in silicate minerals only (Nesbitt and Young, 1984), therefore, the CaO contents of carbonate and phosphate must be deducted from total CaO." See original publications for any variations on the method.
+CIA is the Chemical Index of Alteration, generally defined as follows (using Li et al. 2021 as example): "CIA is equal to [Al2O3/(Al2O3 + CaO* + Na2O + K2O)] × 100, where all oxide values are molar quantities, and CaO* represents CaO content in silicate minerals only (Nesbitt and Young, 1984), therefore, the CaO contents of carbonate and phosphate must be deducted from total CaO." Note there are differences in how this is accomplished; see original publications for any variations on the method.
