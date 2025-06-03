@@ -1,4 +1,4 @@
-##  Published studies with data included in Phase 2
+**Published studies with data included in Phase 2**
 
 ![](https://github.com/ufarrell/sgp_phase2/blob/fdb6c8f9fe55261f8f2b18bb013154e284155795/wiki_figs/phase2_references_by_year.png)
 
