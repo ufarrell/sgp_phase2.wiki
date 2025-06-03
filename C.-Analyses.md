@@ -14,11 +14,11 @@ We store information in the database about
 * the person running the experiment
 * the person providing the data, especially if the data is unpublished 
 
-These categories are variably populated and there is a distinct contrast between a) published b) unpublished, provided by collaborators and c) data from the Historical Geobiology Lab at Stanford (see [A. Database Description](https://github.com/ufarrell/sgp_phase2/wiki/A.-Database-description)).
+These categories are variably populated depending on the source of the data (see [A. Database Description](https://github.com/ufarrell/sgp_phase2/wiki/A.-Database-description)).
 
 ![map of labs](https://github.com/ufarrell/sgp_phase2/blob/c2265337bb9b61a8ed73b027953d3003b3f1d9cf/wiki_figs/map_of_labs.png)
 
-34% of all data, and 81% of SGP-entered data are associated with a lab. Those with the most results are commercial laboratories, where large amounts of data tend to be generated for each sample.
+34% of all data and 81% of SGP-entered data are associated with a lab. Those with the most results are commercial laboratories, where large amounts of elemental data tend to be generated for each sample.
 
 University labs, by count of results (top ten).
 |Institution                            |Count Results|
@@ -63,9 +63,7 @@ Creating unique, simple, yet informative codes, is particularly challenging in t
 
 Further revision is anticipated as we continue these discussions and add new kinds of data. While we aim to maintain stability in our dictionary terms, improving data quality is the first priority — so users should be aware that this dictionary in particular may not remain static.
 
-The aim is to create codes which summarize essential steps, and in particular provide enough detail to distinguish between methods which yield measurements for the same analytes. This is especially important if there is some debate over the relative strength of one method over another.
-
-Creating codes for newer, less established methods is generally the most difficult, as small variations in procedure are tested. Where possible method papers, which set out all the key steps in detail, are linked to the code in the database (e.g. Poulton and Canfield, 2005 is linked to SeqA, B and C for iron speciation). 
+The aim is to create codes which summarize essential steps, in particular if there is some debate over the relative strength of one method over another. Creating codes for newer, less established methods is generally the most difficult, as small variations in procedure are tested by different researchers. Where possible method papers, which set out all the key steps in detail, are linked to the code in the database (e.g. Poulton and Canfield, 2005 is linked to SeqA, B and C for iron speciation). 
 
 The codes are designed to be somewhat human-readable, and they are used in a modular way - the same code is used again if it is part of a longer protocol. 
 
@@ -80,11 +78,11 @@ The sections below summarise methods based on the categories on the website. The
 
 These summaries are based on the studies that are included in SGP Phase 2, and therefore are not intended as a complete review or recommendation of methods, but rather to give a sense of the data currently available. 
 
-**Commonly cited papers** are subjectively taken from the methods sections of published papers, where we see the same citation turning up frequently - they may well be limited/biased therefore, where we have just one or two papers with data of a particular type, or a large number of related papers from the same author. 
+**Commonly cited papers** are subjectively taken from the methods sections of published papers, where we see the same citation turning up frequently - we note these are based on frequency and do not represent any suggestion/endorsement of a specific methodological approach.
 
 Where SGP **Proxy Primers** are available, they are linked to the relevant section - these provide a detailed review of proxy use. 
 
-**Reference standards** for isotopic measurements refer to the standards currently associated with data in the SGP database, may not represent all standards commonly used in the broader field.
+**Reference standards** for isotopic measurements refer to the standards currently associated with data in the SGP database; note these may not represent all standards commonly used in the broader field.
 
 ***
 
@@ -106,13 +104,13 @@ In 2025, after the addition of “-carb” analytes (see Carbonate Proxies below
 
 Published **FeHR, FeHR/FeT and Fe-py/FeHR** are stored in the proxy table. On the website, the presented values are calculated based on the component parts in the first instance (e.g. highly-reactive iron FeHR = Fe-carb(seq) + Fe-ox(seq) + Fe-mag(seq) + Fe-py) and published values are used if components are not available.
 
-For **total iron** see Elements section below.
+For **total iron** see [Elements](https://github.com/ufarrell/sgp_phase2/wiki/C.-Analyses#elements) section below.
 
 Some studies have modified the SeqA method for Fe-carb extraction by time or temperature. In one case carbonate iron is defined based on the cold HCl method of Raiswell. Similarly, there is one modification of SeqB by time (6h instead of 2h).
 
 Note that Pyrite-iron, pyrite, total sulfur and pyrite-sulfur are sometimes ambiguously named in tables and/or not mentioned in the methods e.g. tables with “pyrite” or “py” in a header where the value is for “Fe-py”, or a column for sulfur but no discussion of method, such that it could be S-py by CRS, or S measured along with carbon/other elements. Sometimes, therefore, an assumption has been made based on circumstantial evidence.
 
-For discussion of **CAS** (carbonate-associated sulfate) methods see papers by Gill et al., and Wotte et al. 2012. Variations include repetition of the NaCl leach step, and the addition (or not) of bleach. In some cases CAS is determined stoichiometrically from the mass of the BaSO4 precipitate. In other cases SO4 is measured with ICP:MS or along with isotopes using EA-IRMS. S-org and S-SO4 values are mostly sourced from the USGS-NGDB database, with no associated methods.
+For discussion of **CAS** (carbonate-associated sulfate) methods see papers by Gill et al. 2008, and Wotte et al. 2012. Variations include repetition of the NaCl leach step, and the addition (or not) of bleach. In some cases CAS is determined stoichiometrically from the mass of the BaSO4 precipitate. In other cases SO4 is measured with ICP:MS or along with isotopes using EA-IRMS. S-org and S-SO4 values are mostly sourced from the USGS-NGDB database, with no associated methods.
 
 The **reference standard** for sulfur isotopes is Vienna-Cañon Diablo Troilite (VCDT).
 
@@ -161,15 +159,20 @@ Dr. Maya Gomes, Sulfur Isotopes: https://www.youtube.com/watch?v=5nbf9JtEVlU
 
 Total organic carbon (**TOC**) is most commonly determined by elemental analysis (EA, CS-EA, or CHNS-EA - most specify LECO) after removal of carbonate with an acid treatment (usually HCl). 
 
-In some cases the acid type is not specified, although HCl is most likely used - these cases are coded as "Decarb" only. A proportion of TOC is determined by EA, without any acid treatment - note that, in at least some of these cases, it is quite possible that an acid treatment was used but not specifically mentioned. If TOC is determined by difference (Total Carbon - Total Inorganic Carbon) no experimental step is included. 
+In some cases the acid type is not specified, although HCl is most likely used - these cases are coded as "Decarb" only. A proportion of TOC measurements were determined by EA, without any acid treatment - note that, in at least some of these cases, it is quite possible that an acid treatment was used but not specifically mentioned. In particular, this applies to a subset of USGS-CMIBS data which has the following method:
 
-Some external methods have not (yet) all been directly matched to SGP codes. In particular some CMIBS data comes with the following method descriptions:
-1. _"Total carbon, carbonate carbon and organic carbon by an unspecified detection method after combustion; acid digestion may precede combustion for all but total C and total S"_. These have the experimental method "CB" and no analytical method. 
-2.  _"Forms of carbon and forms of sulfur by infrared detection after combustion; acid digestion may precede combustion for all but total C and total S"_. This is almost certainly equivalent to the SGP method of CS-EA or EA. In SGP the combustion is considered an integral part of the CS-EA process, and not coded separately. For the moment, the CMIBS data has the experimental code "CB" and the analytical code "IR", but some of these may be merged in the future. (MERGE NOW?)
+ _"Forms of carbon and forms of sulfur by infrared detection after combustion; acid digestion may precede combustion for all but total C and total S"_. 
 
-Total Inorganic Carbon (TIC) is usually determined by difference (Total Carbon - Total Organic Carbon), by acid treatment and mass-loss/gravimetry (see also "Carbonate" in the next section), or by coulometry. Some TIC values have an acid experimental method "HCl(decarb)" and EA as the analytical method - this is for direct EA with an acidification module (rather than HCl(decarb) and mass loss/stoichiometry). (SHOULD I CHANGE THIS CODE? Ambiguous between the acid treatment to remove the carbonate and then mass-loss calculation?).
+This method is considered to be the equivalent to the SGP method of CS-EA. In SGP the combustion is considered an integral part of the CS-EA process, and not coded separately.
 
-Programmed pyrolysis data are most commonly using Rock Eval (Vinci Technologies), with some by HAWK (Wildcat Technologies) or Source Rock Analysis (Weatherford Labs TPH-TOC Workstation). A small minority of studies had no reported methods for programmed pyrolysis analytes, and Rock Eval was assumed based on circumstantial evidence.
+If TOC is determined by difference (Total Carbon - Total Inorganic Carbon) no experimental step is included. 
+
+Some CMIBS data comes with the following method description:
+_"Total carbon, carbonate carbon and organic carbon by an unspecified detection method after combustion; acid digestion may precede combustion for all but total C and total S"_. These have the experimental method "CB" and no analytical method. 
+
+Total Inorganic Carbon (TIC) is usually determined by difference (Total Carbon - Total Organic Carbon), by acid treatment and mass-loss/gravimetry (see also "Carbonate" in the next section), or by coulometry. Some TIC values have an acid experimental method "HCl(decarb)" and EA as the analytical method - note this is for direct EA with an acidification module (rather than HCl(decarb) and mass loss/stoichiometry).
+
+Programmed pyrolysis data are most commonly analyzed using Rock Eval (Vinci Technologies), with some by HAWK (Wildcat Technologies) or Source Rock Analysis (Weatherford Labs TPH-TOC Workstation). A small minority of studies had no reported methods for programmed pyrolysis analytes, and Rock Eval was assumed based on circumstantial evidence (including factors such as the location of the analysis and the age of the study - Rock Eval being more likely for older studies).
 
 The **reference standard** for carbon isotopes is Vienna Pee Dee Belemnite (VPDB).
 
@@ -177,27 +180,29 @@ The **reference standard** for carbon isotopes is Vienna Pee Dee Belemnite (VPDB
 
 Dr. Alex Zumberge, Programmed Pyrolysis (Rock Eval) https://www.youtube.com/watch?v=7yz0gi-rXL4
 
-|analyte(s)|count_res|code |translation                     |ana_method(s)                                                      |
-|------------|---------|----------------|-------------------------------------------|-----------------------------------------------------------------|
-|TOC         |26877    |NULL            |NULL                                       |COUL, CS-EA, EA, EA-CF-IRMS, EA-IRMS, HAWK, N/A, REP, SRA, TC-TIC|
-|TOC         |16271    |HCl(decarb)     |Decarbonated with HCl                      |CHNS-EA, CS-EA, EA, EA-CF-IRMS, EA-IRMS, IR, IRMS, N/A           |
-|TOC         |3039     |Decarb          |Decarbonated (no details provided)        |CS-EA, EA-CF-IRMS, EA-IRMS, REP                                  |
-|TOC         |1894     |CB              |Combustion/ashing                          |CHNS-EA, COUL, IR, N/A, TC                                       |
-|TOC         |701      |WO_H2SO4        |Wet oxidation with H2SO4 (CMIBS method)    |GRAV                                                             |
-|TOC         |202      |HCl(decarb)_MA2b|Decarbonated with HCl, HCl/HF              |EA                                                               |
-|TOC         |130      |500deg          |Heated to 500degC                          |LOI                                                              |
-|TOC         |128      |Acid_CB         |Acidified before Dumas combustion technique|VD                                                               |
-|TOC         |70       |H2SO3           |Sulfurous acid                             |EA-CF-IRMS                                                       |                                                         |
-|TOC         |26       |MA3             |HNO3/HCl/HF                                |CS-EA                                                            |
-|TOC         |12       |Digest          |Unspecified digestion (CMIBS method)       |ICP:MS                                                           |
-|TIC         |13208    |NULL            |NULL                                       |COUL, CS-EA, EA, EA-IRMS, HAWK, N/A, TC-TOC, TTR, VOL            |
-|TIC         |1521     |HCl(decarb)     |Decarbonated with HCl                      |CS-EA, IR, ML                                                    |
-|TIC         |726      |H3PO4           |Phosphoric acid                            |CS-EA, EA, IRMS                                                  |
-|TIC         |360      |Decarb          |Decarbonated (no details provided)        |COUL, EA, ML                                                     |
-|TIC         |313      |HClO4           |Perchloric acid                            |COUL, COUL_TT                                                    |
-|TIC         |115      |CB              |Combustion/ashing                          |EA, IR, N/A                                                                                                             |
-|C           |13696    |CB              |Combustion/ashing                          |CHNS-EA, COUL, CS-EA, IR, N/A, TC                                |
-|C           |11001    |NULL            |NULL                                       |CS-EA, EA, EA-IRMS, GRAV, GRAV_FLUX, IR, N/A, REP                |
+Dr. Selva Marroquin, Carbon isotopes and chemostratigraphy https://www.youtube.com/watch?v=xXdYWXP6hxU
+
+|analyte(s)|count_res|code            |translation                                           |ana_method(s)                                                    |
+|----------|---------|----------------|------------------------------------------------------|-----------------------------------------------------------------|
+|TOC       |28601    |NULL            |NULL                                                  |COUL, CS-EA, EA, EA-CF-IRMS, EA-IRMS, HAWK, N/A, REP, SRA, TC-TIC|
+|TOC       |16951    |HCl(decarb)     |Decarbonated with HCl                                 |CHNS-EA, CS-EA, EA, EA-CF-IRMS, EA-IRMS, IR, IRMS, N/A           |
+|TOC       |3039     |Decarb          |Decarbonated (no details provided, likely HCl or AcOH)|CS-EA, EA-CF-IRMS, EA-IRMS, REP                                  |
+|TOC       |701      |WO_H2SO4        |Wet oxidation with H2SO4 (CMIBS method)               |GRAV                                                             |
+|TOC       |383      |CB              |Combustion/ashing                                     |CHNS-EA, COUL, N/A, TC                                           |
+|TOC       |202      |HCl(decarb)_MA2b|Decarbonated with HCl, HCl/HF                         |EA                                                               |
+|TOC       |130      |500deg          |Heated to 500degC                                     |LOI                                                              |
+|TOC       |128      |Acid_CB         |Acidified before Dumas combustion technique           |VD                                                               |
+|TOC       |70       |H2SO3           |Sulfurous acid                                        |EA-CF-IRMS                                                       |
+|TOC       |26       |MA3             |HNO3/HCl/HF                                           |CS-EA                                                            |
+|TOC       |12       |Digest          |Unspecified digestion (CMIBS method)                  |ICP:MS                                                           |
+|TIC     |13574    |NULL            |NULL                                                  |COUL, CS-EA, EA, EA-IRMS, HAWK, N/A, TC-TOC, TTR, VOL            |
+|TIC     |1521     |HCl(decarb)     |Decarbonated with HCl                                 |CS-EA, IR, ML                                                    |
+|TIC     |726      |H3PO4           |Phosphoric acid                                       |CS-EA, EA, IRMS                                                  |
+|TIC     |360      |Decarb          |Decarbonated (no details provided, likely HCl or AcOH)|COUL, CS-EA, EA, ML                                              |
+|TIC     |313      |HClO4           |Perchloric acid                                       |COUL, COUL_TT                                                    |
+|TIC     |97       |CB              |Combustion/ashing                                     |EA, N/A                                                          |
+|C           |12669    |NULL            |NULL                                       |CS-EA, EA, EA-IRMS, GRAV, GRAV_FLUX, IR, N/A, REP                |
+|C           |12420    |CB              |Combustion/ashing                          |CHNS-EA, COUL, CS-EA, IR, N/A, TC                                |
 |C           |6        |Digest          |Unspecified digestion (CMIBS method)       |WC                                                               |
 |**Organic carbon isotopes**|||||
 |DELTA_C13_ORG|10204|HCl(decarb)     |Decarbonated with HCl              |CF-IRMS, EA-CF-IRMS, EA-IRMS, IRMS|
@@ -207,14 +212,14 @@ Dr. Alex Zumberge, Programmed Pyrolysis (Rock Eval) https://www.youtube.com/watc
 |DELTA_C13_ORG|104 |MA2b            |HCl/HF                             |EA-IRMS                       |
 |DELTA_C13_ORG|79  |H2SO3           |Sulfurous acid                     |EA-CF-IRMS                    |
 |**Rock Eval Pyrolysis/HAWK/Source Rock Analysis**|    |                |                                   |                              |
-|S1, S2, S3, Tmax  |25599|NULL            |NULL                               |HAWK, REP, SRA, N/A                |
+|S1, S2, S3, Tmax  |26029|NULL            |NULL                               |HAWK, REP, SRA, N/A                |
 |S1, S2, S3, Tmax           |7875|Decarb          |Decarbonated (no details provided) |REP                           |
 
 ***
 
 ### Carbonate proxies
 
-In Phase2, new analytes with the subscript "_carb" were added to accommodate carbonate data from a light acid leach, specifically targeting metals in the carbonate crystal lattice. These analyses usually involve a single-acid leach of various strengths. Some protocols used a relatively strong acid (e.g., a 6N HCl) which may leach elements from clay or detrital minerals compared to a lighter leach, but that are philosophically targeting the carbonate fraction. The acid strength is key part of the experimental code in this instance (by contrast, see Elements, where strong acids are assumed).
+In Phase 2, new analytes with the subscript "_carb" were added to accommodate carbonate data from a light acid leach, specifically targeting metals in the carbonate crystal lattice. These analyses usually involve a single-acid leach of various strengths. Some protocols used a relatively strong acid (e.g., a 6N HCl) which may leach elements from clay or detrital minerals compared to a lighter leach, but that are philosophically targeting the carbonate fraction. The acid strength is a key part of the experimental code in this instance (by contrast, see [Elements](https://github.com/ufarrell/sgp_phase2/wiki/C.-Analyses#elements), where strong acids are assumed).
 
 **Carbonate** is sometimes short-handed as 'CaCO3' in data tables, even where methods used clearly could be extracting other carbonate types (iron carbonate, dolomite etc.). On the SGP website these are all presented as 'Carbonate'.
 
@@ -222,12 +227,45 @@ Outliers include 1) 'CaCO3' with a four-acid digest - CMIBS data, results from L
 
 The overwhelming majority of carbonate-carbon and oxygen isotopes are determined by IRMS with an associated carbonate preparation device (e.g. Kiel III, Gasbench, NuCarb etc.) using phosphoric acid (H3PO4).
 
-The reference standard for carbonate-carbon and -oxygen isotopes is Vienna Pee Dee Belemnite (VPDB).
+The **reference standard** for carbonate-carbon and -oxygen isotopes is Vienna Pee Dee Belemnite (VPDB).
+
+#### Cerium anomalies
+
+**Commonly cited method papers**
+
+* Bau and Dulski, 1996 https://doi.org/10.1016/0301-9268(95)00087-9 ([Ce/Ce* = 2Ce/(La+Pr)])
+* Shields and Stille 2001 https://doi.org/10.1016/S0009-2541(00)00362-4 ([Ce/Ce* = 3Ce/(2La+Nd)])
+* Lawrence et al. 2006 https://doi.org/10.1007/s10498-005-4471-8 [Ce/Ce* = Ce/(Pr/Nd^2)]
+
+* See Barrat et al. 2023 https://doi.org/10.1016/j.chemgeo.2022.121202 for discussion.
+
+Cerium anomalies are reported in SGP as published and currently do not distinguish between calculation methods (i.e., whether and how Ce is compared to La, Pr, and Nd). 
+
+From Dr. Rosalie Tostevin (pers. comm. 2024) "there are two common approaches in circulation: linear and geometric. Older papers, but some newer ones too, compare the concentration of Ce to its immediate neighbours, La and Pr [Ce/Ce* = 2Ce/(La+Pr)]. Because seawater has a positive La anomaly, this can result in a false negative Ce anomaly. To correct for this, these papers then cross plot Ce/Ce* against Pr anomalies to distinguish true Ce anomalies [Pr/Pr* = 2Pr/(Ce + Sm)]. Other papers calculate the Ce anomaly using the geometric formula [Ce/Ce* = Ce/(Pr/Nd^2)], which avoids comparison with La. [...] Note: all concentrations referred to in formulas above are PAAS-normalised. 
+
+Of 24 studies in SGP with Ce/Ce* values
+* 15 use the geometric formula [Ce/Ce* = Ce/(Pr/Nd^2)]
+* 5 use the linear formula [Ce/Ce* = 2Ce/(La+Pr)]
+* 1 uses the liner formula [Ce/Ce* = 3Ce/(2La+Nd)] 
+* 3 are unknown.
+Lu et al. (2010) and Wei et al. (2019).
 
 **Proxy Primer**
 
-* Dr. Zunli Lu, I/Ca ratios https://www.youtube.com/watch?v=wkHys_KG91A
-* Dr. Rosalie Tostevin, Cerium anomalies https://www.youtube.com/watch?v=TQ8lkd_w1qI
+Dr. Rosalie Tostevin, Cerium anomalies https://www.youtube.com/watch?v=TQ8lkd_w1qI
+
+#### I/Ca and I/[Ca+Mg]
+
+**Commonly cited method papers**
+
+* Lu et al. 2010 https://doi.org/10.1130/G31145.1
+* Zhou et al. 2015 http://dx.doi.org/10.1002/2014PA002741
+* Lu et al. 2017 https://doi.org/10.7185/geochemlet.1746
+* Wei et al. 2019 https://doi.org/10.1016/j.precamres.2019.01.007
+
+**Proxy Primer**
+
+Dr. Zunli Lu, I/Ca ratios https://www.youtube.com/watch?v=wkHys_KG91A
 
 
 |analyte(s)   |count_res|code            |translation                        |ana_method(s)                 |
@@ -274,14 +312,14 @@ The reference standard for carbonate-carbon and -oxygen isotopes is Vienna Pee D
 
 **Commonly cited method papers**
 
-* Ruttenberg 1992: https://doi.org/10.4319/lo.1992.37.7.1460
+* Ruttenberg 1992 https://doi.org/10.4319/lo.1992.37.7.1460
 * Thompson et al. 2019 https://doi.org/10.1016/j.chemgeo.2019.07.003
 
 **Notes**
 
 See the papers above for detailed discussion and figures illustrating methodological steps for SEDEX ("Sedimentary Extraction"). 
 
-For **total phosphorus** see Elements section below.
+For **total phosphorus** see [Elements](https://github.com/ufarrell/sgp_phase2/wiki/C.-Analyses#elements) section below.
 
 In SGP we have no code for the first SEDEX step, which is for modern sediments.
 
