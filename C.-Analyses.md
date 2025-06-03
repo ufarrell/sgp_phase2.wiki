@@ -491,14 +491,12 @@ The **reference standard** for cadmium isotopes is NIST SRM 3108.
 
 One approach to purification for chromium isotopes is a “three-step” procedure, although depending on the details, separation goals are slightly different.  
  
-Anion exchange with AG1-X8 resin
+1. Anion exchange with AG1-X8 resin
 * removal of Fe from the samples (Bauer et al. 2021 (Copenhagen)) 
-
-Anion exchange (sometimes microcolumns are specified) with AG1-X8 resin
+2. Anion exchange (sometimes microcolumns are specified) with AG1-X8 resin
 * V and Ti removed (Bauer et al. 2021 (Copenhagen))
 * Traces of Fe removed/remove all remaining Fe (Bauer et al. 2021 (Yale), Mänd et al. 2022 (Yale))
-
-Cation exchange with AG50W-X8 resin
+3. Cation exchange with AG50W-X8 resin
 * Cr separated from major matrix elements such as Ca, Mg, Mn and Al as well as residual Fe  (Bauer et al. 2021 (Copenhagen))
 * to ensure complete Ti and Cr separation/to remove Ti (Bauer et al. 2021 (Yale), Mänd et al. 2022 (Yale))
 
