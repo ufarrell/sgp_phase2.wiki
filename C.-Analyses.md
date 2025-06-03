@@ -233,10 +233,9 @@ The **reference standard** for carbonate-carbon and -oxygen isotopes is Vienna P
 
 **Commonly cited method papers**
 
-* Bau and Dulski, 1996 https://doi.org/10.1016/0301-9268(95)00087-9 ([Ce/Ce* = 2Ce/(La+Pr)])
+* Bau and Dulski, 1996 https://doi.org/10.1016/0301-9268(95)00087-9([Ce/Ce* = 2Ce/(La+Pr)])
 * Shields and Stille 2001 https://doi.org/10.1016/S0009-2541(00)00362-4 ([Ce/Ce* = 3Ce/(2La+Nd)])
 * Lawrence et al. 2006 https://doi.org/10.1007/s10498-005-4471-8 [Ce/Ce* = Ce/(Pr/Nd^2)]
-
 * See Barrat et al. 2023 https://doi.org/10.1016/j.chemgeo.2022.121202 for discussion.
 
 Cerium anomalies are reported in SGP as published and currently do not distinguish between calculation methods (i.e., whether and how Ce is compared to La, Pr, and Nd). 
