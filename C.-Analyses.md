@@ -1052,3 +1052,11 @@ LOI also has the analytical code "LOI", the experimental code is used to give a 
 **CIA**
 
 CIA is the Chemical Index of Alteration, generally defined as follows (using Li et al. 2021 as example): "CIA is equal to [Al2O3/(Al2O3 + CaO* + Na2O + K2O)] × 100, where all oxide values are molar quantities, and CaO* represents CaO content in silicate minerals only (Nesbitt and Young, 1984), therefore, the CaO contents of carbonate and phosphate must be deducted from total CaO." Note there are differences in how this is accomplished; see original publications for any variations on the method.
+
+
+***
+
+Miscellaneous useful references: 
+
+Balaram, V., & Subramanyam, K. S. V. (2022). Sample preparation for geochemical analysis: Strategies and significance. Advances in Sample Preparation, 1, 100010. https://doi.org/10.1016/j.sampre.2022.100010
+
