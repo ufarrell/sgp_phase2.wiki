@@ -57,7 +57,7 @@ FSP = Ferrozine Spectrophotometry, NAA includes NAA, INAA and DNAA, Pyrol. inclu
 
 ## Preparation Methods
 
-![](https://github.com/ufarrell/sgp_phase2/blob/0a90b77f34cd4e4fdeab19366b8ec636d9f906ab/wiki_figs/phase2_prep_material.jpg)
+![](https://github.com/ufarrell/sgp_phase2/blob/fb63435d4aaa86c390e8b552655c2f99f639a642/wiki_figs/phase2_prep_material.jpg)
 
  
 ## Experimental Methods
