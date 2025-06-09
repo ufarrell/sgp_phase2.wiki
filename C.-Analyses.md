@@ -60,7 +60,7 @@ FSP = Ferrozine Spectrophotometry, NAA includes NAA, INAA and DNAA, Pyrol. inclu
 The first step in most geochemical analyses is to crush and powder the rock. This is usually accomplished in several stages: 
 * Initial reduction into small pieces using a rock saw or hammer. This step often specifically includes the removal of weathered surfaces. 
 * Further reduction in size (in some cases) using e.g. a jaw crusher. 
-* Ground to a powder using a mill/shatterbox, or by hand with a mortar and pestle. 
+* Ground to a powder using a either a mill/shatterbox, or by hand with a mortar and pestle. 
 
 In some studies a microdrill is used in order to target specific mineral phases, or avoid areas of alteration. In rare cases no crushing is required e.g. XRF on a polished rock surface.
 
