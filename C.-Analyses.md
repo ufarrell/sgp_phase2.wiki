@@ -68,7 +68,7 @@ The material used in this process can impact the geochemical measurements. In th
 
 Note that sometimes pieces of the same hand sample are crushed in different ways, and therefore one sample can be associated with multiple preparation types. Samples with a long history associated with multiple studies can be difficult to trace - therefore some samples may be associated with a preparation type for some analyses and have no preparation type for others, if it was not clear whether the same powder was used.
 
-The following diagram summarizes the proportion of results in the database grouped by material, the full dictionary can be found [here](https://github.com/ufarrell/sgp_phase2/blob/9476a8849972c35ea298a792f7304ed2b759c522/wiki_docs/phase2_prep_method.csv). 
+The following diagram summarizes the proportion of results in the database grouped by material, the full dictionary can be found [here](https://github.com/ufarrell/sgp_phase2/blob/a90fe0d7cf310980a7823cc488396d248f1c9667/wiki_docs/phase2_prep_method.csv). 
 
 ![](https://github.com/ufarrell/sgp_phase2/blob/25fbd5a6d98483a744fe8a11d08a5b4326a43761/wiki_figs/phase2_prep_material.jpg)
 
