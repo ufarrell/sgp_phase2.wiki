@@ -64,7 +64,7 @@ The first step in most geochemical analyses is to crush and powder the rock. Thi
 
 In some studies a microdrill is used in order to target specific mineral phases, or avoid areas of alteration. In rare cases no crushing is required e.g. XRF on a polished rock surface.
 
-The material used in this process can impact the geochemical measurements. In the SGP database it is usually the final grinding step that is recorded (e.g. Alumina (ceramic) ball mill) unless the material used in the earlier steps is specifically mentioned (e.g. steel jaw crusher). In the case of steel, note that it is most often 'hardened' steel of some kind that is used. The exact material is sometimes specified (e.g. chrome, carbon), but most are lumped together simply as steel. 
+The material used in this process can impact the geochemical measurements. In the SGP database it is usually the final grinding step that is recorded (e.g. Alumina (ceramic) ball mill). In the case of steel, note that it is most often 'hardened' steel of some kind that is used. The exact material is sometimes specified (e.g. chrome, carbon), but most are lumped together simply as steel. 
 
 Note that sometimes pieces of the same hand sample are crushed in different ways, and therefore one sample can be associated with multiple preparation types. Samples with a long history associated with multiple studies can be difficult to trace - therefore some samples may be associated with a preparation type for some analyses and have no preparation type for others, if it was not clear whether the same powder was used.
 
