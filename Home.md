@@ -2,13 +2,13 @@
 
 Phase 2 of the Sedimentary Geochemistry and Paleoenvironments Project (SGP) data collection ended in February 2025. A static version of the database was archived, and made available to collaborators through the [SGP search website](http://sgp-search.io/).
 
-The Phase 2 SGP data freeze includes **126005** samples with **4132760** publicly available results.
+The Phase 2 SGP data freeze includes **126006** samples with **4132760** publicly available results.
 
 Breakdown of total samples in the SGP database at the end of Phase 2 is as follows: 
-* 129819 samples total.
-* 126005 samples are publicly available in the Phase 2 data freeze: a subset has been hidden in keeping with [CARE](https://www.gida-global.org/care) (Collective benefit, Authority to control, Responsibility, and Ethics) principles.
-* 121046 of publicly available samples have data (4222523 results total): some samples are entered into the database but not yet linked to data.
-* 120516 samples have data from analytes that are visible on the website (4132760 results total): some unusual/less useful analytes have data stored in the database, but not presented on the website.
+* 129820 samples total.
+* 126006 samples are publicly available in the Phase 2 data freeze: a subset has been hidden in keeping with [CARE](https://www.gida-global.org/care) (Collective benefit, Authority to control, Responsibility, and Ethics) principles.
+* 121047 of publicly available samples have data (4222468 results total): some samples are entered into the database but not yet linked to data.
+* 120499 samples have data from analytes that are visible on the website (4132705 results total): some unusual/less useful analytes have data stored in the database, but not presented on the website.
 
 The [SGP database](https://github.com/ufarrell/sgp_phase2/wiki/A.-Database-description) design was inspired by several existing data models in the geological and natural history museum communities. Tables and relationships for analytical geochemistry are from the British Geological Survey (BGS) geochemistry data model, with minor modifications (Watson et al. 2014). Tables for geological, geographical and sample details are modeled on established collection management databases [Specify6](https://www.specifysoftware.org) and [Arctos](https://arctosdb.org/), in addition to the [Observations Data Model 2](https://github.com/ODM2/ODM2), an information model for earth observations. See [A. Database description](https://github.com/ufarrell/sgp_phase2/wiki/A.-Database-description) for more details.
 
@@ -24,7 +24,7 @@ There are six primary sources of data:
 Samples are linked to a data sources through batches of data. The same sample can in theory be linked to multiple data sources - so far this is the case for just two USGS standards: SGR-1 and SDO-1.
 
 ## Geography
-**19734** sites from **84** countries/oceans (for 126005 public samples)
+**19734** sites from **84** countries/oceans (for 126006 public samples)
 
 **Map of all sites by data source**
 ![](https://github.com/ufarrell/sgp_phase2/blob/121955e97fcff184939c686de36be76036f72dba/wiki_figs/phase2_map_all_sources.png)
@@ -42,7 +42,7 @@ The majority of sites are outcrop sites. However, core sites tend to have larger
 **Samples through time, by data source** (age based on interpreted age in Ma)
 ![](https://github.com/ufarrell/sgp_phase2/blob/c8aea11e5075360f90d032b95a53b79c74561d00/wiki_figs/phase2_by_age.png)
 
-(114687 samples - 126005 public samples, 11318 have no interpreted age - though note 4654 of those samples are associated with a geological age of some level, see table below)
+(114687 samples - of 126006 public samples, 11318 have no interpreted age - though note 4654 of those samples are associated with a geological age of some level, see table below)
 
 **Count samples** based on interpreted age in Ma firstly, and geological age bin where interpreted age is not available.
 |geol age           |all   |sgp  |usgs-ngdb|usgs-cmibs|ozchem|ags |dm-sed|
@@ -51,7 +51,7 @@ The majority of sites are outcrop sites. However, core sites tend to have larger
 |Mesozoic           |23011 |4174 |9683     |2558      |6     |2895|2783  |
 |Paleozoic          |46488 |17257|17069    |6299      |456   |1015|2679  |
 |Phanerozoic (indet)|2     |2    |0        |0         |0     |0   |0     |
-|Neoproterozoic     |14388 |12587|85       |349       |366   |0   |778   |
+|Neoproterozoic     |14389 |12588|85       |349       |366   |0   |778   |
 |Mesoproterozoic    |7221  |4460 |1170     |482       |157   |0   |201   |
 |Paleoproterozoic   |8050  |4208 |149      |515       |2996  |0   |119   |
 |Proterozoic (indet)|233   |0    |0        |159       |74    |0   |0     |
@@ -61,8 +61,8 @@ The majority of sites are outcrop sites. However, core sites tend to have larger
 |Eoarchean          |20    |0    |0        |20        |0     |0   |0     |
 |Archean (indet)    |461   |0    |0        |461       |0     |0   |0     |
 |NULL               |6664  |3633 |0        |204       |1495  |273 |0     |
-|                   |126005|48153|42585    |12276     |5813  |4192|8029  |
-
+|                   |126006|48154|42585    |12276     |5813  |4192|8029  |
+(note that samples are associated with data sources through batches of data, and therefore the totals for each data source will be less than the total for "all", which includes all samples in the database with or without data at present).
 
 ## Lithology
 
