@@ -61,7 +61,8 @@ The majority of sites are outcrop sites. However, core sites tend to have larger
 |Eoarchean          |20    |0    |0        |20        |0     |0   |0     |
 |Archean (indet)    |461   |0    |0        |461       |0     |0   |0     |
 |NULL               |6664  |3633 |0        |204       |1495  |273 |0     |
-|                   |126006|48154|42585    |12276     |5813  |4192|8029  |
+|TOTAL                  |126006|48154|42585    |12276     |5813  |4192|8029  |
+
 (note that samples are associated with data sources through batches of data, and therefore the totals for each data source will be less than the total for "all", which includes all samples in the database with or without data at present).
 
 ## Lithology
