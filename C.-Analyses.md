@@ -57,7 +57,7 @@ FSP = Ferrozine Spectrophotometry, NAA includes NAA, INAA and DNAA, Pyrol. inclu
 
 ## Preparation Methods
 
-The first stage in most geochemical analyses is to crush and powder the rock. This is usually accomplished in several stages: 
+The first step in most geochemical analyses is to crush and powder the rock. This is usually accomplished in several stages: 
 * Initial reduction into small pieces using a rock saw or hammer. This step often specifically includes the removal of weathered surfaces. 
 * Further reduction in size (in some cases) using e.g. a jaw crusher. 
 * Ground to a powder using a mill/shatterbox, or by hand with a mortar and pestle. 
