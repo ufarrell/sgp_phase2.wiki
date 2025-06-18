@@ -250,7 +250,7 @@ The **reference standard** for carbonate-carbon and -oxygen isotopes is Vienna P
 
 **Commonly cited method papers**
 
-* Bau and Dulski, 1996 https://doi.org/10.1016/0301-9268(95)00087-9([Ce/Ce* = 2Ce/(La+Pr)])
+* Bau and Dulski, 1996 https://doi.org/10.1016/0301-9268(95)00087-9 ([Ce/Ce* = 2Ce/(La+Pr)])
 * Shields and Stille 2001 https://doi.org/10.1016/S0009-2541(00)00362-4 ([Ce/Ce* = 3Ce/(2La+Nd)])
 * Lawrence et al. 2006 https://doi.org/10.1007/s10498-005-4471-8 [Ce/Ce* = Ce/(Pr/Nd^2)]
 * See Barrat et al. 2023 https://doi.org/10.1016/j.chemgeo.2022.121202 for discussion.
@@ -262,7 +262,7 @@ From Dr. Rosalie Tostevin (pers. comm. 2024) "there are two common approaches in
 Of 24 studies in SGP with Ce/Ce* values
 * 15 use the geometric formula [Ce/Ce* = Ce/(Pr/Nd^2)]
 * 5 use the linear formula [Ce/Ce* = 2Ce/(La+Pr)]
-* 1 uses the liner formula [Ce/Ce* = 3Ce/(2La+Nd)] 
+* 1 uses the linear formula [Ce/Ce* = 3Ce/(2La+Nd)] 
 * 3 are unknown.
 
 **Proxy Primer**
