@@ -1075,17 +1075,17 @@ Abundance can only be empty (NULL) if a value is explicitly recorded as above or
 
 Values above detection are rare (0.3% of the total). Below detection values are more common (19.5% of the total). A large proportion of these come from the USGS-NGDB dataset. A summary of count and percent above and below detection for all data sources is presented below, and tables with detailed counts by analyte are linked at the bottom.
 
-|data_source_id|data_source|total_count|count_below_detection|count_above_detection|count_within_detection|percent_below_detection|percent_above_detection|percent_within_detection|
-|--------------|-----------|-----------|---------------------|---------------------|----------------------|-----------------------|-----------------------|------------------------|
-|1             |SGP        |1325524    |51548                |630                  |1273346               |3.89                   |0.05                   |96.06                   |
-|2             |NGDB       |1616032    |692288               |13276                |910468                |42.84                  |0.82                   |56.34                   |
-|3             |CMIBS      |384000     |15753                |0                    |368247                |4.1                    |0                      |95.9                    |
-|4             |OZCHEM     |262417     |27668                |0                    |234749                |10.54                  |0                      |89.46                   |
-|5             |AGS        |332226     |20346                |70                   |311810                |6.12                   |0.02                   |93.85                   |
-|6             |DM-SED     |212506     |0                    |0                    |212506                |0                      |0                      |100                     |
-|              |ALL        |4132705    |807603               |13976                |3311126               |19.54                  |0.34                   |80.12                   |
+|data_source|percent_below_detection|percent_above_detection|percent_within_detection|
+|-----------|-----------------------|-----------------------|------------------------|
+|SGP        |3.89                   |0.05                   |96.06                   |
+|NGDB       |42.84                  |0.82                   |56.34                   |
+|CMIBS      |4.1                    |0                      |95.9                    |
+|OZCHEM     |10.54                  |0                      |89.46                   |
+|AGS        |6.12                   |0.02                   |93.85                   |
+|DM-SED     |0                      |0                      |100                     |
+|ALL        |19.54                  |0.34                   |80.12                   |
 
-Counts and percentages by analyte
+**Counts/percentages below and above detection by analyte**
 
 * [SGP](https://github.com/ufarrell/sgp_phase2/blob/59f70e68deca1cf5d85ce5d0d6a46c0dd03c59e6/wiki_docs/count_above_below_detection_sgp_byanalyte.csv)
 * [NGDB](https://github.com/ufarrell/sgp_phase2/blob/59f70e68deca1cf5d85ce5d0d6a46c0dd03c59e6/wiki_docs/count_above_below_detection_ngdb_byanalyte.csv)
@@ -1094,7 +1094,4 @@ Counts and percentages by analyte
 * [AGS](https://github.com/ufarrell/sgp_phase2/blob/59f70e68deca1cf5d85ce5d0d6a46c0dd03c59e6/wiki_docs/count_above_below_detection_ags_byanalyte.csv)
 * [DM-SED](https://github.com/ufarrell/sgp_phase2/blob/59f70e68deca1cf5d85ce5d0d6a46c0dd03c59e6/wiki_docs/count_above_below_detection_dmsed_byanalyte.csv)
 
-Miscellaneous useful references: 
-
-Balaram, V., & Subramanyam, K. S. V. (2022). Sample preparation for geochemical analysis: Strategies and significance. Advances in Sample Preparation, 1, 100010. https://doi.org/10.1016/j.sampre.2022.100010
 
