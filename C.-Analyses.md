@@ -1085,12 +1085,14 @@ Values above detection are rare (0.3% of the total). Below detection values are 
 |6             |DM-SED     |212506     |0                    |0                    |212506                |0                      |0                      |100                     |
 |              |ALL        |4132705    |807603               |13976                |3311126               |19.54                  |0.34                   |80.12                   |
 
-[SGP](https://github.com/ufarrell/sgp_phase2/blob/59f70e68deca1cf5d85ce5d0d6a46c0dd03c59e6/wiki_docs/count_above_below_detection_sgp_byanalyte.csv)
-[NGDB](https://github.com/ufarrell/sgp_phase2/blob/59f70e68deca1cf5d85ce5d0d6a46c0dd03c59e6/wiki_docs/count_above_below_detection_ngdb_byanalyte.csv)
-[CMIBS](https://github.com/ufarrell/sgp_phase2/blob/59f70e68deca1cf5d85ce5d0d6a46c0dd03c59e6/wiki_docs/count_above_below_detection_cmibs_byanalyte.csv)
-[OZCHEM](https://github.com/ufarrell/sgp_phase2/blob/59f70e68deca1cf5d85ce5d0d6a46c0dd03c59e6/wiki_docs/count_above_below_detection_ozchem_byanalyte.csv)
-[AGS](https://github.com/ufarrell/sgp_phase2/blob/59f70e68deca1cf5d85ce5d0d6a46c0dd03c59e6/wiki_docs/count_above_below_detection_ags_byanalyte.csv)
-[DM-SED](https://github.com/ufarrell/sgp_phase2/blob/59f70e68deca1cf5d85ce5d0d6a46c0dd03c59e6/wiki_docs/count_above_below_detection_dmsed_byanalyte.csv)
+Counts and percentages by analyte
+
+* [SGP](https://github.com/ufarrell/sgp_phase2/blob/59f70e68deca1cf5d85ce5d0d6a46c0dd03c59e6/wiki_docs/count_above_below_detection_sgp_byanalyte.csv)
+* [NGDB](https://github.com/ufarrell/sgp_phase2/blob/59f70e68deca1cf5d85ce5d0d6a46c0dd03c59e6/wiki_docs/count_above_below_detection_ngdb_byanalyte.csv)
+* [CMIBS](https://github.com/ufarrell/sgp_phase2/blob/59f70e68deca1cf5d85ce5d0d6a46c0dd03c59e6/wiki_docs/count_above_below_detection_cmibs_byanalyte.csv)
+* [OZCHEM](https://github.com/ufarrell/sgp_phase2/blob/59f70e68deca1cf5d85ce5d0d6a46c0dd03c59e6/wiki_docs/count_above_below_detection_ozchem_byanalyte.csv)
+* [AGS](https://github.com/ufarrell/sgp_phase2/blob/59f70e68deca1cf5d85ce5d0d6a46c0dd03c59e6/wiki_docs/count_above_below_detection_ags_byanalyte.csv)
+* [DM-SED](https://github.com/ufarrell/sgp_phase2/blob/59f70e68deca1cf5d85ce5d0d6a46c0dd03c59e6/wiki_docs/count_above_below_detection_dmsed_byanalyte.csv)
 
 Miscellaneous useful references: 
 
