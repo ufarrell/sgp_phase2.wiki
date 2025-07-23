@@ -1071,9 +1071,11 @@ CIA is the Chemical Index of Alteration, generally defined as follows (using Li 
 
 ## Above/Below Detection
 
-Abundance can only be empty (NULL) if a value is explicitly recorded as above or below detection. Where possible the detection limits are also stored. Note that since the Simple and Detailed searches will average results, measurements above or below detection limits will also be removed, as they cannot be averaged. This is important for studies of analytes whose abundances are near detection limits for common geochemical methodologies—in the case of low-abundance elements, most analyses (i.e., below detection) will be removed, and only anomalously ‘high’ analyses will be returned. 
+Abundance can only be empty (NULL) if a value is explicitly recorded as above or below detection. Detection limits are also stored, if the information is available. 
 
-Values above detection are rare (0.3% of the total). Below detection values are more common (19.5% of the total). A large proportion of these come from the USGS-NGDB dataset. A summary of percent of total results above and below detection for each data source is presented below, and tables with detailed counts/percents by analyte are linked at the bottom.
+Note that Simple and Detailed searches on the website will average results. Measurements above or below detection limits will therefore be removed, as they cannot be averaged. This is important for studies of analytes whose abundances are near detection limits for common geochemical methodologies—in the case of low-abundance elements, most analyses (i.e., below detection) will be removed, and only anomalously ‘high’ analyses will be returned. 
+
+In the Values above detection are rare (0.3% of the total). Below detection values are more common (19.5% of the total). A large proportion of these come from the USGS-NGDB dataset. A summary of percent of total results above and below detection for each data source is presented below, and tables with detailed counts/percents by analyte are linked at the bottom.
 
 |data_source|percent_below_detection|percent_above_detection|percent_within_detection|
 |-----------|-----------------------|-----------------------|------------------------|
