@@ -1078,8 +1078,8 @@ Values above detection are rare (0.3% of the total). Below detection values are 
 |data_source|percent_below_detection|percent_above_detection|percent_within_detection|
 |-----------|-----------------------|-----------------------|------------------------|
 |SGP        |3.89                   |0.05                   |96.06                   |
-|NGDB       |42.84                  |0.82                   |56.34                   |
-|CMIBS      |4.1                    |0                      |95.9                    |
+|USGS-NGDB       |42.84                  |0.82                   |56.34                   |
+|USGS-CMIBS      |4.1                    |0                      |95.9                    |
 |OZCHEM     |10.54                  |0                      |89.46                   |
 |AGS        |6.12                   |0.02                   |93.85                   |
 |DM-SED     |0                      |0                      |100                     |
