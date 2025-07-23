@@ -1075,7 +1075,7 @@ Abundance can only be empty (NULL) if a value is explicitly recorded as above or
 
 Values above detection are rare (0.3% of the total). Below detection values are more common (19.5% of the total). A large proportion of these come from the USGS-NGDB dataset. Summary tables of total counts and percents above and below detection for all data, and for each data source are linked below. 
 
-
+[All data sources](https://github.com/ufarrell/sgp_phase2/blob/b3e6656c7a2a515f30d595caa46b53c0bb0cf90c/wiki_docs/count_above_below_detection_all.csv)
 
 
 
