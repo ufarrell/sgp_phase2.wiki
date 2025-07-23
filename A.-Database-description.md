@@ -1,4 +1,4 @@
-Navigate through database in full here: (coming soon)
+Navigate through database in full here: https://ufarrell.github.io/sgp_phase2/
 
 ## Simplified diagram of the SGP database
 
@@ -27,7 +27,7 @@ The primary sample-level details in the database are
 * color
 * is_bioturbated (t/f)
 
-Lithology is separated into basic rock type (e.g. shale, limestone) with the option of adding textural (e.g. silty, sandy) and compositional (e.g. calcareous, carbonaceous) descriptors. Samples can also be associated with fossils and sedimentary structures. 
+Lithology is separated into basic rock type (e.g. shale, limestone) with the option of adding textural (e.g. silty, sandy) and compositional (e.g. calcareous, carbonaceous) descriptors. Samples can also be associated with fossils and sedimentary structures. Our lithological dictionary primarily comes from Macrostrat (https://macrostrat.org/api/defs/lithologies?all), with some minor additional entries to accommodate diverse data from different sources.
 
 Fossils are stored verbatim at whatever level of detail the contributors provide (this could be anything from ‘shells’ to a full species level identification). Verbatim names can be linked to a dictionary with a formal taxonomic name and Paleobiology Database (PBDB) identifiers. However, given the rarity of fossil data, and the geochemical focus of this database, this formal link has not yet been made for most of our samples. The verbatim fossil information is available on the website.
 
