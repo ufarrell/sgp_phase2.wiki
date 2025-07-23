@@ -1073,11 +1073,24 @@ CIA is the Chemical Index of Alteration, generally defined as follows (using Li 
 
 Abundance can only be empty (NULL) if a value is explicitly recorded as above or below detection. Where possible the detection limits are also stored. Note that since the Simple and Detailed searches will average results, measurements above or below detection limits will also be removed, as they cannot be averaged. This is important for studies of analytes whose abundances are near detection limits for common geochemical methodologies—in the case of low-abundance elements, most analyses (i.e., below detection) will be removed, and only anomalously ‘high’ analyses will be returned. 
 
-Values above detection are rare (0.3% of the total). Below detection values are more common (19.5% of the total). A large proportion of these come from the USGS-NGDB dataset. Summary tables of total counts and percents above and below detection for all data, and for each data source are linked below. 
+Values above detection are rare (0.3% of the total). Below detection values are more common (19.5% of the total). A large proportion of these come from the USGS-NGDB dataset. A summary of count and percent above and below detection for all data sources is presented below, and tables with detailed counts by analyte are linked at the bottom.
 
-[All data sources](https://github.com/ufarrell/sgp_phase2/blob/b3e6656c7a2a515f30d595caa46b53c0bb0cf90c/wiki_docs/count_above_below_detection_all.csv)
+|data_source_id|data_source|total_count|count_below_detection|count_above_detection|count_within_detection|percent_below_detection|percent_above_detection|percent_within_detection|
+|--------------|-----------|-----------|---------------------|---------------------|----------------------|-----------------------|-----------------------|------------------------|
+|1             |SGP        |1325524    |51548                |630                  |1273346               |3.89                   |0.05                   |96.06                   |
+|2             |NGDB       |1616032    |692288               |13276                |910468                |42.84                  |0.82                   |56.34                   |
+|3             |CMIBS      |384000     |15753                |0                    |368247                |4.1                    |0                      |95.9                    |
+|4             |OZCHEM     |262417     |27668                |0                    |234749                |10.54                  |0                      |89.46                   |
+|5             |AGS        |332226     |20346                |70                   |311810                |6.12                   |0.02                   |93.85                   |
+|6             |DM-SED     |212506     |0                    |0                    |212506                |0                      |0                      |100                     |
+|              |ALL        |4132705    |807603               |13976                |3311126               |19.54                  |0.34                   |80.12                   |
 
-[SGP](https://github.com/ufarrell/sgp_phase2/blob/875fcca3e85c35df7943dfe0ed83f229a3e47596/wiki_docs/count_above_below_detection_sgp.csv)
+[SGP](https://github.com/ufarrell/sgp_phase2/blob/59f70e68deca1cf5d85ce5d0d6a46c0dd03c59e6/wiki_docs/count_above_below_detection_sgp_byanalyte.csv)
+[NGDB](https://github.com/ufarrell/sgp_phase2/blob/59f70e68deca1cf5d85ce5d0d6a46c0dd03c59e6/wiki_docs/count_above_below_detection_ngdb_byanalyte.csv)
+[CMIBS](https://github.com/ufarrell/sgp_phase2/blob/59f70e68deca1cf5d85ce5d0d6a46c0dd03c59e6/wiki_docs/count_above_below_detection_cmibs_byanalyte.csv)
+[OZCHEM](https://github.com/ufarrell/sgp_phase2/blob/59f70e68deca1cf5d85ce5d0d6a46c0dd03c59e6/wiki_docs/count_above_below_detection_ozchem_byanalyte.csv)
+[AGS](https://github.com/ufarrell/sgp_phase2/blob/59f70e68deca1cf5d85ce5d0d6a46c0dd03c59e6/wiki_docs/count_above_below_detection_ags_byanalyte.csv)
+[DM-SED](https://github.com/ufarrell/sgp_phase2/blob/59f70e68deca1cf5d85ce5d0d6a46c0dd03c59e6/wiki_docs/count_above_below_detection_dmsed_byanalyte.csv)
 
 Miscellaneous useful references: 
 
