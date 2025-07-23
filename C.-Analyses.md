@@ -1069,6 +1069,16 @@ CIA is the Chemical Index of Alteration, generally defined as follows (using Li 
 
 ***
 
+## Above/Below Detection
+
+Abundance can only be empty (NULL) if a value is explicitly recorded as above or below detection. Where possible the detection limits are also stored. Note that since the Simple and Detailed searches will average results, measurements above or below detection limits will also be removed, as they cannot be averaged. This is important for studies of analytes whose abundances are near detection limits for common geochemical methodologies—in the case of low-abundance elements, most analyses (i.e., below detection) will be removed, and only anomalously ‘high’ analyses will be returned. 
+
+Values above detection are rare (0.3% of the total). Below detection values are more common (19.5% of the total). A large proportion of these come from the USGS-NGDB dataset. Summary tables of total counts and percents above and below detection for all data, and for each data source are linked below. 
+
+
+
+
+
 Miscellaneous useful references: 
 
 Balaram, V., & Subramanyam, K. S. V. (2022). Sample preparation for geochemical analysis: Strategies and significance. Advances in Sample Preparation, 1, 100010. https://doi.org/10.1016/j.sampre.2022.100010
