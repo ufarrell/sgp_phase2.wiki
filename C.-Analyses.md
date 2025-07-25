@@ -1090,8 +1090,8 @@ In the database values above detection are rare (0.3% of the total). Below detec
 **Counts/percentages below and above detection by analyte**
 
 * [SGP](https://github.com/ufarrell/sgp_phase2/blob/59f70e68deca1cf5d85ce5d0d6a46c0dd03c59e6/wiki_docs/count_above_below_detection_sgp_byanalyte.csv)
-* [NGDB](https://github.com/ufarrell/sgp_phase2/blob/59f70e68deca1cf5d85ce5d0d6a46c0dd03c59e6/wiki_docs/count_above_below_detection_ngdb_byanalyte.csv)
-* [CMIBS](https://github.com/ufarrell/sgp_phase2/blob/59f70e68deca1cf5d85ce5d0d6a46c0dd03c59e6/wiki_docs/count_above_below_detection_cmibs_byanalyte.csv)
+* [USGS-NGDB](https://github.com/ufarrell/sgp_phase2/blob/59f70e68deca1cf5d85ce5d0d6a46c0dd03c59e6/wiki_docs/count_above_below_detection_ngdb_byanalyte.csv)
+* [USGS-CMIBS](https://github.com/ufarrell/sgp_phase2/blob/59f70e68deca1cf5d85ce5d0d6a46c0dd03c59e6/wiki_docs/count_above_below_detection_cmibs_byanalyte.csv)
 * [OZCHEM](https://github.com/ufarrell/sgp_phase2/blob/59f70e68deca1cf5d85ce5d0d6a46c0dd03c59e6/wiki_docs/count_above_below_detection_ozchem_byanalyte.csv)
 * [AGS](https://github.com/ufarrell/sgp_phase2/blob/59f70e68deca1cf5d85ce5d0d6a46c0dd03c59e6/wiki_docs/count_above_below_detection_ags_byanalyte.csv)
 * [DM-SED](https://github.com/ufarrell/sgp_phase2/blob/59f70e68deca1cf5d85ce5d0d6a46c0dd03c59e6/wiki_docs/count_above_below_detection_dmsed_byanalyte.csv)
