@@ -16,6 +16,8 @@ We store information in the database about
 
 These categories are variably populated depending on the source of the data (see [A. Database Description](https://github.com/ufarrell/sgp_phase2/wiki/A.-Database-description)).
 
+
+Map of Labs
 ![map of labs](https://github.com/ufarrell/sgp_phase2/blob/c2265337bb9b61a8ed73b027953d3003b3f1d9cf/wiki_figs/map_of_labs.png)
 
 34% of all data and 81% of SGP-entered data are associated with a lab. Those with the most results are commercial laboratories, where large amounts of elemental data tend to be generated for each sample.
