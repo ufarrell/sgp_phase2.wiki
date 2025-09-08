@@ -889,7 +889,7 @@ Dr. Graham Shields and Dr. Ying Zhou https://youtu.be/kVmntRYaap8?si=ohzDhT7iWXS
 
 **Notes**
 
-For all studies in SGP the digestion procedure starts with a standard step: 2M HNO3 for 12hrs at 130deg. This is used to separate authigenic Tl bound to pyrite from detrital Tl. One study subsequently uses a HNO3/HF digest on the residue left from this step, in order to determine authigenic Tl.
+For all studies in SGP the digestion procedure starts with a standard step: 2M HNO3 for 12hrs at 130deg. This is used to separate authigenic Tl bound to pyrite from detrital Tl. One study subsequently uses a HNO3/HF digest on the residue left from this step, in order to determine detrital Tl.
 
 The next steps to remove organics (from the supernatant) are variable, involving acids (e.g. HNO3/HCl/AR/reverse-AR in various combinations), ashing and/or microwave, and +/-H2O2. These steps are not included in the code.
 
