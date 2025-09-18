@@ -674,7 +674,7 @@ The **reference standards** used for molybdenum isotopes have been variable thro
 |DELTA_Mo98   |12       |ARrev_AE        |Reverse aqua regia digest, anion exchange chromatography (AG1-X8) (see Pearce et al. 2009)|ICP:MS-MC                     |
 |DELTA_Mo98_CARB|148      |HCl(6N)_AE/CE   |6N HCl, anion exchange (AG1-X8 resin), cation exchange (AG50W-X8 resin)|ICP:MS-MC                     |
 |DELTA_Mo98_CARB|49       |HCl(6N)_BHPA    |6N HCl, BHPA resin chromatography (see Li et al. 2014)|ICP:MS-MC                     |
-|DELTA_Mo98, DELTA_Mo98_AUTH|236      |NULL            |NULL                               |CALC, ICP:MS-MC               |
+|DELTA_Mo98 |64     |NULL            |NULL                               |ICP:MS-MC               |
 
 #### Selenium Isotope
 
