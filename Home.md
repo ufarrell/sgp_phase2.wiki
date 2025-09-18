@@ -5,7 +5,7 @@ The Phase 2 SGP data freeze includes **126006** samples with **4132371** publicl
 Breakdown of total samples in the SGP database at the end of Phase 2 is as follows: 
 * 129820 samples total.
 * 126006 samples are publicly available in the Phase 2 data freeze: a subset has been hidden in keeping with [CARE](https://www.gida-global.org/care) (Collective benefit, Authority to control, Responsibility, and Ethics) principles.
-* 121047 of publicly available samples have data (4222468 results): some samples are entered into the database but not yet linked to data.
+* 121047 of publicly available samples have data (4222032 results): some samples are entered into the database but not yet linked to data.
 * 120499 samples have data from analytes that are visible on the website (4132371 results): some unusual/less useful analytes have data stored in the database, but not presented on the website.
 
 The [SGP database](https://github.com/ufarrell/sgp_phase2/wiki/A.-Database-description) design was inspired by several existing data models in the geological and natural history museum communities. Tables and relationships for analytical geochemistry are from the British Geological Survey (BGS) geochemistry data model, with minor modifications (Watson et al. 2014). Tables for geological, geographical and sample details are modeled on established collection management databases [Specify6](https://www.specifysoftware.org) and [Arctos](https://arctosdb.org/), in addition to the [Observations Data Model 2](https://github.com/ODM2/ODM2), an information model for earth observations. See [A. Database description](https://github.com/ufarrell/sgp_phase2/wiki/A.-Database-description) for more details.
