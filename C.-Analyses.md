@@ -535,10 +535,8 @@ The **reference standard** for chromium isotopes is NIST SRM 979.
 |DELTA_Cr53   |35       |MA2h_AE/CE      |HF/AR, anion and cation exchange chromatography|TIMS                          |
 |DELTA_Cr53_CARB|44       |HCl(2N)_AE/CE   |2N HCl, anion and cation exchange chromatography|TIMS                          |
 |DELTA_Cr53_CARB|18       |HCl(0.5N)_2AE/CE|0.5N HCl, anion (x2) and cation exchange chromatography|ICP:MS-MC                     |
-|DELTA_Cr53_CARB|14       |HNO3(0.5M)_(3AE)_AE/CE|0.5M HNO3, (anion exchange for Cd), anion and cation exchange chromatography|TIMS                          |
-|DELTA_Cr53_AUTH|18       |NULL            |NULL                               |CALC                          |
+|DELTA_Cr53_CARB|14       |HNO3(0.5M)_(3AE)_AE/CE|0.5M HNO3, (anion exchange for Cd), anion and cation exchange chromatography|TIMS                          
 
- 
 ***
 
 #### Copper and Zinc Isotopes
