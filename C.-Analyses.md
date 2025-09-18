@@ -763,7 +763,6 @@ Dr. Kimberly Lau, Uranium Isotopes https://www.youtube.com/watch?v=tg7Zf6hjaMI
 |DELTA_U238_CARB|40       |HCl(0.1NSeq)_2IE      |0.1N HCl in 4hr, 2hr, 10min sequential steps, two-step ion exchange chromatography (UTEVA resin)|ICP:MS-MC    |
 |DELTA_U238_CARB|17       |AcOH(0.5M)_AE/IE      |0.5N acetic acid, anion exchange (AG1X8 resin) ion exchange chromatography (UTEVA resin)        |ICP:MS-MC    |
 |DELTA_U238_AUTH|146      |AR_IE(TRUresin)       |Aqua regia, ion exchange chromatography (TRU resin)                                             |ICP:MS-MC    |
-|DELTA_U238_AUTH|23       |NULL                  |NULL                                                                                            |CALC         |
 
 #### Vanadium Isotopes 
 
