@@ -594,7 +594,6 @@ The **reference standard** for iron isotopes is IRMM-14.
 |DELTA_Fe56   |30       |MA2_AE          |HF/HNO3, anion exchange chromatography (AG1X8 resin), sample-standard bracketing|ICP:MS-MC                     |
 |DELTA_Fe56   |26       |CB_MA4_AE       |Combustion/ashing, HCl/HF, HClO4/HNO3, anion exchange (AGMP1 resin), sample-standard bracketing|ICP:MS-MC                     |
 |DELTA_Fe56   |16       |CB_MA2_AE(DS)   |Combustion/ashing, HF/HNO3, anion exchange chromatography Fe double-spike (Swanner et al. 2015)|ICP:MS-MC                     |
-|DELTA_Fe56_AUTH|121      |NULL            |NULL                               |CALC                          |
 |DELTA_Fe56_PY|19       |SeqPy_AE        |Seq extract of pyrite with HNO3, anion exchange (AGMP1 resin), sample-standard bracketing|ICP:MS-MC                     |
 |DELTA_Fe56_PY|18       |CB_SeqPy_AE     |Combustion/ashing, seq extract py w/ HNO3, anion exchange (AG1X8 resin), sample-standard bracketing|ICP:MS-MC                     |
  
