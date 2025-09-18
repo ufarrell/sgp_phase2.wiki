@@ -1,15 +1,12 @@
 Phase 2 of the Sedimentary Geochemistry and Paleoenvironments Project (SGP) data collection ended in February 2025. A static version of the database was archived, and made available to collaborators through the [SGP search website](http://sgp-search.io/).
 
-The Phase 2 SGP data freeze includes **126006** samples with **4132705** publicly available results.
+The Phase 2 SGP data freeze includes **126006** samples with **4132371** publicly available results.
 
 Breakdown of total samples in the SGP database at the end of Phase 2 is as follows: 
 * 129820 samples total.
 * 126006 samples are publicly available in the Phase 2 data freeze: a subset has been hidden in keeping with [CARE](https://www.gida-global.org/care) (Collective benefit, Authority to control, Responsibility, and Ethics) principles.
 * 121047 of publicly available samples have data (4222468 results): some samples are entered into the database but not yet linked to data.
-* 120499 samples have data from analytes that are visible on the website (4132705 results): some unusual/less useful analytes have data stored in the database, but not presented on the website.
-
-Update: In September 2025 some 'calculated' metal isotope data for analytes DELTA_Cr53_AUTH, DELTA_Fe56_AUTH, DELTA_Mo98_AUTH
-and DELTA_U238_AUTH was moved from the data table to the "proxy" table (see [database description](https://github.com/ufarrell/sgp_phase2/wiki/A.-Database-description#proxy)), thus reducing the publicly available data to 4132371 (334 data points moved).
+* 120499 samples have data from analytes that are visible on the website (4132371 results): some unusual/less useful analytes have data stored in the database, but not presented on the website.
 
 The [SGP database](https://github.com/ufarrell/sgp_phase2/wiki/A.-Database-description) design was inspired by several existing data models in the geological and natural history museum communities. Tables and relationships for analytical geochemistry are from the British Geological Survey (BGS) geochemistry data model, with minor modifications (Watson et al. 2014). Tables for geological, geographical and sample details are modeled on established collection management databases [Specify6](https://www.specifysoftware.org) and [Arctos](https://arctosdb.org/), in addition to the [Observations Data Model 2](https://github.com/ODM2/ODM2), an information model for earth observations. See [A. Database description](https://github.com/ufarrell/sgp_phase2/wiki/A.-Database-description) for more details.
 
@@ -85,3 +82,6 @@ The diagram below summarizes the count of individual results for each category o
 ![](https://github.com/ufarrell/sgp_phase2/blob/051737d444cc419108592b4af11729dbef9f189c/wiki_figs/phase2_anacat_bydatasource.png)
 
 
+***
+
+Update - in September 2025, after the initial data release, some 'calculated' metal isotope data for analytes DELTA_Cr53_AUTH, DELTA_Fe56_AUTH, DELTA_Mo98_AUTH and DELTA_U238_AUTH were moved from the data table to the "proxy" table (see [database description](https://github.com/ufarrell/sgp_phase2/wiki/A.-Database-description#proxy)), thus changing the publicly available data from 4132705 to 4132371 (334 data points moved from SGP).
