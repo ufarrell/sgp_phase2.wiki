@@ -261,11 +261,11 @@ Cerium anomalies are reported in SGP as published and currently do not distingui
 
 From Dr. Rosalie Tostevin (pers. comm. 2024) "there are two common approaches in circulation: linear and geometric. Older papers, but some newer ones too, compare the concentration of Ce to its immediate neighbours, La and Pr [Ce/Ce* = 2Ce/(La+Pr)]. Because seawater has a positive La anomaly, this can result in a false negative Ce anomaly. To correct for this, these papers then cross plot Ce/Ce* against Pr anomalies to distinguish true Ce anomalies [Pr/Pr* = 2Pr/(Ce + Sm)]. Other papers calculate the Ce anomaly using the geometric formula [Ce/Ce* = Ce/(Pr/Nd^2)], which avoids comparison with La. [...] Note: all concentrations referred to in formulas above are PAAS-normalised. 
 
-Of 23 studies in SGP with Ce/Ce* values
-* 14 use the geometric formula [Ce/Ce* = Ce/(Pr/Nd^2)]
+Of 24 studies in SGP with Ce/Ce* values
+* 15 use the geometric formula [Ce/Ce* = Ce/(Pr/Nd^2)]
 * 7 use the linear formula [Ce/Ce* = 2Ce/(La+Pr)]
 * 1 uses the linear formula [Ce/Ce* = 3Ce/(2La+Nd)] 
-* 1 are unknown.
+* 1 is unknown.
 
 **Proxy Primer**
 
